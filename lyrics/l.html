@@ -32,6 +32,8 @@
     <link rel="stylesheet" href="../css/style2.css" type="text/css">
     <link rel="stylesheet" href="../css/responsive.css" type="text/css">
 
+    <link rel="stylesheet" href="../css/lyrics-detail.css" type="text/css">
+
     <!-- Web CSS -->
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
 
@@ -129,124 +131,78 @@
 
     <!-- 本文 -->
     <main class="top">
-        <article>
-            <!-- 歌詞 -->
-            <section id="lyrics">
-                <!-- 曲名 -->
-                <h2 id="song-title">読み込み中...</h2>
-                <!-- 曲情報 -->
-                <div class="lyrics-meta">
+        <article id="lyrics-detail">
+            <nav class="detail-nav" aria-label="歌詞ナビゲーション">
+                <a id="lyrics-back-link" class="detail-back" href="index.html">← 歌詞一覧へ</a>
+            </nav>
 
-                    <p id="song-composer-row" hidden>
-                        <strong>作曲:</strong>
-                        <span id="song-composer">-</span>
-                    </p>
-
-                    <p>
-                        <strong>編曲:</strong>
-                        <span id="song-arranger">-</span>
-                    </p>
-
-                    <p>
-                        <strong>作詞:</strong>
-                        <span id="song-lyricist">-</span>
-                    </p>
-
-                    <p>
-                        <strong>ボーカル:</strong>
-                        <span id="song-vocal">-</span>
-                    </p>
-
-                    <p>
-                        <strong>収録:</strong>
-                        <span id="song-release">-</span>
-                    </p>
-
-                    <p>
-                        <strong>発表:</strong>
-                        <span id="song-published">-</span>
-                    </p>
-
+            <section id="lyrics" aria-labelledby="song-title">
+                <div class="detail-heading">
+                    <h1 id="song-title">読み込み中...</h1>
+                    <dl id="song-credits" class="detail-credits" hidden>
+                        <div id="song-composer-row" hidden><dt>作曲</dt><dd id="song-composer"></dd></div>
+                        <div id="song-arranger-row" hidden><dt>編曲</dt><dd id="song-arranger"></dd></div>
+                        <div id="song-lyricist-row" hidden><dt>作詞</dt><dd id="song-lyricist"></dd></div>
+                        <div id="song-vocal-row" hidden><dt>ボーカル</dt><dd id="song-vocal"></dd></div>
+                        <div id="song-release-row" hidden><dt>収録</dt><dd id="song-release"></dd></div>
+                        <div id="song-published-row" hidden><dt>発表</dt><dd id="song-published"></dd></div>
+                    </dl>
+                    <div id="song-tags" class="detail-tags" hidden></div>
                 </div>
 
-                <!-- 言語切り替え -->
-                <div id="lang-switch" class="lang-switch" aria-label="言語切り替え" hidden></div>
-                <hr>
+                <div id="media-follow" class="detail-layout" data-video="false">
+                    <!-- スマートフォンでは動画を歌詞より先に表示する。 -->
+                    <aside id="lyrics-video" class="detail-video" aria-label="ミュージックビデオ" hidden></aside>
 
-                <!-- 公開前・エラー等のメッセージ -->
-                <div id="lyrics-message" hidden></div>
-
-                <div id="media-follow" class="media-follow" data-sticky-top="72" data-height="225" data-ease="0.18"
-                    data-insert-anchors="auto">
-
-                    <!-- 歌詞本文 -->
-                    <div id="lyrics-container">
-                        <div id="lyrics-text" class="lyrics-text media-follow__text" data-role="text" lang="ja">
+                    <div id="lyrics-container" class="detail-card">
+                        <div class="detail-reading-head">
+                            <h2>歌詞 <span id="lyrics-language-label"></span></h2>
+                            <div id="lyrics-reading-controls" class="detail-reading-controls" hidden>
+                                <div id="lang-switch" class="lang-switch" aria-label="言語切り替え" hidden></div>
+                                <div id="lyrics-size-controls" class="detail-size-controls" role="group" aria-label="文字サイズ">
+                                    <button type="button" data-size="small" aria-pressed="false">小</button>
+                                    <button type="button" data-size="normal" aria-pressed="true">標準</button>
+                                    <button type="button" data-size="large" aria-pressed="false">大</button>
+                                </div>
+                            </div>
                         </div>
-                        <div class="media-follow__side" data-role="side">
-                        </div>
+                        <div id="lyrics-message" role="status">読み込み中...</div>
+                        <div id="lyrics-text" class="lyrics-text" lang="ja" data-size="normal"></div>
                     </div>
-
-                    <!-- 動画表示位置 -->
-                    <div id="lyrics-video" class="media-follow__side" data-role="side"></div>
-
+                </div>
             </section>
 
-
-            <!-- Release / CD info -->
-            <section id="release" class="release" hidden>
-                <div class="release-card">
-                    <div class="release-media">
-                        <img id="release-image" src="../img/yellow.png" alt="">
-                    </div>
-                    <div class="release-body">
-                        <h3 id="release-title" class="release-title"></h3>
-                        <div id="release-sub" class="release-sub"></div>
-                        <dl class="release-meta">
-                            <div>
-                                <dt>収録曲</dt>
-                                <dd id="release-track">-</dd>
-                            </div>
-                            <div>
-                                <dt>編曲</dt>
-                                <dd id="release-arranger">-</dd>
-                            </div>
-                            <div>
-                                <dt>作詞</dt>
-                                <dd id="release-lyricist">-</dd>
-                            </div>
-                            <div>
-                                <dt>イベント</dt>
-                                <dd id="release-event">-</dd>
-                            </div>
-                            <div>
-                                <dt>頒布形態</dt>
-                                <dd id="release-format">-</dd>
-                            </div>
-                            <div>
-                                <dt>ジャンル</dt>
-                                <dd id="release-genre">-</dd>
-                            </div>
+            <!-- 収録作品情報がある場合のみ表示する。 -->
+            <section id="release" class="detail-card detail-release" aria-labelledby="release-heading" hidden>
+                <h2 id="release-heading">収録作品</h2>
+                <div class="detail-release-layout">
+                    <img id="release-image" class="detail-cover" alt="" loading="lazy" hidden>
+                    <div>
+                        <h3 id="release-title"></h3>
+                        <div id="release-sub" class="detail-release-sub"></div>
+                        <dl class="detail-release-meta">
+                            <div id="release-event-row" hidden><dt>イベント</dt><dd id="release-event"></dd></div>
+                            <div id="release-format-row" hidden><dt>頒布形態</dt><dd id="release-format"></dd></div>
+                            <div id="release-genre-row" hidden><dt>ジャンル</dt><dd id="release-genre"></dd></div>
                         </dl>
-
-
-                        <div class="release-actions">
-                            <a id="release-page-link" class="btn primary" href="#">
-                                作品ページへ
-                            </a>
-                            <a class="btn ghost" href="https://oecusoundserver.github.io/Cadence/portfolio/index.html">
-                                作品一覧
-                            </a>
-                            <a class="btn ghost" href="https://oecusoundserver.github.io/Cadence/lyrics/index.html">
-                                歌詞一覧
-                            </a>
+                        <div class="detail-actions">
+                            <a id="release-page-link" class="detail-button" hidden>作品ページへ</a>
+                            <a class="detail-button" href="../portfolio/index.html">作品一覧へ</a>
                         </div>
                     </div>
                 </div>
             </section>
+
+            <section id="lyrics-related" class="detail-card detail-related" aria-labelledby="related-heading" hidden>
+                <h2 id="related-heading">同じ作品の歌詞</h2>
+                <ul id="lyrics-related-list"></ul>
+            </section>
+
+            <nav class="detail-bottom" aria-label="ページ下部ナビゲーション">
+                <a id="lyrics-bottom-link" class="detail-button" href="index.html">← 歌詞一覧へ</a>
+            </nav>
         </article>
     </main>
-
 
     <!-- Page top -->
     <div id="pagetop" hidden>
@@ -296,9 +252,7 @@
     <script src="../js/year.js"></script>
 
     <!-- 歌詞共通ページ用 -->
-    <script src="../js/lyrics-injector.js"></script>
-    <script src="../js/stickyPreview.js"></script>
-    <script src="../js/lyrics-preview-core.js"></script>
+    <script type="module" src="../js/lyrics-injector.js"></script>
 
 </body>
 

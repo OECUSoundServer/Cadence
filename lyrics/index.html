@@ -30,6 +30,7 @@
         <link rel="stylesheet" href="../css/responsive.css" />
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
 
+        <link rel="stylesheet" href="../css/lyrics-search.css" />
         <title>Cadence｜歌詞一覧</title>
     </head>
 
@@ -110,29 +111,33 @@
                         Cadenceで公開している歌詞一覧です。曲情報や歌詞の一部から各ページへアクセスできます。
                     </p>
 
-                    <div class="lyrics-toolbar">
-                        <div class="toolbar-group">
-                            <label for="lyrics-search">検索</label>
-                            <input type="text" id="lyrics-search" placeholder="曲名・作詞者・編曲・収録・イベント・タグで検索"/>
+                    <form id="lyrics-search-form" class="lyrics-toolbar" role="search">
+                        <div class="toolbar-group lyrics-keyword">
+                            <label for="lyrics-search">キーワード（空白で複数指定）</label>
+                            <input type="search" id="lyrics-search" placeholder="曲名・作詞者・編曲・収録作品・タグなど" />
                         </div>
-
+                        <div class="toolbar-group">
+                            <label for="lyrics-field">検索対象</label>
+                            <select id="lyrics-field">
+                                <option value="all">すべての項目</option>
+                                <option value="title">曲名</option>
+                                <option value="credits">制作クレジット</option>
+                                <option value="release">収録・イベント</option>
+                                <option value="tag">タグ</option>
+                            </select>
+                        </div>
                         <div class="toolbar-group">
                             <label for="lyricist-filter">作詞者</label>
-                            <select id="lyricist-filter">
-                                <option value="">すべて</option>
-                            </select>
+                            <select id="lyricist-filter"><option value="">すべて</option></select>
                         </div>
-
-                        <!-- <div class="toolbar-group">
-                            <label for="language-filter">言語</label>
-                            <select id="language-filter">
-                                <option value="">すべて</option>
-                                <option value="ja">日本語</option>
-                                <option value="en">English</option>
-                                <option value="zh">中文</option>
-                            </select>
+                        <div class="toolbar-group">
+                            <label for="lyrics-year">発表年</label>
+                            <select id="lyrics-year"><option value="">すべての年</option></select>
                         </div>
-
+                        <div class="toolbar-group">
+                            <label for="language-filter">歌詞の言語</label>
+                            <select id="language-filter"><option value="">すべての言語</option></select>
+                        </div>
                         <div class="toolbar-group">
                             <label for="mv-filter">MV / 動画</label>
                             <select id="mv-filter">
@@ -140,26 +145,49 @@
                                 <option value="true">あり</option>
                                 <option value="false">なし</option>
                             </select>
-                        </div> -->
-
+                        </div>
                         <div class="toolbar-group">
                             <label for="sort-order">並び順</label>
                             <select id="sort-order">
                                 <option value="year-desc">新しい順</option>
                                 <option value="year-asc">古い順</option>
                                 <option value="title-asc">曲名順</option>
+                                <option value="title-desc">曲名逆順</option>
                             </select>
+                        </div>
+                        <div class="toolbar-group">
+                            <label for="lyrics-size">表示件数</label>
+                            <select id="lyrics-size">
+                                <option value="12">12件</option>
+                                <option value="24">24件</option>
+                                <option value="all">すべて</option>
+                            </select>
+                        </div>
+                        <div class="toolbar-group lyrics-reset-group">
+                            <button id="lyrics-reset" type="button">条件をリセット</button>
+                        </div>
+                    </form>
+
+                    <div class="lyrics-tag-head">
+                        <strong>タグ（複数選択）</strong>
+                        <label for="lyrics-tag-match">一致条件</label>
+                        <select id="lyrics-tag-match">
+                            <option value="all">すべてに一致 (AND)</option>
+                            <option value="any">いずれかに一致 (OR)</option>
+                        </select>
+                    </div>
+                    <div id="tag-filter" class="tag-filter" role="group" aria-label="タグで絞り込み"></div>
+                    <div class="lyrics-results-head">
+                        <p id="lyrics-count" class="lyrics-count" role="status"></p>
+                        <div class="lyrics-view" role="group" aria-label="表示形式">
+                            <button type="button" data-lyrics-view="cards" aria-pressed="true"><i class="fa-solid fa-grip" aria-hidden="true"></i> カード</button>
+                            <button type="button" data-lyrics-view="compact" aria-pressed="false"><i class="fa-solid fa-list" aria-hidden="true"></i> コンパクト</button>
                         </div>
                     </div>
 
-                    <div class="toolbar-group">
-                        <label>タグ</label>
-                        <div id="tag-filter" class="tag-filter"></div>
-                    </div>
+                    <div class="lyrics-list" id="lyrics-list"></div>
 
-                    <p id="lyrics-count" class="lyrics-count"></p>
-
-                    <div class="lyrics-list" id="lyrics-list">
+                    <nav id="lyrics-pager" class="lyrics-pager" aria-label="歌詞一覧のページ切り替え"></nav>
 
                     <p id="lyrics-empty" class="lyrics-empty" hidden>
                         条件に一致する曲が見つかりませんでした。
@@ -206,6 +234,6 @@
         <script src="../js/pagetop.js"></script>
         <script src="../js/share.js"></script>
         <script src="../js/year.js"></script>
-        <script src="../js/lyrics.js"></script>
+        <script type="module" src="../js/lyrics.js"></script>
     </body>
 </html>
