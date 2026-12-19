@@ -1,9 +1,14 @@
 
-(() => {
-    "use strict";
+/** @file nyarphy-events.js @brief にゃーふぃーの法則のイベント一覧を描画する。 */
+import { onDomReady } from "./core/dom.js";
+import { newestFirst, resolveEventURL } from "./features/events/model.js";
+import { loadEvents, SITE_ROOT } from "./features/events/repository.js";
+
+export async function initEvents() {
 
     const container = document.getElementById("nyarphy-events-list");
-    if (!container) return;
+    if (!container || container.dataset.ready) return;
+    container.dataset.ready = "true";
 
     const source = container.dataset.eventsSource;
     const targetCircle = container.dataset.eventsCircle || "nyarphy";
@@ -18,60 +23,11 @@
         return getLanguage() === "en" ? en : ja;
     }
 
-    function parseDate(value) {
-        // YYYY/MM/DD または YYYY-MM-DD に対応
-        const match = String(value || "")
-            .match(/^(\d{4})[/-](\d{1,2})[/-](\d{1,2})/);
-
-        if (!match) return null;
-
-        const year = Number(match[1]);
-        const month = Number(match[2]);
-        const day = Number(match[3]);
-
-        const date = new Date(year, month - 1, day);
-
-        if (
-            date.getFullYear() !== year ||
-            date.getMonth() !== month - 1 ||
-            date.getDate() !== day
-        ) {
-            return null;
-        }
-
-        return date;
-    }
-
-    function isUpcoming(event) {
-        const date = parseDate(event.date);
-        if (!date) return false;
-
-        const today = new Date();
-        today.setHours(0, 0, 0, 0);
-
-        return date >= today;
-    }
-
-    function createInfo(iconClass, value) {
-        const row = document.createElement("div");
-        row.className = "nyarphy-event-info";
-
-        const icon = document.createElement("i");
-        icon.className = iconClass;
-        icon.setAttribute("aria-hidden", "true");
-
-        const text = document.createElement("span");
-        text.textContent = value;
-
-        row.append(icon, text);
-        return row;
-    }
-
     function createEventCard(event) {
         const card = document.createElement("article");
         card.className = "nyarphy-event-card";
 
-        const date = parseDate(event.date);
+        const date = event.start;
 
         // 左側：日付
         const dateArea = document.createElement("div");
@@ -92,7 +48,7 @@
 
             dateArea.append(month, day, year);
         } else {
-            dateArea.textContent = event.date || "";
+            dateArea.textContent = event.dateText;
         }
 
         // 中央：イベント情報
@@ -133,10 +89,11 @@
         card.append(dateArea, content);
 
         // 右上：詳細リンク
-        if (event.url) {
+        const url = resolveEventURL(event, SITE_ROOT);
+        if (url) {
             const link = document.createElement("a");
             link.className = "nyarphy-event-arrow";
-            link.href = event.url;
+            link.href = url;
             link.setAttribute(
                 "aria-label",
                 `${event.eventName} の詳細を見る`
@@ -168,45 +125,18 @@
         });
     }
 
-    async function loadEvents() {
+    async function refreshEvents() {
         try {
-            const response = await fetch(source);
-
-            if (!response.ok) {
-                throw new Error(`HTTP ${response.status}`);
-            }
-
-            const data = await response.json();
-
-            events = Object.entries(data)
-                .map(([id, event]) => ({
-                    id,
-                    ...event
-                }))
-                .filter(event => {
-                    const circle = event.circle || "cadence";
-                    return circle === targetCircle;
-                })
-                .sort((a, b) => {
-                    const dateA = parseDate(a.date)?.getTime() || 0;
-                    const dateB = parseDate(b.date)?.getTime() || 0;
-                    return dateB - dateA;
-                });
-
+            events = newestFirst((await loadEvents(source)).filter(event=>event.circle===targetCircle));
             render();
-
-        } catch (error) {
-            console.error("Failed to load events:", error);
+        } catch(error) {
+            console.error("Failed to load events:",error);
             render();
         }
     }
 
-    // 言語切り替え後に再描画
-    document.querySelectorAll("[data-lang]").forEach(button => {
-        button.addEventListener("click", () => {
-            queueMicrotask(render);
-        });
-    });
-
-    loadEvents();
-})();
+    // 言語切替機能から通知を受け、描画のみ更新する。
+    document.addEventListener("nyarphy:languagechange",render);
+    await refreshEvents();
+}
+onDomReady(initEvents);

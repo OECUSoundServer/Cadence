@@ -1,122 +1,17 @@
-document.addEventListener("DOMContentLoaded", initEvents);
+/** @file join_event.js @brief ポータルの開催予定イベントを表示する。 */
+import { onDomReady } from "./core/dom.js";
+import { CIRCLE_NAMES as circleNames, resolveEventURL, upcomingEvents } from "./features/events/model.js";
+import { loadEvents } from "./features/events/repository.js";
 
-async function initEvents() {
-    const container = document.getElementById("event-list");
-    if (!container) return;
-
-    const source = container.dataset.eventSource;
-    const root = container.dataset.eventRoot || "./";
-    const limit = Number(container.dataset.eventLimit || 5);
-
-    const rootURL = new URL(root, document.baseURI);
-
-    const circleNames = {
-        cadence: "Cadence",
-        nyarphy: "にゃーふぃの法則",
-        common: "共通"
-    };
-
-    // circle未設定・空欄はCadence
-    function getCircle(value) {
-        const circle = String(value || "").trim().toLowerCase();
-        return Object.hasOwn(circleNames, circle) ? circle : "cadence";
-    }
-
-    // 開催日を解析
-    function parseDate(value) {
-        const match = String(value || "").match(
-            /^(\d{4})[/-](\d{2})[/-](\d{2})/
-        );
-
-        if (!match) return null;
-
-        const year = Number(match[1]);
-        const month = Number(match[2]);
-        const day = Number(match[3]);
-
-        const date = new Date(year, month - 1, day);
-
-        if (
-            date.getFullYear() !== year ||
-            date.getMonth() !== month - 1 ||
-            date.getDate() !== day
-        ) {
-            return null;
-        }
-
-        return date;
-    }
-
-    // 複数日開催の場合は最終日を取得
-    function getEndDate(event) {
-        if (event.endDate) {
-            return parseDate(event.endDate);
-        }
-
-        const dateText = String(event.date || "");
-        const start = parseDate(dateText);
-
-        if (!start) return null;
-
-        // 例: 2023/12/02 ~ 12/03
-        const match = dateText.match(
-            /[~～]\s*(?:(\d{4})[/-])?(\d{2})[/-](\d{2})/
-        );
-
-        if (!match) return start;
-
-        const year = match[1]
-            ? Number(match[1])
-            : start.getFullYear();
-
-        const end = new Date(
-            year,
-            Number(match[2]) - 1,
-            Number(match[3])
-        );
-
-        return end >= start ? end : start;
-    }
-
-    function getEventURL(id, event) {
-        if (event.url) {
-            return new URL(event.url, rootURL).href;
-        }
-
-        return new URL(
-            `event/e.html?e=${encodeURIComponent(id)}`,
-            rootURL
-        ).href;
-    }
-
+export async function initEvents() {
+    const container=document.getElementById("event-list");
+    if(!container||container.dataset.ready)return;
+    container.dataset.ready="true";
+    const source=container.dataset.eventSource;
+    const rootURL=new URL(container.dataset.eventRoot||"./",document.baseURI);
+    const limit=Number(container.dataset.eventLimit||5);
     try {
-        const response = await fetch(source);
-
-        if (!response.ok) {
-            throw new Error(`HTTP ${response.status}`);
-        }
-
-        const data = await response.json();
-
-        const today = new Date();
-        today.setHours(0, 0, 0, 0);
-
-        const events = Object.entries(data)
-            .map(([id, event]) => ({
-                id,
-                ...event,
-                circle: getCircle(event.circle),
-                startDate: parseDate(event.date),
-                endDate: getEndDate(event)
-            }))
-            .filter(event =>
-                event.startDate &&
-                event.endDate &&
-                event.endDate >= today &&
-                event.showOnPortal !== false
-            )
-            .sort((a, b) => a.startDate - b.startDate)
-            .slice(0, limit);
+        const events=upcomingEvents(await loadEvents(source),new Date(),limit);
 
         container.replaceChildren();
 
@@ -132,9 +27,11 @@ async function initEvents() {
 
         events.forEach(event => {
 
-            const card = document.createElement("a");
-            card.className = `event-card event-card-${event.circle}`;
-            card.href = getEventURL(event.id, event);
+            const circleKey = Object.hasOwn(circleNames,event.circle) ? event.circle : "cadence";
+            const href = resolveEventURL({...event,circle:circleKey}, rootURL);
+            const card = document.createElement(href ? "a" : "div");
+            card.className = `event-card event-card-${circleKey}`;
+            if (href) card.href = href;
 
             // 日付
             const dateBox = document.createElement("div");
@@ -143,16 +40,16 @@ async function initEvents() {
             const month = document.createElement("span");
             month.className = "event-month";
             month.textContent = String(
-                event.startDate.getMonth() + 1
+                event.start.getMonth() + 1
             ).padStart(2, "0") + "月";
 
             const day = document.createElement("strong");
             day.className = "event-day";
-            day.textContent = event.startDate.getDate();
+            day.textContent = event.start.getDate();
 
             const year = document.createElement("span");
             year.className = "event-year";
-            year.textContent = event.startDate.getFullYear();
+            year.textContent = event.start.getFullYear();
 
             dateBox.append(month, day, year);
 
@@ -161,8 +58,8 @@ async function initEvents() {
             content.className = "event-content";
 
             const circle = document.createElement("span");
-            circle.className = `event-circle ${event.circle}`;
-            circle.textContent = circleNames[event.circle];
+            circle.className = `event-circle ${circleKey}`;
+            circle.textContent = circleNames[circleKey];
 
             const title = document.createElement("h3");
             title.textContent = event.eventName || event.id;
@@ -188,7 +85,8 @@ async function initEvents() {
             arrow.textContent = "↗";
             arrow.setAttribute("aria-hidden", "true");
 
-            card.append(dateBox, content, arrow);
+            card.append(dateBox, content);
+            if (href) card.append(arrow);
             container.appendChild(card);
 
         });
@@ -199,3 +97,5 @@ async function initEvents() {
             "イベント情報を読み込めませんでした。";
     }
 }
+
+onDomReady(initEvents);

@@ -25,6 +25,7 @@
     <!-- Stylesheets -->
     <link rel="stylesheet" href="../css/style2.css" type="text/css">
     <link rel="stylesheet" href="../css/responsive.css" type="text/css">
+  <link rel="stylesheet" href="../css/music-search.css" />
     <!-- Web CSS -->
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
     <!-- Font -->
@@ -115,37 +116,56 @@
 
     <main class="top">
         <article>
-            <h2 class="title DotGothic16"><img class="emoji" src="../img/nikukyu.svg">アルバム情報</h2>
-            <div class="search-button-container">
-                <input type="text" id="searchInput" placeholder="検索キーワード" oninput="searchData()">
-            </div>
-
-            <div class="table-container">
-                <table id="albumTable" style="width: 100%;">
-                    <!-- <thead>
-                        <tr>
-                            <th onclick="sortTable(0)">型番 <i class="fa fa-sort"></i></th>
-                            <th onclick="sortTable(1)">アルバム名 <i class="fa fa-sort"></i></th>
-                            <th onclick="sortTable(2)">曲名 <i class="fa fa-sort"></i></th>
-                            <th onclick="sortTable(3)">原曲名 <i class="fa fa-sort"></i></th>
-                            <th onclick="sortTable(4)">番号 <i class="fa fa-sort"></i></th>
-                            <th onclick="sortTable(5)">アーティスト名 <i class="fa fa-sort"></i></th>
-                            <th onclick="sortTable(6)">発行日 <i class="fa fa-sort"></i></th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td>CAD-0001</td>
-                            <td>FATTY CAT</td>
-                            <td>ambience</td>
-                            <td>オリジナル</td>
-                            <td>1</td>
-                            <td>⊥S!7!H!N</td>
-                            <td>2023-05-06</td>
-                        </tr>
-                    </tbody> -->
-                </table>
-            </div>
+            <h2 class="title DotGothic16"><img class="emoji" src="../img/nikukyu.svg">楽曲検索</h2>
+            <section class="music-search" id="musicSearch" aria-label="楽曲検索">
+                <form id="musicSearchForm" class="music-filters" role="search">
+                    <div class="music-query">
+                        <label for="searchInput">キーワード（空白で複数指定）</label>
+                        <input type="search" id="searchInput" placeholder="曲名・原曲名・アーティスト名など" autocomplete="off">
+                    </div>
+                    <div>
+                        <label for="musicField">検索対象</label>
+                        <select id="musicField"><option value="">すべての項目</option><option value="型番">型番</option><option value="アルバム名">アルバム名</option><option value="曲名">曲名</option><option value="原曲名">原曲名</option><option value="番号">番号</option><option value="アーティスト名">アーティスト名</option><option value="発行日">発行日</option></select>
+                    </div>
+                    <div>
+                        <label for="musicAlbum">アルバム</label>
+                        <select id="musicAlbum"><option value="">すべてのアルバム</option></select>
+                    </div>
+                    <div>
+                        <label for="musicArtist">アーティスト</label>
+                        <select id="musicArtist"><option value="">すべてのアーティスト</option></select>
+                    </div>
+                    <div>
+                        <label for="musicYear">発行年</label>
+                        <select id="musicYear"><option value="">すべての発行年</option></select>
+                    </div>
+                    <div>
+                        <label for="musicSort">並び替え</label>
+                        <select id="musicSort"><option value="型番">型番</option><option value="アルバム名">アルバム名</option><option value="曲名">曲名</option><option value="原曲名">原曲名</option><option value="番号">番号</option><option value="アーティスト名">アーティスト名</option><option value="発行日" selected>発行日</option></select>
+                    </div>
+                    <div>
+                        <label for="musicDirection">表示順</label>
+                        <select id="musicDirection"><option value="desc">降順</option><option value="asc">昇順</option></select>
+                    </div>
+                    <div>
+                        <label for="musicSize">表示件数</label>
+                        <select id="musicSize"><option value="25">25件</option><option value="50">50件</option><option value="100">100件</option><option value="all">すべて</option></select>
+                    </div>
+                    <div class="music-actions">
+                        <button type="button" id="musicReset">条件をリセット</button>
+                    </div>
+                </form>
+                <noscript>楽曲検索にはJavaScriptを有効にする必要があります。</noscript>
+                <p class="music-result-bar" id="musicCount" role="status" aria-live="polite">楽曲データを読み込んでいます…</p>
+                <div class="table-container music-table-scroll" role="region" aria-label="楽曲検索結果" tabindex="0">
+                    <table id="albumTable" style="width: 100%;" aria-label="楽曲一覧"></table>
+                </div>
+                <div role="navigation" class="music-pagination" aria-label="検索結果のページ">
+                    <button type="button" id="musicPrev" disabled>前へ</button>
+                    <span id="musicPage">1 / 1</span>
+                    <button type="button" id="musicNext" disabled>次へ</button>
+                </div>
+            </section>
             
         </article>
     </main>
@@ -163,7 +183,10 @@
                     <div class="left">
                         <div class="col_half">
                             &copy; <span id="year-range" class="copyright-year" data-start-year="2022">2022</span> Cadence<br>
-                            <a href="../about/index.html">About This Circle</a>
+                            <nav aria-label="フッターナビゲーション">
+                                <a href="../index.html"><strong><span aria-hidden="true">← </span>ポータルへ戻る</strong></a>
+                                &ensp; <a href="../about/index.html">About This Circle</a>
+                            </nav>
                         </div>
                     </div>
 
@@ -187,7 +210,7 @@
     <script src="../js/stkr.js"></script>
     <script src="../js/emoji.js"></script>
     <script src="../js/loader.js"></script>
-    <script src="../js/serch.js"></script>
+    <script type="module" src="../js/features/music-library/controller.js"></script>
     <!-- <script src="js/datasort.js"></script> -->
     <script src="../js/year.js"></script>
     <script src="../js/share.js"></script>

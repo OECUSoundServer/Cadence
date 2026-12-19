@@ -26,6 +26,7 @@
   <!-- Stylesheets -->
   <link rel="stylesheet" href="../css/style2.css" type="text/css">
   <link rel="stylesheet" href="../css/responsive.css" type="text/css">
+  <link rel="stylesheet" href="../css/lineup-search.css" type="text/css">
   <!-- Web CSS -->
   <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
   <!-- Font -->
@@ -141,33 +142,53 @@
 
         <section class="gallery">
           <div class="container">
-            <input type="radio" id="All" name="categories" value="All" checked>
-            <input type="radio" id="new" name="categories" value="new">
-            <input type="radio" id="cd" name="categories" value="cd">
-            <input type="radio" id="card" name="categories" value="card">
-            <input type="radio" id="sticker" name="categories" value="sticker">
-            <input type="radio" id="keyring" name="categories" value="keyring">
-            <input type="radio" id="booth" name="categories" value="booth">
-            <input type="radio" id="bandcamp" name="categories" value="bandcamp">
-            <input type="radio" id="free" name="categories" value="free">
-            <input type="radio" id="other" name="categories" value="other">
-
-            <ol class="filters">
-              <li><label for="All">All</label></li>
-              <li><label for="new">New</label></li>
-              <li><label for="cd">CD</label></li>
-              <li><label for="card">ポストカード</label></li>
-              <li><label for="sticker">ステッカー</label></li>
-              <li><label for="keyring">キーホルダー</label></li>
-              <li><label for="booth">BOOTH</label></li>
-              <li><label for="bandcamp">Bandcamp</label></li>
-              <li><label for="free">無料・特典</label></li>
-              <li><label for="other">その他</label></li>
-              <button class="custom-button-button" id="sortButton"><i class="fas fa-random"></i></button>
-            </ol>
-
+            <div class="lineup-search" id="lineupSearch">
+              <form id="lineupSearchForm" role="search">
+                <fieldset id="lineupFields" disabled>
+                  <div class="lineup-fields">
+                    <div class="lineup-query">
+                      <label for="lineupQuery">キーワード（空白で複数指定）</label>
+                      <input type="search" id="lineupQuery" placeholder="作品名・型番・セット内容など" autocomplete="off">
+                    </div>
+                    <div>
+                      <label for="lineupMin">最低価格（円）</label>
+                      <input type="number" id="lineupMin" min="0" step="1" placeholder="指定なし">
+                    </div>
+                    <div>
+                      <label for="lineupMax">最高価格（円）</label>
+                      <input type="number" id="lineupMax" min="0" step="1" placeholder="指定なし">
+                    </div>
+                    <div>
+                      <label for="lineupSort">並び替え</label>
+                      <select id="lineupSort"><option value="lineup">お品書き順</option><option value="new-first">新作優先</option><option value="price-asc">価格の安い順</option><option value="price-desc">価格の高い順</option><option value="title-asc">作品名（昇順）</option><option value="title-desc">作品名（降順）</option></select>
+                    </div>
+                    <div class="lineup-reset"><button type="button" id="lineupReset">条件をリセット</button></div>
+                  </div>
+                  <div class="lineup-tag-options">
+                    <strong>タグ（複数選択）</strong>
+                    <label for="lineupMatch">一致条件</label>
+                    <select id="lineupMatch"><option value="all">すべてに一致（AND）</option><option value="any">いずれかに一致（OR）</option></select>
+                  </div>
+                  <ol class="filters">
+                  <li><button type="button" data-lineup-tag="All" aria-pressed="true">All</button></li>
+                  <li><button type="button" data-lineup-tag="new" aria-pressed="false">新作（New）</button></li>
+                  <li><button type="button" data-lineup-tag="cd" aria-pressed="false">CD</button></li>
+                  <li><button type="button" data-lineup-tag="card" aria-pressed="false">ポストカード</button></li>
+                  <li><button type="button" data-lineup-tag="sticker" aria-pressed="false">ステッカー</button></li>
+                  <li><button type="button" data-lineup-tag="keyring" aria-pressed="false">キーホルダー</button></li>
+                  <li><button type="button" data-lineup-tag="booth" aria-pressed="false">BOOTH</button></li>
+                  <li><button type="button" data-lineup-tag="bandcamp" aria-pressed="false">Bandcamp</button></li>
+                  <li><button type="button" data-lineup-tag="free" aria-pressed="false">無料・特典</button></li>
+                  <li><button type="button" data-lineup-tag="other" aria-pressed="false">その他</button></li>
+                  <li><button type="button" data-lineup-tag="set" aria-pressed="false">セット</button></li>
+                  </ol>
+                </fieldset>
+              </form>
+              <p id="lineupStatus" class="lineup-status" role="status" aria-live="polite">頒布情報を読み込んでいます…</p>
+            </div>
+            
             <!-- JSがここを差し替えます -->
-            <ol class="targets">
+            <ol class="targets lineup-targets" aria-label="頒布作品一覧">
               <li class="target" data-category="cd">
                 <figure>
                   <div class="portfolio-overlay">
@@ -203,7 +224,10 @@
                   <div class="left">
                       <div class="col_half">
                           &copy; <span id="year-range" class="copyright-year" data-start-year="2022">2022</span> Cadence<br>
-                          <a href="../about/index.html">About This Circle</a>
+                          <nav aria-label="フッターナビゲーション">
+                              <a href="../index.html"><strong><span aria-hidden="true">← </span>ポータルへ戻る</strong></a>
+                              &ensp; <a href="../about/index.html">About This Circle</a>
+                          </nav>
                       </div>
                   </div>
 
@@ -227,10 +251,9 @@
   <script src="../js/stkr.js"></script>
   <script src="../js/emoji.js"></script>
   <script src="../js/loader.js"></script>
-  <script src="../js/sort.js"></script>
   <script src="../js/share.js"></script>
   <script src="../js/year.js"></script>
-  <script src="../js/event-injector.js"></script>
+  <script type="module" src="../js/event-injector.js"></script>
 </body>
 
 </html>

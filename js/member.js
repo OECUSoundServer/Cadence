@@ -1,6 +1,16 @@
-const MEMBERS_JSON = "../data/members.json"; // 置き場所に合わせて調整
+/**
+ * @file member.js
+ * @brief メンバー情報の取得・並べ替え・カード表示を管理する。
+ * @details 共通基盤からHTTP、DOM初期化、テキスト処理を利用する。
+ */
+import { fetchJson } from "./core/http.js";
+import { onDomReady } from "./core/dom.js";
+import { escapeHtml } from "./core/text.js";
 
-// key → Font Awesome + 表示名
+/** @type {string} ページを基準としたメンバー情報JSONのパス。 */
+const MEMBERS_JSON = "../data/members.json";
+
+/** @type {Object<string, {icon: string, label: string}>} SNS名と表示アイコンの対応。 */
 const SOCIAL_MAP = {
   twitter: { icon: "fab fa-x-twitter", label: "X" },
   pixiv: { icon: "fas fa-palette", label: "pixiv" },
@@ -14,21 +24,19 @@ const SOCIAL_MAP = {
   twitch: { icon: "fa-brands fa-twitch", label: "Twitch"},
 };
 
-function escapeHtml(s) {
-  return String(s)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;");
-}
-
+/**
+ * @brief SNSリンクのHTMLを生成する。
+ * @param {Object<string, string>} [sns={}] SNSの種類とURL
+ * @returns {string} 共有リンクのHTML
+ */
 function socialLinks(sns = {}) {
   const items = Object.entries(sns)
     .filter(([, url]) => !!url)
     .map(([k, url]) => {
       const m = SOCIAL_MAP[k] || { icon: "fas fa-link", label: k };
-      return `<a href="${esc(url)}" target="_blank" rel="noopener">
+      return `<a href="${escapeHtml(url)}" target="_blank" rel="noopener">
                 <i class="${m.icon}" aria-hidden="true"></i><span>${
-        m.label
+        escapeHtml(m.label)
       }</span>
               </a>`;
     });
@@ -37,7 +45,12 @@ function socialLinks(sns = {}) {
     : "";
 }
 
-function toMemberCard(m) {
+/**
+ * @brief メンバー1人分のカードを生成する。
+ * @param {Object} m メンバー情報
+ * @returns {string} カードHTML
+ */
+export function toMemberCard(m) {
   const roleClass =
     m.role_key === "lead"
       ? "role-lead"
@@ -52,11 +65,11 @@ function toMemberCard(m) {
       : "";
 
   const avatar = m.avatar
-    ? `<img src="${esc(m.avatar)}" alt="${esc(m.name)}のアイコン">`
+    ? `<img src="${escapeHtml(m.avatar)}" alt="${escapeHtml(m.name)}のアイコン">`
     : `<i class="fa-regular fa-user" aria-hidden="true"></i>`;
 
   const tags = (m.tags || [])
-    .map((t) => `<span class="member-tag">#${esc(t)}</span>`)
+    .map((t) => `<span class="member-tag">#${escapeHtml(t)}</span>`)
     .join("");
 
   return `
@@ -65,33 +78,36 @@ function toMemberCard(m) {
       <div class="member-avatar">${avatar}</div>
       <div class="member-head">
         <div class="member-headline">
-          <span class="member-name">${esc(m.name)}</span>
-          <span class="member-role"><i class="fa-solid fa-paw"></i>${esc(
+          <span class="member-name">${escapeHtml(m.name)}</span>
+          <span class="member-role"><i class="fa-solid fa-paw"></i>${escapeHtml(
             m.role
           )}</span>
         </div>
-        ${m.kana ? `<div class="member-kana">(${esc(m.kana)})</div>` : ""}
+        ${m.kana ? `<div class="member-kana">(${escapeHtml(m.kana)})</div>` : ""}
       </div>
     </div>
 
     ${
       m.bio ? `<p class="member-bio">${m.bio}</p>` : ""
-    }   <!-- ← escapeしない -->
+    }   <!-- サイト管理者が編集する既存のbio HTMLを保持 -->
     ${tags ? `<div class="member-tags">${tags}</div>` : ""}
     ${socialLinks(m.social)}
   </article>
 `.trim();
 }
 
-async function initMembers() {
+/**
+ * @brief メンバー情報を読み込み、カード一覧を描画する。
+ * @returns {Promise<void>}
+ */
+export async function initMembers() {
   const root = document.getElementById("member-grid");
   const empty = document.querySelector("#members .no-members");
   if (!root) return;
 
   try {
-    const res = await fetch(MEMBERS_JSON, { cache: "no-store" });
-    if (!res.ok) throw new Error("failed to load members.json");
-    const data = await res.json();
+    const data = await fetchJson(MEMBERS_JSON, { cache: "no-store" });
+    if (!Array.isArray(data)) throw new TypeError("members.jsonの形式が不正です。");
 
     // 並び順：役職優先→表示順→名前
     const roleOrder = { lead: 0, sub: 1, fin: 2, member: 3, subguest: 5, guest: 4 };
@@ -112,4 +128,4 @@ async function initMembers() {
     if (empty) empty.style.display = "block";
   }
 }
-document.addEventListener("DOMContentLoaded", initMembers);
+onDomReady(initMembers);

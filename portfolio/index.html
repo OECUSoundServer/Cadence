@@ -35,6 +35,7 @@
         <!-- Stylesheets -->
         <link rel="stylesheet" href="../css/style2.css" type="text/css" />
         <link rel="stylesheet" href="../css/responsive.css" type="text/css" />
+        <link rel="stylesheet" href="../css/portfolio-search.css" type="text/css" />
 
         <!-- Slider CSS -->
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
@@ -123,96 +124,71 @@
 				<div>
 					<h2 class="title DotGothic16"><i class="far fa-newspaper"></i> 記事一覧</h2>
 				
-					<section class="gallery">
-						<center>All Tag</center>
+					<section class="gallery portfolio-search" id="portfolioSearch">
+						
 						<div class="container">
-							<input type="radio" id="All" name="categories" value="All" checked>
-							<input type="radio" id="new" name="categories" value="new">
-							<input type="radio" id="sound" name="categories" value="sound">
-							<input type="radio" id="event" name="categories" value="event">
-							<input type="radio" id="movie" name="categories" value="movie">
-							<input type="radio" id="game" name="categories" value="game">
-							<input type="radio" id="doujin" name="categories" value="doujin">
-							<input type="radio" id="other" name="categories" value="other">
-							<input type="radio" id="booth" name="categories" value="booth">
-							<!-- <input type="radio" id="bandcamp" name="categories" value="bandcamp"> -->
-							<input type="radio" id="discontinued" name="categories" value="discontinued">
-							<input type="radio" id="free" name="categories" value="free">
-							<input type="radio" id="cd" name="categories" value="cd">
-							<input type="radio" id="card" name="categories" value="card">
-			                <input type="radio" id="sticker" name="categories" value="sticker">
-			                <input type="radio" id="keyring" name="categories" value="keyring">
-							<input type="radio" id="blog" name="categories" value="blog">
-							<input type="radio" id="oshinagaki" name="categories" value="oshinagaki">
-							<input type="radio" id="entertainment" name="categories" value="entertainment">
-							<input type="radio" id="furry" name="categories" value="furry">
-							<input type="radio" id="touhou" name="categories" value="touhou">
-							<input type="radio" id="youshouyan" name="categories" value="youshouyan">
-							<input type="radio" id="changed" name="categories" value="changed">
-							<input type="radio" id="oneshot" name="categories" value="oneshot">
-							<input type="radio" id="klonoa" name="categories" value="klonoa">
-							<input type="radio" id="kirby" name="categories" value="kirby">
-							<input type="radio" id="bluearchive" name="categories" value="bluearchive">
-							<ol class="filters" style="padding-left: 0; margin: 2px 0 2px 0; font-size: small;">
-								<li><label for="All"><i class="fas fa-hashtag"></i>All</label></li>
-								<li><label for="new"><i class="fas fa-hashtag"></i>新着</label></li>
-								<li><label for="sound"><i class="fas fa-hashtag"></i>サウンド</label></li>
-								<li><label for="event"><i class="fas fa-hashtag"></i>イベント</label></li>
-								<li><label for="movie"><i class="fas fa-hashtag"></i>映像</label></li>
-								<li><label for="game"><i class="fas fa-hashtag"></i>ゲーム</label></li>
-								<li><label for="doujin"><i class="fas fa-hashtag"></i>同人誌</label></li>
-								<li><label for="blog"><i class="fas fa-hashtag"></i>ブログ</label></li>
-								<li><label for="other"><i class="fas fa-hashtag"></i>その他</label></li>
-								<li><label for="booth"><i class="fas fa-hashtag"></i>BOOTH</label></li>
-								<li><label for="discontinued"><i class="fas fa-hashtag"></i>在庫切れ</label></li>
-								<li><label for="free"><i class="fas fa-hashtag"></i>無料・特典</label></li>
-								<li><label for="cd"><i class="fas fa-hashtag"></i>CD</label></li>
-								<li><label for="card"><i class="fas fa-hashtag"></i>カード</label></li>
-								<li><label for="sticker"><i class="fas fa-hashtag"></i>ステッカー</label></li>
-								<li><label for="keyring"><i class="fas fa-hashtag"></i>アクリルグッズ</label></li>
-								<li><label for="oshinagaki"><i class="fas fa-hashtag"></i>お品書き</label></li>
-								<li><label for="entertainment"><i class="fas fa-hashtag"></i>エンタメ</label></li>
-								<li><label for="furry"><i class="fas fa-hashtag"></i>ケモノ</label></li>
-								<li><label for="touhou"><i class="fas fa-hashtag"></i>東方</label></li>
-								<li><label for="youshouyan"><i class="fas fa-hashtag"></i>有兽焉</label></li>
-								<li><label for="changed"><i class="fas fa-hashtag"></i>Changed</label></li>
-								<li><label for="oneshot"><i class="fas fa-hashtag"></i>OneShot</label></li>
-								<li><label for="klonoa"><i class="fas fa-hashtag"></i>風のクロノア</label></li>
-								<li><label for="kirby"><i class="fas fa-hashtag"></i>星のカービィ</label></li>
-								<li><label for="bluearchive"><i class="fas fa-hashtag"></i>ブルーアーカイブ</label></li>
+							<form id="portfolioSearchForm" class="portfolio-fields" role="search">
+                                <div class="portfolio-keyword">
+                                    <label for="portfolioQuery">キーワード（空白で複数指定）</label>
+                                    <input type="search" id="portfolioQuery" placeholder="作品名・イベント名・タグなど" autocomplete="off">
+                                </div>
+                                <div>
+                                    <label for="portfolioField">検索対象</label>
+                                    <select id="portfolioField"><option value="all">すべての項目</option><option value="title">作品名</option><option value="caption">説明・イベント情報</option><option value="tag">タグ</option></select>
+                                </div>
+                                <div>
+                                    <label for="portfolioYear">発行年</label>
+                                    <select id="portfolioYear"><option value="">すべての年</option></select>
+                                </div>
+                                <div>
+                                    <label for="portfolioSort">並び替え</label>
+                                    <select id="portfolioSort"><option value="newest">新しい順</option><option value="oldest">古い順</option><option value="title-asc">作品名（昇順）</option><option value="title-desc">作品名（降順）</option></select>
+                                </div>
+                                <div>
+                                    <label for="portfolioSize">表示件数</label>
+                                    <select id="portfolioSize"><option value="12">12件</option><option value="24">24件</option><option value="48">48件</option><option value="all">すべて</option></select>
+                                </div>
+                                <div class="portfolio-reset"><button type="button" id="portfolioReset">条件をリセット</button></div>
+                            </form>
+                            <div class="portfolio-tag-options">
+                                <strong>タグ（複数選択）</strong>
+                                <label for="portfolioMatch">一致条件</label>
+                                <select id="portfolioMatch"><option value="all">すべてに一致（AND）</option><option value="any">いずれかに一致（OR）</option></select>
+                            </div>
+                            <ol class="filters" style="padding-left: 0; margin: 2px 0 2px 0; font-size: small;">
+								<li><button type="button" data-portfolio-tag="All" aria-pressed="true"><i class="fas fa-hashtag"></i>All</button></li>
+								<li><button type="button" data-portfolio-tag="new" aria-pressed="false"><i class="fas fa-hashtag"></i>新着</button></li>
+								<li><button type="button" data-portfolio-tag="sound" aria-pressed="false"><i class="fas fa-hashtag"></i>サウンド</button></li>
+								<li><button type="button" data-portfolio-tag="event" aria-pressed="false"><i class="fas fa-hashtag"></i>イベント</button></li>
+								<li><button type="button" data-portfolio-tag="movie" aria-pressed="false"><i class="fas fa-hashtag"></i>映像</button></li>
+								<li><button type="button" data-portfolio-tag="game" aria-pressed="false"><i class="fas fa-hashtag"></i>ゲーム</button></li>
+								<li><button type="button" data-portfolio-tag="doujin" aria-pressed="false"><i class="fas fa-hashtag"></i>同人誌</button></li>
+								<li><button type="button" data-portfolio-tag="blog" aria-pressed="false"><i class="fas fa-hashtag"></i>ブログ</button></li>
+								<li><button type="button" data-portfolio-tag="other" aria-pressed="false"><i class="fas fa-hashtag"></i>その他</button></li>
+								<li><button type="button" data-portfolio-tag="booth" aria-pressed="false"><i class="fas fa-hashtag"></i>BOOTH</button></li>
+								<li><button type="button" data-portfolio-tag="discontinued" aria-pressed="false"><i class="fas fa-hashtag"></i>在庫切れ</button></li>
+								<li><button type="button" data-portfolio-tag="free" aria-pressed="false"><i class="fas fa-hashtag"></i>無料・特典</button></li>
+								<li><button type="button" data-portfolio-tag="cd" aria-pressed="false"><i class="fas fa-hashtag"></i>CD</button></li>
+								<li><button type="button" data-portfolio-tag="card" aria-pressed="false"><i class="fas fa-hashtag"></i>カード</button></li>
+								<li><button type="button" data-portfolio-tag="sticker" aria-pressed="false"><i class="fas fa-hashtag"></i>ステッカー</button></li>
+								<li><button type="button" data-portfolio-tag="keyring" aria-pressed="false"><i class="fas fa-hashtag"></i>アクリルグッズ</button></li>
+								<li><button type="button" data-portfolio-tag="oshinagaki" aria-pressed="false"><i class="fas fa-hashtag"></i>お品書き</button></li>
+								<li><button type="button" data-portfolio-tag="entertainment" aria-pressed="false"><i class="fas fa-hashtag"></i>エンタメ</button></li>
+								<li><button type="button" data-portfolio-tag="furry" aria-pressed="false"><i class="fas fa-hashtag"></i>ケモノ</button></li>
+								<li><button type="button" data-portfolio-tag="touhou" aria-pressed="false"><i class="fas fa-hashtag"></i>東方</button></li>
+								<li><button type="button" data-portfolio-tag="youshouyan" aria-pressed="false"><i class="fas fa-hashtag"></i>有兽焉</button></li>
+								<li><button type="button" data-portfolio-tag="changed" aria-pressed="false"><i class="fas fa-hashtag"></i>Changed</button></li>
+								<li><button type="button" data-portfolio-tag="oneshot" aria-pressed="false"><i class="fas fa-hashtag"></i>OneShot</button></li>
+								<li><button type="button" data-portfolio-tag="klonoa" aria-pressed="false"><i class="fas fa-hashtag"></i>風のクロノア</button></li>
+								<li><button type="button" data-portfolio-tag="kirby" aria-pressed="false"><i class="fas fa-hashtag"></i>星のカービィ</button></li>
+								<li><button type="button" data-portfolio-tag="bluearchive" aria-pressed="false"><i class="fas fa-hashtag"></i>ブルーアーカイブ</button></li>
 							</ol>
 
-							<center><h3 style="margin-top: 5px;">「<span id="selectedCategory"></span>」のカテゴリ一覧：<span id="selectedTagCount"></span>件</h3></center>
+							<center><h3 id="portfolioStatus" role="status" aria-live="polite" style="margin-top: 5px;"><span id="selectedCategory">All</span>：<span id="selectedTagCount">読み込み中…</span><span id="portfolioRange"></span></h3></center>
 							
-							<ol class="targets" style="padding-left: 0;">
-								<!-- <li class="target" data-category="other">
-									<figure>
-										<div class="portfolio-overlay">
-											<a href="../special/dl.html"> <img src="../img/yellow.png" alt=""> </a>
-											<div class="hover-mask">
-												<p>
-												<div class="circle">
-													<h2><a href="../img/yellow.png"><i class="fa fa-plus"></i></a></h2>
-												</div>
-				
-												<div class="circle">
-													<h2><a href="../special/dl.html"><i class="fa fa-bars"></i></a></h2>
-												</div>
-												</p>
-											</div>
-										</div>
-										<h2 class="target-title"> <a href="../special/dl.html">DLC</a> </h2>
-										<ol class="target-categories">
-											<li><strong class="label label-default" data-category="other" onclick="document.getElementById('other').click();"><i class="fas fa-hashtag"></i>その他</strong></li>
-											<time datetime="2022-06-29"></time>
-										</ol>
-										<figcaption>DLC</figcaption>
-										<figcaption>2022/06/29</figcaption>
-									</figure>
-								</li> -->
-							</ol>
-						</div>
-					</section>
+							<ol class="targets" style="padding-left: 0;" aria-label="作品一覧"></ol>
+                        </div>
+                    </section>
 				</div>
 				<!-- グリッド -->
 				<div id="grid" class="grid" aria-live="polite"></div>
@@ -233,7 +209,10 @@
 		                <div class="left">
 		                    <div class="col_half">
 		                        &copy; <span id="year-range" class="copyright-year" data-start-year="2022">2022</span> Cadence<br>
-		                        <a href="../about/index.html">About This Circle</a>
+		                        <nav aria-label="フッターナビゲーション">
+		                            <a href="../index.html"><strong><span aria-hidden="true">← </span>ポータルへ戻る</strong></a>
+		                            &ensp; <a href="../about/index.html">About This Circle</a>
+		                        </nav>
 		                    </div>
 		                </div>
 
@@ -257,13 +236,9 @@
 		<script src="../js/stkr.js"></script>
 		<script src="../js/emoji.js"></script>
 		<script src="../js/loader.js"></script>
-		<script src="../js/new.js"></script>
-		<script src="../js/tag.js"></script>
-        <script src="../js/settag.js"></script>
 		<script src="../js/share.js"></script>
 		<script src="../js/year.js"></script>
-		<script src="../js/portfolio.js"></script>
-		<script src="../js/portfolio-filter.js" defer></script>
+		<script type="module" src="../js/portfolio.js"></script>
 	</body>
 </html>
 

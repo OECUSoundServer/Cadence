@@ -1,307 +1,121 @@
-// ===== 設定 =====
-const DATA_URL = "./data.json";
-const PAGE_SIZE = 12; // 1ページの件数
-const NEW_DAYS = 14;  // New表示日数（2週間）
+/** @file portfolio.js @brief 作品一覧の検索条件・操作・画面更新を管理する。 */
+import { onDomReady } from "./core/dom.js";
+import { fetchJson } from "./core/http.js";
+import { defaultState, prepareItems, getYears, filterItems, sortItems, paginate, readState, stateURL } from "./features/portfolio/model.js";
+import { toTargetHTML, renderPager } from "./features/portfolio/renderer.js";
 
-// 要素
-const $targets = document.querySelector(".targets");
-const $pager = document.getElementById("pager");
-const $selectedCategory = document.getElementById("selectedCategory");
-const $selectedTagCount = document.getElementById("selectedTagCount");
-const $catRadios = document.querySelectorAll('input[name="categories"]');
-
-const LABELS = {
-  All: "All",
-  new: "新着",
-  sound: "サウンド",
-  event: "イベント",
-  movie: "映像",
-  game: "ゲーム",
-  doujin: "同人誌",
-  other: "その他",
-  booth: "BOOTH",
-  discontinued: "在庫切れ",
-  free: "無料・特典",
-  cd: "CD",
-  card: "ポストカード",
-  sticker: "ステッカー",
-  keyring: "アクリルグッズ",
-  blog: "ブログ",
-  oshinagaki: "お品書き",
-  entertainment: "エンタメ",
-  furry: "ケモノ",
-  touhou: "東方",
-  youshouyan: "有兽焉",
-  changed: "Changed",
-  oneshot: "OneShot",
-  klonoa: "風のクロノア",
-  kirby: "星のカービィ",
-  bluearchive: "ブルーアーカイブ",
-};
-
-let ALL = [];
-let view = { list: [], page: 1, cat: "All" };
-
-init();
-
-async function init() {
-  if (!$targets) return;
-  try {
-    const res = await fetch(DATA_URL, { cache: "no-store" });
-    if (!res.ok) throw new Error("failed to load data.json");
-    ALL = await res.json();
-
-    // デフォは新しい順
-    ALL.sort((a, b) => new Date(b.date) - new Date(a.date));
-
-    // クエリから状態復元
-    applyQuery();
-
-    // 初回描画
-    renderAll();
-
-    // カテゴリ変更
-    $catRadios.forEach((r) => {
-      r.addEventListener("change", () => {
-        view.cat = r.value || "All";
-        view.page = 1;
-        syncQuery();
-        renderAll();
-      });
-    });
-
-    // ページャ
-    $pager?.addEventListener("click", (e) => {
-      const b = e.target.closest("button[data-page]");
-      if (!b) return;
-      view.page = +b.dataset.page;
-
-      // cat=new などもURLに保持
-      syncQuery();
-
-      renderList();
-      scrollToTargets();
-    });
-  } catch (err) {
-    console.error(err);
-    $targets.innerHTML = "<li><p>作品データを読み込めませんでした。</p></li>";
-  }
-}
-
-function applyQuery() {
-  const u = new URL(location.href);
-  const cat = u.searchParams.get("cat") || "All";
-  const page = +(u.searchParams.get("page") || 1);
-  view.cat = cat;
-  view.page = Math.max(1, page);
-
-  // ラジオも同期
-  const radio =
-    [...$catRadios].find((r) => r.value === cat) ||
-    [...$catRadios].find((r) => r.id === "All");
-  radio && (radio.checked = true);
-}
-
-function syncQuery(includeCat = true) {
-  const u = new URL(location.href);
-  if (includeCat) {
-    view.cat && view.cat !== "All"
-      ? u.searchParams.set("cat", view.cat)
-      : u.searchParams.delete("cat");
-  }
-  u.searchParams.set("page", view.page);
-  history.replaceState(null, "", u.toString());
-}
-
-function renderAll() {
-  // フィルタ
-  let list = ALL;
-
-  // 新着カテゴリ
-  if (view.cat === "new") {
-    list = list.filter((item) => isNewItem(item.date));
-  } else if (view.cat && view.cat !== "All") {
-    list = list.filter((item) => (item.categories || []).includes(view.cat));
-  }
-
-  // Allカテゴリのときだけpinを先頭に
-  if (view.cat === "All") {
-    pinFirst(list);
-  }
-
-  view.list = list;
-
-  // 見出しの件数
-  const label = LABELS[view.cat] || view.cat;
-  $selectedCategory && ($selectedCategory.textContent = label);
-  $selectedTagCount && ($selectedTagCount.textContent = String(list.length));
-
-  // ページの範囲
-  const pages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
-  if (view.page > pages) view.page = pages;
-
-  renderList();
-  renderPager(pages);
-}
-
-function renderList() {
-  const start = (view.page - 1) * PAGE_SIZE;
-  const items = view.list.slice(start, start + PAGE_SIZE);
-  $targets.innerHTML =
-    items.map(toTargetHTML).join("") ||
-    "<li><p>該当する作品がありません。</p></li>";
-}
-
-function renderPager(pages) {
-  if (!$pager) return;
-  if (pages <= 1) {
-    $pager.innerHTML = "";
-    return;
-  }
-  let html = "";
-  for (let p = 1; p <= pages; p++) {
-    const active = p === view.page ? " is-active" : "";
-    html += `
-      <button class="page-btn${active}" data-page="${p}" aria-label="ページ ${p}">
-        <i class="fas fa-paw" aria-hidden="true"></i>
-        <span class="num">${p}</span>
-      </button>
-    `;
-  }
-  $pager.innerHTML = html;
-}
-
-function toTargetHTML(item) {
-  // ★ ここが重要：新着なら data-category に new を含める（CSSフィルタ対策）
-  const isNew = isNewItem(item.date);
-  const cats = [...(item.categories || []), ...(isNew ? ["new"] : [])].join(" ");
-
-  const timeISO = item.date
-    ? `      <time datetime="${item.date}"></time>\n`
-    : "";
-
-  const labels = (item.categories || [])
-    .map((cat) => {
-      const cls = labelClass(cat);
-      const ja = LABELS[cat] || cat;
-      return `<li><strong class="${cls}" data-category="${cat}" onclick="document.getElementById('${cat}').click();"><i class="fas fa-hashtag"></i>${ja}</strong></li>`;
-    })
-    .join("");
-
-  // Newバッジクリックで「新着」フィルタへ切替
-  const newBadge = isNew
-    ? `<li><strong class="label label-new" data-category="new" onclick="document.getElementById('new').click();"><i class="fas fa-bolt"></i>New</strong></li>`
-    : "";
-
-  const btns = (item.buttons || [])
-    .map((b) => {
-      const klass = b.class || "button button-3d button-mini button-rounded";
-      return `<a href="${esc(b.href)}" class="${klass}" style="color:#fff;">${esc(
-        b.label
-      )}</a>`;
-    })
-    .join("\n        ");
-
-  const squareWrapStart = item.squareImage
-    ? '<div class="portfolio-overlay square-image">'
-    : '<div class="portfolio-overlay">';
-
-  const captions = (item.captions || [])
-    .map((c) => `<figcaption>${esc(c)}</figcaption>`)
-    .join("\n        ");
-
-  return `
-<li class="target" data-category="${esc(cats)}">
-  <figure>
-    ${squareWrapStart}
-      <a href="${esc(item.href || "#")}"> <img src="${esc(
-    item.image || "https://oecusoundserver.github.io/Cadence/img/yellow.png"
-  )}" alt=""> </a>
-      <div class="hover-mask">
-        <p>
-          <div class="circle">
-            <h2><a href="${esc(
-              item.fullImage || item.image || "https://oecusoundserver.github.io/Cadence/img/yellow.png"
-            )}"><i class="fa fa-plus"></i></a></h2>
-          </div>
-          <div class="circle">
-            <h2><a href="${esc(item.href || "#")}"><i class="fa fa-bars"></i></a></h2>
-          </div>
-        </p>
-      </div>
-    </div>
-    ${
-      btns
-        ? `
-    ${btns}
-    `
-        : ""
+/** @brief 作品一覧を初期化する。 */
+export async function initPortfolio() {
+    const gallery=document.getElementById("portfolioSearch");
+    const targets=gallery?.querySelector(".targets");
+    if(!targets||targets.dataset.ready)return;
+    targets.dataset.ready="true";
+    const pager=document.getElementById("pager");
+    const categoryLabel=document.getElementById("selectedCategory");
+    const countLabel=document.getElementById("selectedTagCount");
+    const rangeLabel=document.getElementById("portfolioRange");
+    const form=document.getElementById("portfolioSearchForm");
+    const controls={
+        query:document.getElementById("portfolioQuery"),field:document.getElementById("portfolioField"),
+        year:document.getElementById("portfolioYear"),sort:document.getElementById("portfolioSort"),
+        size:document.getElementById("portfolioSize"),match:document.getElementById("portfolioMatch")
+    };
+    const reset=document.getElementById("portfolioReset");
+    const tags=[...gallery.querySelectorAll("button[data-portfolio-tag]")];
+    const labels=new Map(tags.map(button=>[button.dataset.portfolioTag,button.textContent.trim()]));
+    const categories=[...labels.keys()];
+    let state=readState(location.href,categories);
+    // データ取得前は条件変更を受け付けない。
+    for(const control of [...Object.values(controls),...tags,reset])control.disabled=true;
+    form.addEventListener("submit",event=>event.preventDefault());
+    try{
+        const items=prepareItems(await fetchJson(new URL("../portfolio/data.json",import.meta.url),{cache:"no-store"}));
+        const years=getYears(items);
+        for(const year of years){
+            const option=document.createElement("option");
+            option.value=year;option.textContent=year+"年";controls.year.appendChild(option);
+        }
+        function render(historyMode="replace"){
+            if(!years.includes(state.year))state.year="";
+            const now=new Date();
+            const matches=sortItems(filterItems(items,state,now,labels),state);
+            const result=paginate(matches,state.page,state.size);
+            state.page=result.page;
+            for(const [key,control] of Object.entries(controls)){
+                if(control.value!==state[key])control.value=state[key];
+            }
+            for(const button of tags){
+                const category=button.dataset.portfolioTag;
+                const active=category==="All"?state.categories.length===0:state.categories.includes(category);
+                button.setAttribute("aria-pressed",String(active));
+            }
+            const separator=state.match==="any"?" または ":" ＋ ";
+            categoryLabel.textContent=state.categories.length?state.categories.map(c=>labels.get(c)||c).join(separator):"All";
+            countLabel.textContent=result.count+" / "+items.length+" 件";
+            rangeLabel.textContent=result.count?"（"+result.start+"–"+result.end+" 件表示）":"";
+            targets.innerHTML=result.items.map(item=>toTargetHTML(item,labels,now)).join("")
+                || '<li class="portfolio-empty"><p>条件に一致する作品がありません。</p></li>';
+            renderPager(pager,result.page,result.pages);
+            const url=stateURL(location.href,state);
+            if(url.href!==location.href){
+                if(historyMode==="push")history.pushState(history.state,"",url.href);
+                else if(historyMode==="replace")history.replaceState(history.state,"",url.href);
+            }
+        }
+        function change(key,value,mode="push"){
+            if(state[key]===value)return;
+            state[key]=value;state.page=1;render(mode);
+        }
+        /** @brief Allでタグ条件のみ解除。それ以外は複数選択の切り替え。 */
+        function toggle(category){
+            if(!categories.includes(category))return;
+            if(category==="All")state.categories=[];
+            else if(state.categories.includes(category))state.categories=state.categories.filter(c=>c!==category);
+            else state.categories=[...state.categories,category];
+            state.page=1;render("push");
+        }
+        for(const button of tags)button.addEventListener("click",()=>toggle(button.dataset.portfolioTag));
+        controls.query.addEventListener("input",event=>{
+            if(!event.isComposing)change("query",controls.query.value,"replace");
+        });
+        controls.query.addEventListener("compositionend",()=>change("query",controls.query.value,"replace"));
+        form.addEventListener("submit",()=>change("query",controls.query.value,"replace"));
+        for(const [key,control] of Object.entries(controls)){
+            if(key!=="query")control.addEventListener("change",()=>change(key,control.value));
+        }
+        reset.addEventListener("click",()=>{
+            state=defaultState();render("push");controls.query.focus();
+        });
+        function activateTag(event){
+            const tag=event.target.closest("[data-filter-category]");
+            if(!tag)return;
+            if(event.type==="keydown"&&event.key!=="Enter"&&event.key!==" ")return;
+            event.preventDefault();
+            const category=tag.dataset.filterCategory;
+            // カード内タグからも同じ検索条件を操作できる。
+            toggle(category);
+            tags.find(button=>button.dataset.portfolioTag===category)?.focus();
+        }
+        targets.addEventListener("click",activateTag);
+        targets.addEventListener("keydown",activateTag);
+        pager?.addEventListener("click",event=>{
+            const button=event.target.closest("button[data-page]");
+            if(!button)return;
+            state.page=Number(button.dataset.page);render("push");
+            pager.querySelector('[aria-current="page"]')?.focus({preventScroll:true});
+            const y=gallery.getBoundingClientRect().top+window.scrollY-80;
+            window.scrollTo({top:y,behavior:"smooth"});
+        });
+        window.addEventListener("popstate",()=>{
+            state=readState(location.href,categories);render("none");
+        });
+        state=readState(location.href,categories);
+        render();
+        for(const control of [...Object.values(controls),...tags,reset])control.disabled=false;
+    }catch(error){
+        console.error(error);
+        countLabel.textContent="取得失敗";
+        targets.innerHTML='<li class="portfolio-empty"><p>作品データを読み込めませんでした。再読み込みしてください。</p></li>';
     }
-    <h2 class="target-title"> <a href="${esc(item.href || "#")}">${esc(
-    item.title || "作品名"
-  )}</a> </h2>
-    <ol class="target-categories">
-      ${newBadge}
-      ${labels}
-${timeISO}    </ol>
-    ${captions}
-  </figure>
-</li>`.trim();
 }
-
-function labelClass(cat) {
-  if (cat === "new") return "label label-new";
-  if (cat === "sound") return "label label-primary";
-  if (cat === "game") return "label label-success";
-  if (cat === "movie") return "label label-warning";
-  if (cat === "event") return "label label-danger";
-  return "label label-default";
-}
-
-function esc(s) {
-  return (s || "")
-    .toString()
-    .replace(
-      /[&<>"']/g,
-      (c) =>
-        ({
-          "&": "&amp;",
-          "<": "&lt;",
-          ">": "&gt;",
-          '"': "&quot;",
-          "'": "&#39;",
-        }[c])
-    );
-}
-
-// New判定（未来なら常にNew、過去は2週間以内だけNew）
-function isNewItem(dateStr) {
-  if (!dateStr) return false;
-  const d = new Date(dateStr);
-  if (Number.isNaN(d.getTime())) return false;
-
-  const now = new Date();
-  // 日付ベース比較（正午寄せ）
-  const a = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12, 0, 0);
-  const b = new Date(d.getFullYear(), d.getMonth(), d.getDate(), 12, 0, 0);
-
-  const diffDays = (a - b) / (1000 * 60 * 60 * 24);
-
-  return diffDays < 0 || diffDays <= NEW_DAYS;
-}
-
-function scrollToTargets() {
-  const el = document.querySelector(".gallery") || $targets;
-  if (!el) return;
-  const y = el.getBoundingClientRect().top + window.scrollY - 80;
-  window.scrollTo({ top: y, behavior: "smooth" });
-}
-
-function pinFirst(list) {
-  const i = list.findIndex((item) => item.pin);
-  if (i > 0) {
-    const [picked] = list.splice(i, 1);
-    list.unshift(picked);
-  }
-  return list;
-}
+onDomReady(initPortfolio);
