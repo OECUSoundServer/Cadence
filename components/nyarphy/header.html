@@ -1,0 +1,22 @@
+<header class="site-header">
+    <div class="header-inner">
+        <!-- ロゴ -->
+        <a href="{{root}}nyarphy/index.html" class="site-logo">
+            <img src="{{root}}img/nyarphy-logo.png" alt="にゃーふぃーの法則">
+        </a>
+
+        <div class="header-actions">
+            {{include:navigation.html}}
+
+            <!-- 言語切り替え -->
+            <div class="language-switch" role="group" aria-label="Language selection">
+                <button type="button" class="lang-button active" data-lang="ja" aria-pressed="true">
+                    JP
+                </button>
+                <button type="button" class="lang-button" data-lang="en" aria-pressed="false">
+                    EN
+                </button>
+            </div>
+        </div>
+    </div>
+</header>

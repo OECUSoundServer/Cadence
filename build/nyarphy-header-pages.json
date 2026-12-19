@@ -1,0 +1,25 @@
+[
+  {
+    "path": "nyarphy/index.html",
+    "original": "2c651c06e17ea2e8bd566270353d3b8d88c3300b50a94ebbc72c82bc66e90d24",
+    "values": {
+      "homeAnchor": "#welcome",
+      "worksTarget": "index.html#works"
+    }
+  },
+  {
+    "path": "nyarphy/events/index.html",
+    "original": "0eb5b41f521bb6e85fb8ae2872167c4247e5cf70c022e9f763872b9b3da24955"
+  },
+  {
+    "path": "nyarphy/works/index.html",
+    "original": "0eb5b41f521bb6e85fb8ae2872167c4247e5cf70c022e9f763872b9b3da24955",
+    "values": {
+      "worksCurrent": "page"
+    }
+  },
+  {
+    "path": "nyarphy/works/CADB-0002.html",
+    "original": "2c1bbdd52f8df92f320a36409be6e2eea1d37487ecf2db47327f4fa532ec9fc8"
+  }
+]

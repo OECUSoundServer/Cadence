@@ -1,0 +1,29 @@
+<header class="header">
+    <!-- ロゴ -->
+    <div class="logo">
+        <p>
+            <a href="{{root}}cadence.html">
+                <img src="{{root}}img/yellow.png" alt="Cadence_Icon" class="logo">
+            </a>
+        </p>
+    </div>
+
+    <!-- ハンバーガーメニュー -->
+    <div id="hamburger">
+        <div class="icon">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <!-- スマートフォン用ナビゲーション -->
+    <nav class="nav sm">
+        {{include:navigation.html}}
+    </nav>
+
+    <!-- PC用ナビゲーション -->
+    <nav class="nav pc">
+        {{include:navigation.html}}
+    </nav>
+</header>

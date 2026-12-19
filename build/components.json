@@ -1,0 +1,412 @@
+{
+  "components": {
+    "cadence/header": {
+      "template": "cadence/header.html",
+      "pages": [
+        "cadence.html",
+        "about/index.html",
+        "lyrics/l.html",
+        "blog/self-introduction.html",
+        "event/CAD-0002.html",
+        "event/CAD-0004.html",
+        "event/CAD-0005.html",
+        "event/CAD-0006.html",
+        "event/CAD-0007.html",
+        "event/CAD-0008.html",
+        "event/CAD-0009.html",
+        "event/CAD-0010.html",
+        "event/CAD-0011.html",
+        "event/CAD-0012.html",
+        "event/CAD-0013.html",
+        "event/CAD-0014.html",
+        "event/CAD-0015.html",
+        "event/CAD-0016.html",
+        "event/CAD-0017.html",
+        "event/CAD-0018.html",
+        "event/index.html",
+        "event/Nawafes.html",
+        "event/SDFirst.html",
+        "event/SoundStudy.html",
+        "event/taikenkai.html",
+        "event/vocakore2025.html",
+        "link.html",
+        "lyrics/index.html",
+        "Other/index.html",
+        "Other/list.html",
+        "portfolio/CADB-0001.html",
+        "portfolio/CADB-0002.html",
+        "portfolio/fatty.html",
+        "portfolio/index.html",
+        "portfolio/vocaeri.html",
+        "portfolio/vocakore.html",
+        "sample.html",
+        "special/bosyu.html",
+        "special/DiceTimeJelly.html",
+        "special/dl.html",
+        "special/dlc.html",
+        "thanks.html"
+      ]
+    },
+    "cadence/footer": {
+      "template": "cadence/footer.html",
+      "defaults": {
+        "hashtags": "Cadence"
+      },
+      "pages": [
+        {
+          "path": "cadence.html",
+          "values": {
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "about/index.html",
+          "values": {
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "lyrics/l.html",
+          "values": {
+            "shareTitle": "BaiShou"
+          }
+        },
+        {
+          "path": "event/CAD-0005.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/CAD-0007.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/CAD-0008.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/CAD-0012.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/CAD-0013.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/CAD-0014.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/CAD-0015.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/CAD-0016.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/CAD-0017.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/CAD-0018.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/e.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/index.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "link.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "lyrics/index.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "Other/index.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "portfolio/CADB-0001.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "RECORD"
+          }
+        },
+        {
+          "path": "portfolio/CADB-0002.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "BaiShou"
+          }
+        },
+        {
+          "path": "portfolio/index.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "special/bosyu.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "thanks.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/CAD-0002.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/CAD-0004.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/CAD-0006.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/CAD-0009.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/CAD-0010.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "event/CAD-0011.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "special/dl.html",
+          "values": {
+            "hashtags": "Cadence",
+            "shareTitle": "テストテキスト"
+          }
+        },
+        {
+          "path": "blog/self-introduction.html",
+          "values": {
+            "shareTitle": "テストテキスト",
+            "hashtags": "Cadence"
+          }
+        },
+        {
+          "path": "event/Nawafes.html",
+          "values": {
+            "shareTitle": "テストテキスト",
+            "hashtags": "Cadence"
+          }
+        },
+        {
+          "path": "event/SDFirst.html",
+          "values": {
+            "shareTitle": "テストテキスト",
+            "hashtags": "Cadence"
+          }
+        },
+        {
+          "path": "event/SoundStudy.html",
+          "values": {
+            "shareTitle": "テストテキスト",
+            "hashtags": "Cadence"
+          }
+        },
+        {
+          "path": "event/taikenkai.html",
+          "values": {
+            "shareTitle": "テストテキスト",
+            "hashtags": "Cadence"
+          }
+        },
+        {
+          "path": "event/vocakore2025.html",
+          "values": {
+            "shareTitle": "テストテキスト",
+            "hashtags": "Cadence"
+          }
+        },
+        {
+          "path": "Other/list.html",
+          "values": {
+            "shareTitle": "",
+            "hashtags": "Cadence"
+          }
+        },
+        {
+          "path": "portfolio/fatty.html",
+          "values": {
+            "shareTitle": "テストテキスト",
+            "hashtags": "Cadence"
+          }
+        },
+        {
+          "path": "portfolio/vocaeri.html",
+          "values": {
+            "shareTitle": "テストテキスト",
+            "hashtags": "Cadence"
+          }
+        },
+        {
+          "path": "portfolio/vocakore.html",
+          "values": {
+            "shareTitle": "テストテキスト",
+            "hashtags": "Cadence"
+          }
+        },
+        {
+          "path": "sample.html",
+          "values": {
+            "shareTitle": "",
+            "hashtags": "Cadence"
+          }
+        },
+        {
+          "path": "special/DiceTimeJelly.html",
+          "values": {
+            "shareTitle": "",
+            "hashtags": "Cadence"
+          }
+        }
+      ]
+    },
+    "nyarphy/footer": {
+      "template": "nyarphy/footer.html",
+      "defaults": {
+        "hashtags": "にゃーふぃーの法則",
+        "shareTitle": "にゃーふぃーの法則｜公式サイト"
+      },
+      "pages": [
+        {
+          "path": "nyarphy/events/index.html",
+          "values": {
+            "shareTitle": "にゃーふぃーの法則｜公式サイト",
+            "hashtags": "にゃーふぃーの法則"
+          }
+        },
+        {
+          "path": "nyarphy/index.html",
+          "values": {
+            "shareTitle": "にゃーふぃーの法則｜公式サイト",
+            "hashtags": "にゃーふぃーの法則"
+          }
+        },
+        {
+          "path": "nyarphy/works/CADB-0002.html",
+          "values": {
+            "shareTitle": "にゃーふぃーの法則｜公式サイト",
+            "hashtags": "にゃーふぃーの法則"
+          }
+        },
+        {
+          "path": "nyarphy/works/index.html",
+          "values": {
+            "shareTitle": "にゃーふぃーの法則｜公式サイト",
+            "hashtags": "にゃーふぃーの法則"
+          }
+        }
+      ]
+    },
+    "nyarphy/header": {
+      "template": "nyarphy/header.html",
+      "defaults": {
+        "homeAnchor": "",
+        "worksTarget": "works/index.html",
+        "worksCurrent": "false"
+      },
+      "pages": [
+        {
+          "path": "nyarphy/index.html",
+          "values": {
+            "homeAnchor": "#welcome",
+            "worksTarget": "index.html#works"
+          }
+        },
+        "nyarphy/events/index.html",
+        {
+          "path": "nyarphy/works/index.html",
+          "values": {
+            "worksCurrent": "page"
+          }
+        },
+        "nyarphy/works/CADB-0002.html"
+      ]
+    }
+  }
+}

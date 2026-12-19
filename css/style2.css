@@ -1,48 +1,76 @@
 @charset "UTF-8";
-/* CSS Document */
 
-/*-----------------------------------------------------------------------------------
+/* ==========================================================================
+   Cadence / サークルサイト共通CSS
 
-  - Basic
-  - Main
-  - Image
-  - Font
-  - Header
-  - Footer
-  - Slider
-  - Text
-  - Form
-  - Text
-  - PageTop
-  - MouseStalker
-  - Emoji
-  - Loader
-  - Portfolio
-  - Label
-  - Timer
-  - Event
-  - Track List
-  - Notes
-  - Button
-  - Details
-  - Pattern
-  - Video
-  - Doenload
-  - Oshinagaki
-  - Sort
-  - Kiyaku
-  - Member
-  - Blog
-  - Articles
-  - SNS
-  - Lyrics
-  - Links
+   運用方針
+   - SECTION: を検索して対象の機能へ移動する。
+   - 既存の HTML / JavaScript が参照するクラス名・ID は変更しない。
+   - 共通設定・各機能の基本スタイル・状態別スタイル・メディアクエリの順を
+     意識し、既存セクションで修正する。末尾への一律な追記は避ける。
+   - .btn などの共通クラスは複数ページで使われる可能性があるため、
+     スコープ・詳細度・読み込み順を確認してから変更する。
+   - 旧形式と新形式は併存。使用状況が確認できるまでは削除しない。
 
------------------------------------------------------------------------------------*/
+   目次（検索キー）
+   - Basic | 基本設定・リセット
+   - Main | 共通レイアウト
+   - Image | ロゴ・画像演出
+   - Font | フォント
+   - Header | ヘッダー
+   - Footer | フッター
+   - Slider | スライダー
+   - Text | 文字装飾
+   - Form | フォーム
+   - PageTop | ページトップ
+   - MouseStalker | マウス追従演出
+   - Emoji | 絵文字
+   - Loader | ローディング（既存アニメーション）
+   - Portfolio | 作品一覧・画像／共通要素
+   - Label | ラベル
+   - Timer | カウントダウン
+   - Event | イベント（既存表示）
+   - Track List | トラックリスト
+   - Notes - Old | 注意事項（旧形式）
+   - Notes - New | 注意事項（新形式）
+   - Button | ボタン・色バリエーション
+   - Details | 詳細・開閉UI
+   - Pattern | 背景パターン
+   - Video | 動画
+   - Download | ダウンロード（既存表示）
+   - Oshinagaki | お品書き
+   - Sort | 並べ替え
+   - Kiyaku | 利用規約
+   - Member | メンバー（既存表示）
+   - Blog | ブログ
+   - Articles | 記事
+   - SNS | SNS
+   - Lyrics | 歌詞モーダル・本文
+   - Release | リリース情報
+   - Media Follow | 動画・追従カラム
+   - Lyrics Index | 歌詞検索・一覧・言語切替
+   - Links | リンク一覧・共通カード／ボタン
+   - About | サークル紹介
+   - Pager | ページネーション
+   - Event Archive | イベント履歴・年別開閉
+   - Ongoing Event | 募集中・開催予定のカード
+   - Recruitment Archive | 募集企画のアーカイブ
+   - Recruitment Detail | 募集要項・タイムライン
+   - Member Cards | メンバー一覧・役職・SNS
+   - Event Code | イベントコード
+   - SetItem | セット商品のスライダー
+   - Download Page | 商品ダウンロード（新形式）
+   - ZIP Password | ダウンロードとパスワード表示
+   - Album Listen | アルバム試聴・BandLab
+   - Cadence News | 新着情報リスト
+   ========================================================================== */
 
-/* ----------------------------------------------------------------
-	Basic
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Basic | 基本設定・リセット
+   ========================================================================== */
+
+/* 共通の a / img / ol は Portfolio セクションにも定義あり。 */
+
 html {
   height: 100%;
   /*IE(Internet Explorer)・Microsoft Edgeへの対応*/
@@ -84,11 +112,6 @@ h3 {
 
 h5 {
   margin: 2px;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
 }
 
 li {
@@ -144,9 +167,10 @@ li {
   padding: 10px 0 10px 0;
 }
 
-/* ----------------------------------------------------------------
-	Main
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Main | 共通レイアウト
+   ========================================================================== */
+
 .top {
   margin-top: 60px;
 }
@@ -179,7 +203,7 @@ li {
   display: block;
 }
 
-@media screen and (max-width:768px) {
+@media screen and (max-width: 768px) {
   .Four-column {
     flex-wrap: wrap;
   }
@@ -189,9 +213,9 @@ li {
   }
 }
 
-/* ----------------------------------------------------------------
-	Image
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Image | ロゴ・画像演出
+   ========================================================================== */
 
 .circle-logo {
   position: absolute;
@@ -238,9 +262,10 @@ li {
   }
 }
 
-/* ----------------------------------------------------------------
-	Font
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Font | フォント
+   ========================================================================== */
+
 .DotGothic16 {
   font-family: "DotGothic16", sans-serif;
 }
@@ -249,9 +274,10 @@ li {
   font-family: "Sawarabi Mincho";
 }
 
-/* ----------------------------------------------------------------
-	Header
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Header | ヘッダー
+   ========================================================================== */
+
 header {
   height: 60px;
   width: 100%;
@@ -302,9 +328,9 @@ header {
   display: none;
 }
 
-/* ----------------------------------------------------------------
-	Footer
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Footer | フッター
+   ========================================================================== */
 
 #footer {
   background-color: #eee;
@@ -439,9 +465,10 @@ header {
   color: #000;
 }
 
-/* ----------------------------------------------------------------
-	Slider
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Slider | スライダー
+   ========================================================================== */
+
 .slider {
   background-color: #f0f0f0;
   padding-left: 0;
@@ -459,9 +486,10 @@ header {
   margin: 0;
 }
 
-/* ----------------------------------------------------------------
-	Text
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Text | 文字装飾
+   ========================================================================== */
+
 .title {
   position: relative;
 }
@@ -513,9 +541,9 @@ header {
       #fff 4px);
 }
 
-/* ----------------------------------------------------------------
-	Form
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Form | フォーム
+   ========================================================================== */
 
 .c-form {
   max-width: 600px;
@@ -588,9 +616,9 @@ textarea.c-form__input {
   background-color: transparent;
 }
 
-/* ----------------------------------------------------------------
-	Pagetop
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: PageTop | ページトップ
+   ========================================================================== */
 
 #pagetop {
   position: fixed;
@@ -600,9 +628,9 @@ textarea.c-form__input {
   z-index: 10;
 }
 
-/* ----------------------------------------------------------------
-	MouseStalker
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: MouseStalker | マウス追従演出
+   ========================================================================== */
 
 .shine {
   position: fixed;
@@ -635,9 +663,9 @@ textarea.c-form__input {
   }
 }
 
-/* ----------------------------------------------------------------
-	Emoji
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Emoji | 絵文字
+   ========================================================================== */
 
 .emoji {
   all: initial;
@@ -646,9 +674,9 @@ textarea.c-form__input {
   font-size: inherit;
 }
 
-/* ----------------------------------------------------------------
-	Loader
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Loader | ローディング（既存アニメーション）
+   ========================================================================== */
 
 @-webkit-keyframes spinReturn {
   0% {
@@ -1118,17 +1146,6 @@ body {
   color: #248acc;
 }
 
-#loftloader-wrapper .loader-section {
-  position: fixed;
-  z-index: 999;
-  width: 50%;
-  height: 100%;
-  background: #000;
-  opacity: 0.95;
-  transition: all 0s;
-  will-change: transform;
-}
-
 #loftloader-wrapper .loader-section.section-fade {
   top: 0;
   left: 0;
@@ -1442,12 +1459,6 @@ body {
   max-height: 80%;
 }
 
-#loftloader-wrapper.pl-imgloading #loader {
-  width: auto;
-  height: auto;
-  max-width: 90vw;
-}
-
 #loftloader-wrapper.pl-imgloading #loader img {
   position: relative;
   z-index: 1;
@@ -1455,9 +1466,6 @@ body {
   width: 100%;
   height: auto;
   margin: 0 auto;
-}
-
-#loftloader-wrapper.pl-imgloading #loader img {
   opacity: 0.3;
 }
 
@@ -1475,20 +1483,6 @@ body {
   animation: imgLoading 6s linear infinite;
   will-change: height, opacity;
   transform-origin: 0 100%;
-}
-
-#loftloader-wrapper.pl-imgloading #loader span {
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  z-index: 3;
-  display: block;
-  width: 100%;
-  height: 100%;
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center bottom;
-  transition: 0s;
 }
 
 #loftloader-wrapper.pl-beating #loader {
@@ -1587,18 +1581,33 @@ body {
 }
 
 #loftloader-wrapper .loader-section {
+  position: fixed;
+  z-index: 999;
+  width: 50%;
+  height: 100%;
+  transition: all 0s;
+  will-change: transform;
   background: #fff;
-}
-
-#loftloader-wrapper .loader-section {
   opacity: 1;
 }
 
 #loftloader-wrapper.pl-imgloading #loader {
+  height: auto;
+  max-width: 90vw;
   width: 76px;
 }
 
 #loftloader-wrapper.pl-imgloading #loader span {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 3;
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  transition: 0s;
   background-size: cover;
   background-image: url(https://oecusoundserver.github.io/Cadence/img/nikukyu.png);
 }
@@ -1612,9 +1621,9 @@ body {
   color: rgb(0, 0, 0);
 }
 
-/* ----------------------------------------------------------------
-	Portfolio
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Portfolio | 作品一覧・画像／共通要素
+   ========================================================================== */
 
 .prettifydiv {
   font-size: 13px;
@@ -1867,9 +1876,9 @@ figure {
   width: auto;
 }
 
-/* ----------------------------------------------------------------
-	Label
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Label | ラベル
+   ========================================================================== */
 
 .label-danger {
   background-color: #d9534f;
@@ -1946,10 +1955,6 @@ pre {
   text-transform: uppercase;
 }
 
-.button.button-rounded {
-  border-radius: 3px;
-}
-
 .button.button-mini {
   padding: 0 14px;
   font-size: 11px;
@@ -1957,9 +1962,9 @@ pre {
   line-height: 28px;
 }
 
-/* ----------------------------------------------------------------
-	Timer
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Timer | カウントダウン
+   ========================================================================== */
 
 .countdown-container {
   margin: 3rem;
@@ -1981,9 +1986,9 @@ pre {
   margin-right: 0.5rem;
 }
 
-/* ----------------------------------------------------------------
-	Event
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Event | イベント（既存表示）
+   ========================================================================== */
 
 .deadline {
   color: #7e7e7e;
@@ -2130,9 +2135,9 @@ pre {
   font-size: 2em;
 }
 
-/* ----------------------------------------------------------------
-	Track List
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Track List | トラックリスト
+   ========================================================================== */
 
 .portfolio-item {
   float: left;
@@ -2242,12 +2247,6 @@ pre {
   border-radius: 0;
 }
 
-.panel>.list-group .list-group-item,
-.panel>.panel-collapse>.list-group .list-group-item {
-  border-width: 1px 0;
-  border-radius: 0;
-}
-
 .list-group-item-heading {
   margin-top: 0;
   margin-bottom: 5px;
@@ -2291,9 +2290,9 @@ tr:last-child th {
   border-bottom: 1px solid #666;
 }
 
-/* ----------------------------------------------------------------
-	Notes - Old
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Notes - Old | 注意事項（旧形式）
+   ========================================================================== */
 
 .style-msg2 {
   border-left: 4px solid rgba(0, 0, 0, 0.2);
@@ -2322,9 +2321,9 @@ style-msg2 .sb-msg {
   font-weight: normal;
 }
 
-/* ----------------------------------------------------------------
-	Notes - New
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Notes - New | 注意事項（新形式）
+   ========================================================================== */
 
 .notes-tape {
   background: #ccccbb;
@@ -2463,9 +2462,9 @@ span.marker.red {
   padding-right: 1em;
 }
 
-/* ----------------------------------------------------------------
-	Button
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Button | ボタン・色バリエーション
+   ========================================================================== */
 
 .button.button-desc {
   text-align: left;
@@ -2559,11 +2558,9 @@ span.marker.red {
   margin-top: 30px;
 }
 
+/* 共通ボタン：後続の Links セクションにも .btn 定義あり。 */
 .btn {
-  border-radius: 5px;
   background-color: #1abc9c;
-  padding: 5px;
-  text-decoration: none;
   color: white;
 }
 
@@ -2571,9 +2568,9 @@ span.marker.red {
   background-color: #88dd99;
 }
 
-/* ----------------------------------------------------------------
-	Details
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Details | 詳細・開閉UI
+   ========================================================================== */
 
 summary {
   /* display: list-item;以外を指定してデフォルトの三角形アイコンを消します */
@@ -2643,9 +2640,9 @@ details[open] .icon_d {
   padding: 0 15% 0 5%;
 }
 
-/* ----------------------------------------------------------------
-	Pattern
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Pattern | 背景パターン
+   ========================================================================== */
 
 .stripe {
   background: repeating-linear-gradient(135deg,
@@ -2709,9 +2706,9 @@ details[open] .icon_d {
       #ffb385 10px);
 }
 
-/* ----------------------------------------------------------------
-	Video
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Video | 動画
+   ========================================================================== */
 
 /* 動画を囲うdiv */
 .video {
@@ -2755,9 +2752,10 @@ details[open] .icon_d {
   height: 70%;
 }
 
-/* ----------------------------------------------------------------
-	Download
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Download | ダウンロード（既存表示）
+   ========================================================================== */
+
 .download-container {
   display: flex;
   align-items: center;
@@ -2793,9 +2791,9 @@ details[open] .icon_d {
   background-color: #6ad1c8;
 }
 
-/* ----------------------------------------------------------------
-	Oshinagaki
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Oshinagaki | お品書き
+   ========================================================================== */
 
 /* 正方形の画像スタイル */
 .square-image {
@@ -2821,9 +2819,9 @@ details[open] .icon_d {
   /* 画像をコンテナに合わせて縮小/拡大 */
 }
 
-/* ----------------------------------------------------------------
-	Sort
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Sort | 並べ替え
+   ========================================================================== */
 
 #albumTable {
   border-collapse: collapse;
@@ -2882,9 +2880,9 @@ td:nth-child(6) {
   background-color: rgba(255, 255, 0, 0.6);
 }
 
-/* ----------------------------------------------------------------
-	Kiyaku
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Kiyaku | 利用規約
+   ========================================================================== */
 
 .kiyaku li {
   list-style-type: decimal;
@@ -2896,9 +2894,9 @@ td:nth-child(6) {
   margin-left: 24px;
 }
 
-/* ----------------------------------------------------------------
-	Member
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Member | メンバー（既存表示）
+   ========================================================================== */
 
 .circle-photo {
   width: 300px;
@@ -2922,14 +2920,6 @@ td:nth-child(6) {
   align-items: center;
   display: flex;
   justify-content: center;
-}
-
-.member h1 {
-  position: relative;
-  /*相対位置*/
-  line-height: 1.4;
-  /*行高*/
-  display: inline-block;
 }
 
 .member h1:before,
@@ -2957,10 +2947,11 @@ td:nth-child(6) {
 .member h1 {
   position: relative;
   line-height: 1.4;
+  /* 古いブラウザ向けのフォールバック */
+  display: inline-block;
   display: inline-flex;
   /* インラインフレックスコンテナを使用 */
   align-items: center;
-  /* 中央垂直配置 */
 }
 
 .member h1 .emoji {
@@ -3010,9 +3001,10 @@ td:nth-child(6) {
   /* 0.8emから80%に変更 */
 }
 
-/* ----------------------------------------------------------------
-	Blog
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Blog | ブログ
+   ========================================================================== */
+
 .blog {
   padding: 0 5% 0 5%;
 }
@@ -3095,9 +3087,9 @@ td:nth-child(6) {
   margin-right: 8px;
 }
 
-/* ----------------------------------------------------------------
-	Articles
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Articles | 記事
+   ========================================================================== */
 
 .articles {
   /* display: flex; */
@@ -3132,9 +3124,9 @@ td:nth-child(6) {
   color: #999;
 }
 
-/* ----------------------------------------------------------------
-	SNS
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: SNS | SNS
+   ========================================================================== */
 
 #share-buttons {
   display: flex;
@@ -3201,9 +3193,9 @@ td:nth-child(6) {
   }
 }
 
-/* ----------------------------------------------------------------
-	Lyrics
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Lyrics | 歌詞モーダル・本文
+   ========================================================================== */
 
 #lyrics-modal {
   position: fixed;
@@ -3361,16 +3353,6 @@ td:nth-child(6) {
   }
 }
 
-.lyrics-meta {
-  margin-bottom: 1em;
-  font-size: 0.9em;
-  color: #666;
-}
-
-.lyrics-meta p {
-  margin: 0.2em 0;
-}
-
 .lyrics-text {
   font-family: inherit;
   line-height: 1.8;
@@ -3403,6 +3385,10 @@ td:nth-child(6) {
 body.modal-locked {
   overflow: hidden;
 }
+
+/* ==========================================================================
+   SECTION: Release | リリース情報
+   ========================================================================== */
 
 .release {
   margin: 2rem 0 0;
@@ -3473,26 +3459,11 @@ body.modal-locked {
   flex-wrap: wrap;
 }
 
-.btn {
-  display: inline-block;
-  padding: 0.5rem 1rem;
-  border-radius: 9999px;
-  font-weight: 700;
-  text-decoration: none;
-  border: 1px solid transparent;
-}
-
-.btn.primary {
-  background: #1abc9c;
-  color: #fff;
-}
-
 .btn.primary:hover {
   background: #16a085;
 }
 
 .btn.ghost {
-  background: #fff;
   color: #1abc9c;
   border-color: #1abc9c;
 }
@@ -3529,6 +3500,10 @@ body.modal-locked {
     background: rgba(43, 187, 173, 0.08);
   }
 }
+
+/* ==========================================================================
+   SECTION: Media Follow | 動画・追従カラム
+   ========================================================================== */
 
 .media-follow {
   display: grid;
@@ -3581,26 +3556,13 @@ body.modal-locked {
   padding: 0;
 }
 
-#lyrics-index {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 40px 20px 80px;
-}
-
-#lyrics-index h2 {
-  margin-bottom: 10px;
-}
+/* ==========================================================================
+   SECTION: Lyrics Index | 歌詞検索・一覧・言語切替
+   ========================================================================== */
 
 .index-lead {
   margin-bottom: 24px;
   line-height: 1.8;
-}
-
-.lyrics-toolbar {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 16px;
-  margin-bottom: 18px;
 }
 
 .toolbar-group {
@@ -3609,22 +3571,15 @@ body.modal-locked {
   gap: 8px;
 }
 
-.toolbar-group label {
-  font-weight: bold;
-}
-
 .toolbar-group input,
 .toolbar-group select {
+  font-size: 1rem;
+  background: #fff;
+  width: 100%;
   padding: 10px 12px;
   border: 1px solid #ccc;
   border-radius: 10px;
-  font-size: 1rem;
-  background: #fff;
-}
-
-.lyrics-count {
-  margin: 0 0 20px;
-  color: #555;
+  box-sizing: border-box;
 }
 
 #lyrics-index .lyrics-list {
@@ -3639,67 +3594,16 @@ body.modal-locked {
   }
 }
 
-.lyrics-card {
-  border: 1px solid #ddd;
-  border-radius: 16px;
-  padding: 24px;
-  background: rgba(255, 255, 255, 0.96);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
-}
-
-.lyrics-card h3 {
-  margin-top: 0;
-  margin-bottom: 16px;
-  font-size: 1.4rem;
-}
-
-.lyrics-meta p {
-  margin: 6px 0;
-}
-
-.lyrics-description {
-  margin: 18px 0 14px;
-  line-height: 1.8;
-}
-
-.lyrics-preview {
-  padding: 14px 16px;
-  border-left: 4px solid #1abc9c;
-  background: #f7fdfb;
-  line-height: 1.9;
-  margin-bottom: 18px;
-  min-height: 5.5em;
-}
-
-.lyrics-actions {
-  margin-top: 12px;
-}
-
+/* 歌詞用の既存共通ボタン補正（Links の .btn と共存）。 */
 .btn {
-  display: inline-block;
-  padding: 10px 18px;
-  border-radius: 999px;
-  text-decoration: none;
   margin-right: 10px;
 }
 
-.btn.primary {
-  background: #1abc9c;
-  color: #fff;
-}
-
-.lyrics-empty {
-  margin-top: 24px;
-  color: #666;
-}
-
 .lyrics-meta {
+  font-size: 0.9em;
+  color: #666;
   margin-bottom: 1rem;
   line-height: 1.9;
-}
-
-.lyrics-meta p {
-  margin: 0.2rem 0;
 }
 
 .lyrics-text[lang] {
@@ -3774,6 +3678,7 @@ body.modal-locked {
 }
 
 .lyrics-preview {
+  min-height: 5.5em;
   padding: 14px 16px;
   border-left: 4px solid #1abc9c;
   background: #f7fdfb;
@@ -3817,15 +3722,6 @@ body.modal-locked {
   margin-bottom: 6px;
 }
 
-.toolbar-group input,
-.toolbar-group select {
-  width: 100%;
-  padding: 10px 12px;
-  border: 1px solid #ccc;
-  border-radius: 10px;
-  box-sizing: border-box;
-}
-
 .tag-filter,
 .lyrics-tags {
   display: flex;
@@ -3860,11 +3756,13 @@ body.modal-locked {
 }
 
 .lyrics-count {
+  color: #555;
   margin: 8px 0 20px;
   font-weight: bold;
 }
 
 .lyrics-empty {
+  color: #666;
   margin-top: 24px;
   padding: 16px;
   border-radius: 12px;
@@ -3950,9 +3848,9 @@ body.modal-locked {
   display: none !important;
 }
 
-/* ----------------------------------------------------------------
-	Links
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Links | リンク一覧・共通カード／ボタン
+   ========================================================================== */
 
 .hero-compact {
   display: flex;
@@ -4064,9 +3962,9 @@ main .card+.card {
   margin: 1.2rem 0 0.6rem;
 }
 
-/* ----------------------------------------------------------------
-	About
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: About | サークル紹介
+   ========================================================================== */
 
 .page-hero {
   display: flex;
@@ -4141,9 +4039,9 @@ main .card+.card {
   }
 }
 
-/* ----------------------------------------------------------------
-	Pager
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: Pager | ページネーション
+   ========================================================================== */
 
 /* pager 土台 */
 .pager {
@@ -4233,6 +4131,10 @@ main .card+.card {
     font-size: 15px;
   }
 }
+
+/* ==========================================================================
+   SECTION: Event Archive | イベント履歴・年別開閉
+   ========================================================================== */
 
 /* 一括操作ボタン */
 .events-actions {
@@ -4357,6 +4259,10 @@ main .card+.card {
   }
 }
 
+/* ==========================================================================
+   SECTION: Ongoing Event | 募集中・開催予定のカード
+   ========================================================================== */
+
 /* ========== Base ========== */
 .ongoing-card {
   --accent: #22c55e;
@@ -4423,25 +4329,22 @@ main .card+.card {
   white-space: nowrap;
 }
 
-/* ステータス別色（募集中はテーマ色で揃える） */
+/* ステータス別の配色 */
 .badge-open {
   background: var(--badge-open-bg);
   color: #fff;
 }
 
-/* 募集中＝テーマ色 */
+/* 予告：color-mix() 非対応環境のフォールバック */
 .badge-planned {
   background: #f59e0b;
-  color: #111;
 }
 
-/* 予告＝黄固定 */
+/* 終了：グレー固定 */
 .badge-closed {
   background: #9ca3af;
   color: #fff;
 }
-
-/* 終了＝灰固定 */
 
 /* カウントダウン表示 */
 .ongoing-count {
@@ -4500,6 +4403,10 @@ main .card+.card {
   --bg: #f3f4f6;
 }
 
+/* ==========================================================================
+   SECTION: Recruitment Archive | 募集企画のアーカイブ
+   ========================================================================== */
+
 /* アーカイブのアコーディオン */
 #archive-accordion details {
   border: 1px solid #e5e7eb;
@@ -4542,15 +4449,9 @@ main .card+.card {
   }
 }
 
-.bosyu-box {
-  border: 2px solid #22c55e;
-  /* グリーンで統一 */
-  border-radius: 8px;
-  padding: 1rem;
-  margin: 1rem 0;
-  /* background: #f0fdf4; */
-  width: 98%;
-}
+/* ==========================================================================
+   SECTION: Recruitment Detail | 募集要項・タイムライン
+   ========================================================================== */
 
 .bosyu-box h3 {
   margin-top: 0;
@@ -4570,12 +4471,6 @@ main .card+.card {
 
 .bosyu-box li {
   margin-bottom: 0.5rem;
-}
-
-.bosyu-box .note {
-  margin-top: 0.5rem;
-  font-size: 0.9rem;
-  color: #555;
 }
 
 /* ===== 概要のヒーロー行 ===== */
@@ -4646,6 +4541,7 @@ main .card+.card {
 
 /* ===== ボックス（統一枠） ===== */
 .bosyu-box {
+  width: 98%;
   border: 2px solid #22c55e;
   background: #ecfdf5;
   border-radius: 12px;
@@ -4662,6 +4558,7 @@ main .card+.card {
 }
 
 .bosyu-box .note {
+  font-size: 0.9rem;
   margin-top: 0.5rem;
   color: #475569;
 }
@@ -4798,6 +4695,10 @@ main .card+.card {
   }
 }
 
+/* ==========================================================================
+   SECTION: Member Cards | メンバー一覧・役職・SNS
+   ========================================================================== */
+
 /* メンバー */
 
 .member-grid {
@@ -4886,7 +4787,6 @@ main .card+.card {
 }
 
 @media (max-width: 480px) {
-
   .member-photo,
   .member-avatar {
     width: 160px;
@@ -4920,29 +4820,6 @@ main .card+.card {
   border-color: #ec4899;
 }
 
-/* 見出し行：名前＋バッジ横並び */
-.member-headline {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.6rem;
-  flex-wrap: wrap;
-  margin: 0.25rem 0 0.5rem;
-  text-align: left;
-}
-
-/* 名前 */
-.member-name {
-  margin: 0;
-  font-size: 1.5rem;
-  font-weight: 800;
-  color: #111827;
-  line-height: 1.2;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-}
-
 /* カナ（小さく下に） */
 .member-name .kana {
   font-size: 1rem;
@@ -4951,22 +4828,7 @@ main .card+.card {
   margin-top: 0.1rem;
 }
 
-/* 役職バッジ */
-.member-role {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.25rem 0.65rem;
-  font-size: 0.85rem;
-  font-weight: 700;
-  border-radius: 9999px;
-  margin: 0;
-
-  color: #064e3b;
-  background: #ecfdf5;
-  border: 1px solid #bbf7d0;
-}
-
+/* 役職ごとのバッジ配色（共通定義より優先される） */
 .role-lead .member-role {
   color: #065f46;
   background: #dcfce7;
@@ -5063,8 +4925,11 @@ main .card+.card {
   transform: translateY(-1px);
 }
 
-/* 名前＋バッジ 横並び */
+/* 見出し行：名前と役職バッジ */
 .member-headline {
+  flex-wrap: wrap;
+  margin: 0.25rem 0 0.5rem;
+  text-align: left;
   display: flex;
   align-items: center;
   gap: 0.6rem;
@@ -5075,6 +4940,11 @@ main .card+.card {
 
 /* 名前 */
 .member-name {
+  margin: 0;
+  line-height: 1.2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
   font-size: 1.5rem;
   font-weight: 800;
   color: #111827;
@@ -5091,6 +4961,7 @@ main .card+.card {
 
 /* バッジ */
 .member-role {
+  margin: 0;
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
@@ -5103,6 +4974,10 @@ main .card+.card {
   border: 1px solid #86efac;
   color: #065f46;
 }
+
+/* ==========================================================================
+   SECTION: Event Code | イベントコード
+   ========================================================================== */
 
 /* イベントコード */
 
@@ -5164,9 +5039,9 @@ main .card+.card {
   color: #555;
 }
 
-/* ----------------------------------------------------------------
-	SetItem
------------------------------------------------------------------*/
+/* ==========================================================================
+   SECTION: SetItem | セット商品のスライダー
+   ========================================================================== */
 
 .set-slider {
   position: relative;
@@ -5236,673 +5111,580 @@ main .card+.card {
   right: 8px;
 }
 
-/* =========================================================
-   DLC PAGE
-========================================================= */
+/* ==========================================================================
+   SECTION: Download Page | 商品ダウンロード（新形式）
+   ========================================================================== */
 
 #download-page {
-    padding-top: 30px;
-    padding-bottom: 70px;
+  padding-top: 30px;
+  padding-bottom: 70px;
 }
 
-
-/* =========================================================
-   TITLE ICON
-========================================================= */
+/* TITLE ICON */
 
 .download-icon {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 
-    margin-right: 0.35em;
-    vertical-align: middle;
+  margin-right: 0.35em;
+  vertical-align: middle;
 }
 
 .download-icon img {
-    width: 1.35em;
-    height: 1.35em;
-    object-fit: contain;
-    vertical-align: middle;
+  width: 1.35em;
+  height: 1.35em;
+  object-fit: contain;
+  vertical-align: middle;
 }
 
 .download-icon i {
-    color: #000;
+  color: #000;
 }
 
-
-/* =========================================================
-   PRODUCT
-========================================================= */
+/* PRODUCT */
 
 .download-product-wrap {
-    display: grid;
-    grid-template-columns:
-        minmax(300px, 36%)
-        minmax(0, 1fr);
+  display: grid;
+  grid-template-columns:
+    minmax(300px, 36%)
+    minmax(0, 1fr);
 
-    gap: 48px;
-    align-items: start;
-    margin-top: 30px;
+  gap: 48px;
+  align-items: start;
+  margin-top: 30px;
 }
 
 .download-cover {
-    display: block;
-    width: 100%;
-    max-width: 380px;
-    height: auto;
-    margin: 0 auto;
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  margin: 0 auto;
 }
 
 .download-cover-wrap {
-    width: 100%;
+  width: 100%;
 }
 
 .download-product-info {
-    min-width: 0;
+  min-width: 0;
 
-    padding-top: 8px;
+  padding-top: 8px;
 }
 
 #download-thanks {
-    margin-top: 0;
-    margin-bottom: 22px;
+  margin-top: 0;
+  margin-bottom: 22px;
 
-    font-size: 1.25rem;
-    line-height: 1.8;
+  font-size: 1.25rem;
+  line-height: 1.8;
 }
 
 .download-description {
-    line-height: 1.9;
+  line-height: 1.9;
 }
 
 .download-detail-link {
-    display: inline-block;
+  display: inline-block;
 
-    margin-top: 6px;
+  margin-top: 6px;
 
-    font-weight: bold;
-    text-decoration: none;
+  font-weight: bold;
+  text-decoration: none;
 }
 
 .download-detail-link:hover {
-    text-decoration: underline;
+  text-decoration: underline;
 }
 
-
-/* =========================================================
-   DOWNLOAD AREA
-========================================================= */
+/* DOWNLOAD AREA */
 
 .download-area {
-    margin-top: 28px;
-    padding: 18px 22px 20px;
+  margin-top: 28px;
+  padding: 18px 22px 20px;
 
-    background: rgba(26, 188, 156, 0.07);
-    border-top: 3px solid #1abc9c;
+  background: rgba(26, 188, 156, 0.07);
+  border-top: 3px solid #1abc9c;
 }
 
 .download-area::before {
-    content: "";
+  content: "";
 
-    position: absolute;
+  position: absolute;
 
-    top: -4px;
-    right: 0;
+  top: -4px;
+  right: 0;
 
-    width: 100px;
-    height: 4px;
+  width: 100px;
+  height: 4px;
 
-    background:
-        repeating-linear-gradient(
-            -45deg,
-            rgba(255, 255, 255, 0.9),
-            rgba(255, 255, 255, 0.9) 2px,
-            transparent 2px,
-            transparent 5px
-        );
+  background:
+    repeating-linear-gradient(
+      -45deg,
+      rgba(255, 255, 255, 0.9),
+      rgba(255, 255, 255, 0.9) 2px,
+      transparent 2px,
+      transparent 5px
+    );
 }
 
 .download-area-title {
-    margin:
-        0 0 18px;
+  margin: 0 0 18px;
 
-    color: #1abc9c;
+  color: #1abc9c;
 
-    font-size: 1.15rem;
+  font-size: 1.15rem;
 }
 
 .download-area-title i {
-    margin-right: 7px;
+  margin-right: 7px;
 }
 
-
-/* =========================================================
-   FILE SELECT
-========================================================= */
+/* FILE SELECT */
 
 .download-selector {
-    max-width: 480px;
+  max-width: 480px;
 }
 
 .download-selector-label {
-    display: block;
+  display: block;
 
-    margin-bottom: 8px;
+  margin-bottom: 8px;
 
-    font-size: 0.9rem;
-    font-weight: bold;
+  font-size: 0.9rem;
+  font-weight: bold;
 }
 
 .download-format-select {
-    width: 100%;
+  width: 100%;
 
-    box-sizing: border-box;
+  box-sizing: border-box;
 
-    padding:
-        11px 38px
-        11px 14px;
+  padding:
+    11px 38px
+    11px 14px;
 
-    border:
-        1px solid rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(0, 0, 0, 0.25);
 
-    background: #fff;
+  background: #fff;
 
-    font: inherit;
+  font: inherit;
 
-    cursor: pointer;
+  cursor: pointer;
 }
 
 .download-format-select:focus {
-    outline:
-        2px solid rgba(26, 188, 156, 0.3);
+  outline: 2px solid rgba(26, 188, 156, 0.3);
 
-    outline-offset: 2px;
+  outline-offset: 2px;
 }
 
-
-/* =========================================================
-   DOWNLOAD BUTTON
-========================================================= */
+/* DOWNLOAD BUTTON */
 
 .download-button-area {
-    margin-top: 15px;
+  margin-top: 15px;
 }
 
 .download-main-button {
-    display: inline-flex;
+  display: inline-flex;
 
-    align-items: center;
-    justify-content: center;
+  align-items: center;
+  justify-content: center;
 
-    gap: 9px;
+  gap: 9px;
 
-    padding:
-        11px 21px;
+  padding: 11px 21px;
 
-    background: #1abc9c;
+  background: #1abc9c;
 
-    border:
-        2px solid #1abc9c;
+  border: 2px solid #1abc9c;
 
-    color: #fff;
+  color: #fff;
 
-    font-weight: bold;
-    text-decoration: none;
+  font-weight: bold;
+  text-decoration: none;
 
-    box-shadow:
-        3px 3px 0
-        rgba(0, 0, 0, 0.1);
+  box-shadow:
+    3px 3px 0
+    rgba(0, 0, 0, 0.1);
 
-    transition:
-        transform 0.15s ease,
-        box-shadow 0.15s ease,
-        opacity 0.15s ease;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    opacity 0.15s ease;
 }
 
 .download-main-button:hover {
-    transform:
-        translate(-1px, -1px);
+  transform: translate(-1px, -1px);
 
-    box-shadow:
-        5px 5px 0
-        rgba(0, 0, 0, 0.1);
+  box-shadow:
+    5px 5px 0
+    rgba(0, 0, 0, 0.1);
 }
 
-
-/* =========================================================
-   SINGLE FILE
-========================================================= */
+/* SINGLE FILE */
 
 .download-single {
-    max-width: 520px;
+  max-width: 520px;
 }
 
 .download-single-info {
-    display: flex;
+  display: flex;
 
-    align-items: baseline;
+  align-items: baseline;
 
-    gap: 12px;
+  gap: 12px;
 
-    margin-bottom: 14px;
+  margin-bottom: 14px;
 }
 
 .download-format-name {
-    font-size: 1.15rem;
+  font-size: 1.15rem;
 }
 
 .download-file-size {
-    font-size: 0.9rem;
+  font-size: 0.9rem;
 
-    opacity: 0.6;
+  opacity: 0.6;
 }
 
-
-/* =========================================================
-   NOTES
-========================================================= */
+/* NOTES */
 
 .download-notes {
-    margin-top: 55px;
+  margin-top: 55px;
 
-    padding:
-        22px 28px;
+  padding: 22px 28px;
 
-    background:
-        rgba(26, 188, 156, 0.12);
+  background:
+    rgba(26, 188, 156, 0.12);
 
-    border-left:
-        5px solid #1abc9c;
+  border-left: 5px solid #1abc9c;
 
-    box-shadow:
-        3px 3px 6px
-        rgba(0, 0, 0, 0.08);
+  box-shadow:
+    3px 3px 6px
+    rgba(0, 0, 0, 0.08);
 }
 
 .download-notes h3 {
-    margin-top: 0;
+  margin-top: 0;
 }
 
 .download-notes h3 i {
-    margin-right: 6px;
+  margin-right: 6px;
 
-    color: #1abc9c;
+  color: #1abc9c;
 }
 
 .download-notes h3 span {
-    margin-left: 6px;
+  margin-left: 6px;
 
-    font-size: 0.75em;
+  font-size: 0.75em;
 }
 
 .download-notes ul {
-    margin-bottom: 18px;
+  margin-bottom: 18px;
 }
 
 .download-notes li {
-    margin:
-        7px 0;
+  margin: 7px 0;
 
-    line-height: 1.7;
+  line-height: 1.7;
 }
 
-
-/* =========================================================
-   RESPONSIVE
-========================================================= */
+/* RESPONSIVE */
 
 @media (max-width: 768px) {
+  .download-product-wrap {
+    grid-template-columns: 1fr;
 
-    .download-product-wrap {
-        grid-template-columns: 1fr;
+    gap: 28px;
+  }
 
-        gap: 28px;
-    }
+  .download-cover {
+    max-width: 300px;
+  }
 
-    .download-cover {
-        max-width: 300px;
-    }
+  .download-product-info {
+    padding-top: 0;
+  }
 
-    .download-product-info {
-        padding-top: 0;
-    }
-
-    .download-area {
-        margin-top: 28px;
-
-        padding:
-            20px 18px;
-    }
-
-    .download-main-button {
-        width: 100%;
-
-        box-sizing: border-box;
-    }
-
-    .download-notes {
-        padding:
-            20px 18px;
-    }
-
-}
-
-.zip-password-area {
+  .download-area {
     margin-top: 28px;
-    padding-top: 20px;
-    border-top: 1px solid #ddd;
+
+    padding: 20px 18px;
+  }
+
+  .download-main-button {
+    width: 100%;
+
+    box-sizing: border-box;
+  }
+
+  .download-notes {
+    padding: 20px 18px;
+  }
 }
 
-.zip-password-label {
-    margin-bottom: 8px;
-    font-weight: bold;
-}
-
-.zip-password-canvas-wrap {
-    position: relative;
-    display: inline-block;
-    max-width: 100%;
-    overflow: hidden;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    background: #fafafa;
-    user-select: none;
-    -webkit-user-select: none;
-}
-
-#zip-password-canvas {
-    display: block;
-    width: 360px;
-    max-width: 100%;
-    height: auto;
-}
-
-.zip-password-note {
-    margin-top: 6px;
-    font-size: 0.85em;
-    color: #666;
-}
-
-/* =========================================
-   Download + ZIP Password
-========================================= */
+/* ==========================================================================
+   SECTION: ZIP Password | ダウンロードとパスワード表示
+   ========================================================================== */
 
 .download-content-row {
-    display: flex;
-    align-items: flex-start;
-    gap: 40px;
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
 }
 
 /* 左側 */
 #download-file-area {
-    flex: 1;
-    min-width: 0;
+  flex: 1;
+  min-width: 0;
 }
 
 /* 右側 */
 .zip-password-area {
-    flex: 0 0 360px;
+  flex: 0 0 360px;
 
-    /* 以前の縦配置用CSSを解除 */
-    margin-top: 0;
-    padding-top: 0;
-    border-top: none;
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
 }
 
 .zip-password-label {
-    margin: 0 0 8px;
-    font-weight: bold;
+  margin: 0 0 8px;
+  font-weight: bold;
 }
 
 .zip-password-canvas-wrap {
-    display: block;
-    width: 100%;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    overflow: hidden;
-    background: #fafafa;
-    user-select: none;
-    -webkit-user-select: none;
+  position: relative;
+
+  max-width: 100%;
+  display: block;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #fafafa;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 #zip-password-canvas {
-    display: block;
-    width: 100%;
-    height: auto;
+  max-width: 100%;
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .zip-password-note {
-    margin: 8px 0 0;
-    font-size: 0.85em;
-    color: #666;
+  margin: 8px 0 0;
+  font-size: 0.85em;
+  color: #666;
 }
 
 /* スマホでは縦に戻す */
 @media screen and (max-width: 768px) {
+  .download-content-row {
+    display: block;
+  }
 
-    .download-content-row {
-        display: block;
-    }
-
-    .zip-password-area {
-        margin-top: 25px;
-        padding-top: 20px;
-        border-top: 1px solid #ddd;
-    }
+  .zip-password-area {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+  }
 }
 
-/* =========================================
-   Listen 全体
-========================================= */
+/* ==========================================================================
+   SECTION: Album Listen | アルバム試聴・BandLab
+   ========================================================================== */
 
 .album-listen-layout {
-    display: grid;
+  display: grid;
 
-    grid-template-columns:
-        minmax(0, 1fr)
-        300px;
+  grid-template-columns:
+    minmax(0, 1fr)
+    300px;
 
-    gap: 48px;
+  gap: 48px;
 
-    align-items: start;
+  align-items: start;
 }
 
-
-/* =========================================
-   左：曲一覧
-========================================= */
+/* 左：曲一覧 */
 
 .album-track-column {
-    min-width: 0;
+  min-width: 0;
 
-    /* 曲一覧の表示高さ */
-    max-height: 700px;
+  /* 曲一覧の表示高さ */
+  max-height: 700px;
 
-    /* スクロール可能 */
-    overflow-y: auto;
+  /* スクロール可能 */
+  overflow-y: auto;
 
-    /* スクロールバーを非表示 */
-    scrollbar-width: none;      /* Firefox */
-    -ms-overflow-style: none;   /* 旧Edge / IE */
+  /* スクロールバーを非表示 */
+  scrollbar-width: none;      /* Firefox */
+  -ms-overflow-style: none;   /* 旧Edge / IE */
 }
 
 /* Chrome / Edge / Safari */
 .album-track-column::-webkit-scrollbar {
-    display: none;
+  display: none;
 }
 
-
 .album-track {
-    margin-bottom: 32px;
+  margin-bottom: 32px;
 }
 
 .album-track:last-child {
-    margin-bottom: 0;
+  margin-bottom: 0;
 }
 
 .album-track-title {
-    margin: 0 0 8px;
+  margin: 0 0 8px;
 
-    font-weight: bold;
+  font-weight: bold;
 }
-
 
 /* BandLab */
 .bandlab-player {
-    display: block;
+  display: block;
 
-    width: 100%;
-    height: 300px;
+  width: 100%;
+  height: 300px;
 
-    border: 0;
+  border: 0;
 }
 
-
-/* =========================================
-   右：アルバム情報
-========================================= */
+/* 右：アルバム情報 */
 
 .album-info-column {
-    min-width: 0;
+  min-width: 0;
 }
 
 .album-info-sticky {
-    position: sticky;
+  position: sticky;
 
-    top: 30px;
+  top: 30px;
 }
-
 
 .album-listen-cover {
-    display: block;
+  display: block;
 
-    width: 100%;
-    aspect-ratio: 1 / 1;
+  width: 100%;
+  aspect-ratio: 1 / 1;
 
-    object-fit: cover;
+  object-fit: cover;
 
-    margin-bottom: 18px;
+  margin-bottom: 18px;
 }
-
 
 .album-listen-name {
-    margin: 0 0 18px;
+  margin: 0 0 18px;
 
-    font-size: 20px;
-    line-height: 1.5;
+  font-size: 20px;
+  line-height: 1.5;
 }
-
 
 .album-listen-meta {
-    margin: 0;
+  margin: 0;
 }
-
 
 .album-listen-meta > div {
-    display: flex;
+  display: flex;
 
-    justify-content: space-between;
+  justify-content: space-between;
 
-    padding: 10px 0;
+  padding: 10px 0;
 
-    border-bottom: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
 }
-
 
 .album-listen-meta dt {
-    opacity: 0.65;
+  opacity: 0.65;
 }
-
 
 .album-listen-meta dd {
-    margin: 0;
+  margin: 0;
 
-    font-weight: bold;
+  font-weight: bold;
 }
 
-/* =========================================
-   スマホ
-========================================= */
+/* スマホ */
 
 @media screen and (max-width: 768px) {
 
-    /* 2カラムを解除 */
-    .album-listen-layout {
-        display: flex;
-        flex-direction: column;
-        gap: 30px;
-    }
+  /* 2カラムを解除 */
+  .album-listen-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
 
+  /* アルバム情報を上 */
+  .album-info-column {
+    order: 1;
+    width: 100%;
+  }
 
-    /* アルバム情報を上 */
-    .album-info-column {
-        order: 1;
-        width: 100%;
-    }
+  /* 曲一覧を下 */
+  .album-track-column {
+    order: 2;
+    width: 100%;
 
+    /* PC用の内部スクロールも解除 */
+    max-height: none;
+    overflow-y: visible;
+  }
 
-    /* 曲一覧を下 */
-    .album-track-column {
-        order: 2;
-        width: 100%;
+  /* 固定表示も解除 */
+  .album-info-sticky {
+    position: static;
+  }
 
-        /* PC用の内部スクロールも解除 */
-        max-height: none;
-        overflow-y: visible;
-    }
+  /* ジャケット */
+  .album-listen-cover {
+    width: 100%;
+    max-width: 320px;
 
+    margin-left: auto;
+    margin-right: auto;
+  }
 
-    /* 固定表示も解除 */
-    .album-info-sticky {
-        position: static;
-    }
-
-
-    /* ジャケット */
-    .album-listen-cover {
-        width: 100%;
-        max-width: 320px;
-
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-
-    /* BandLab */
-    .bandlab-player {
-        width: 100%;
-    }
-
+  /* BandLab */
+  .bandlab-player {
+    width: 100%;
+  }
 }
 
-/* =========================================
-   CADENCE NEWS
-   ========================================= */
+/* ==========================================================================
+   SECTION: Cadence News | 新着情報リスト
+   ========================================================================== */
 
 .cadence-news-list {
-    max-height: 150px;
-    overflow-y: auto;
+  max-height: 150px;
+  overflow-y: auto;
 
-    padding: 10px 16px;
-    background: #fff;
-    border: 1px solid #e9ecef;
-    border-radius: 6px;
+  padding: 10px 16px;
+  background: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: 6px;
 
-    font-size: 13px;
-    line-height: 1.8;
+  font-size: 13px;
+  line-height: 1.8;
 }
 
 .cadence-news-list .news-item {
-    padding: 8px 0;
-    border-bottom: 1px solid #eee;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
 }
 
 .cadence-news-list .news-item:last-child {
-    border-bottom: none;
+  border-bottom: none;
 }
 
 /* Cadence専用ページではサークル名を非表示 */
 .cadence-news-list .news-circle {
-    display: none;
+  display: none;
 }

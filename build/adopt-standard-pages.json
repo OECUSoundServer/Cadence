@@ -1,0 +1,202 @@
+[
+  {
+    "path": "blog/self-introduction.html",
+    "header": true,
+    "footer": false
+  },
+  {
+    "path": "event/CAD-0002.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/CAD-0004.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/CAD-0005.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/CAD-0006.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/CAD-0007.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/CAD-0008.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/CAD-0009.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/CAD-0010.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/CAD-0011.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/CAD-0012.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/CAD-0013.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/CAD-0014.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/CAD-0015.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/CAD-0016.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/CAD-0017.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/CAD-0018.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/e.html",
+    "header": false,
+    "footer": true
+  },
+  {
+    "path": "event/index.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/Nawafes.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/SDFirst.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/SoundStudy.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/taikenkai.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "event/vocakore2025.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "link.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "lyrics/index.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "Other/index.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "Other/list.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "portfolio/CADB-0001.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "portfolio/CADB-0002.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "portfolio/fatty.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "portfolio/index.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "portfolio/vocaeri.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "portfolio/vocakore.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "sample.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "special/bosyu.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "special/DiceTimeJelly.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "special/dl.html",
+    "header": true,
+    "footer": false
+  },
+  {
+    "path": "special/dlc.html",
+    "header": true,
+    "footer": true
+  },
+  {
+    "path": "thanks.html",
+    "header": true,
+    "footer": true
+  }
+]

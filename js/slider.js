@@ -1,26 +1,53 @@
-$('.slider').slick({
-  arrows: false, //左右の矢印はなし
-	autoplay: true, //自動的に動き出すか。初期値はfalse。
-	autoplaySpeed: 0, //自動的に動き出す待ち時間。初期値は3000ですが今回の見せ方では0
-	speed: 15000, //スライドのスピード。初期値は300。
-	infinite: true, //スライドをループさせるかどうか。初期値はtrue。
-	pauseOnHover: false, //オンマウスでスライドを一時停止させるかどうか。初期値はtrue。
-	pauseOnFocus: false, //フォーカスした際にスライドを一時停止させるかどうか。初期値はtrue。
-	cssEase: 'linear', //動き方。初期値はeaseですが、スムースな動きで見せたいのでlinear
-	slidesToShow: 4, //スライドを画面に4枚見せる
-	slidesToScroll: 1, //1回のスライドで動かす要素数
-    responsive: [
-        {
-			breakpoint: 769, //モニターの横幅が769px以下の見せ方
-			settings: {
-				slidesToShow: 2, //スライドを画面に2枚見せる
-			}
-		},
-		{
-			breakpoint: 426, //モニターの横幅が426px以下の見せ方
-			settings: {
-				slidesToShow: 1.5, //スライドを画面に1.5枚見せる
-			}
-		}
-	]
-});
+/**
+ * @file slider.js
+ * @brief Slickを使う自動スライダーを初期化する。
+ * @details 既存の表示枚数、速度、レスポンシブ設定を維持する。
+ */
+(function () {
+    'use strict';
+
+    /**
+     * @brief 既存のSlickオプションを生成する。
+     * @returns {Object} スライダー設定
+     */
+    function createSliderOptions() {
+        return {
+            arrows: false,
+            autoplay: true,
+            autoplaySpeed: 0,
+            speed: 15000,
+            infinite: true,
+            pauseOnHover: false,
+            pauseOnFocus: false,
+            cssEase: 'linear',
+            slidesToShow: 4,
+            slidesToScroll: 1,
+            responsive: [
+                { breakpoint: 769, settings: { slidesToShow: 2 } },
+                { breakpoint: 426, settings: { slidesToShow: 1.5 } }
+            ]
+        };
+    }
+
+    /** @brief 未初期化のスライダーだけを対象にSlickを起動する。 @returns {void} */
+    function initializeSliders() {
+        const sliders = document.querySelectorAll('.slider');
+        if (!sliders.length) return;
+        // 外部ライブラリが未読込でも、ページの他の処理を止めない。
+        if (typeof window.jQuery !== 'function' ||
+            !window.jQuery.fn || typeof window.jQuery.fn.slick !== 'function') {
+            console.warn('[slider.js] Slickが読み込まれていません。');
+            return;
+        }
+        sliders.forEach(function (slider) {
+            if (slider.classList.contains('slick-initialized')) return;
+            window.jQuery(slider).slick(createSliderOptions());
+        });
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initializeSliders, { once: true });
+    } else {
+        initializeSliders();
+    }
+})();
