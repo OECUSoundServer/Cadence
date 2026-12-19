@@ -123,7 +123,7 @@ function generateHTML() {
 	
 	// 今回は固定のサンプルHTMLを生成する例として、メタタグの内容を利用する。
 	var generatedHTML = `<!doctype html>
-<html lang="ja">
+<html lang="ja" data-site="cadence">
 <head prefix="og: https://ogp.me/ns#">
 	<meta charset="utf-8" />
 	<meta name="author" content="${authorName}" />
@@ -146,8 +146,7 @@ function generateHTML() {
     <link rel="icon" href="https://oecusoundserver.github.io/Cadence/img/${authorName}.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="https://oecusoundserver.github.io/Cadence/img/${authorName}.png">
     <!-- Stylesheets -->
-    <link rel="stylesheet" href="https://oecusoundserver.github.io/Cadence/css/style2.css" type="text/css">
-    <link rel="stylesheet" href="https://oecusoundserver.github.io/Cadence/css/responsive.css" type="text/css">
+    <link rel="stylesheet" href="https://oecusoundserver.github.io/Cadence/css/site.css" type="text/css">
     <!-- Web CSS -->
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
     <!-- Font -->

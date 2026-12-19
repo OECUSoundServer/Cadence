@@ -3,16 +3,6 @@ import { getRecruitTags, filterRecruitments } from "./model.js";
 import { renderLive, renderArchive, tagButton } from "./renderer.js";
 import { startCountdowns } from "../../core/countdown.js";
 
-/** @brief フィルター用のスタイルを必要なページでのみ読み込む。 */
-function loadStyles() {
-    if (document.getElementById("recruit-tags-style")) return;
-    const link = document.createElement("link");
-    link.id = "recruit-tags-style";
-    link.rel = "stylesheet";
-    link.href = new URL("../../../css/recruit-tags.css",import.meta.url).href;
-    document.head.append(link);
-}
-
 /** @brief 一覧の直前にタグ選択と件数表示を追加する。 */
 function createFilterBar(root,tags) {
     const bar = document.createElement("div");
@@ -39,7 +29,6 @@ export function initRecruitTagFilter({liveRoot,archiveRoot,liveEmpty,archiveEmpt
 
     const tags = getRecruitTags(sections.flatMap(section=>section.items));
     const selected = new Set();
-    if(tags.length) loadStyles();
     for (const section of sections) {
         section.originalEmpty = section.empty?.textContent;
         if (section.items.length && tags.length) section.bar = createFilterBar(section.root,tags);
