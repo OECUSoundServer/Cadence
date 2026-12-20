@@ -31,6 +31,17 @@ export function setupBackLinks() {
 /** @brief 曲情報を描画し、未設定の項目は非表示にする。 */
 export function renderSongInfo(song) {
     setText("song-title",song.title);
+    const heading=$("song-title");
+    if(heading) {
+        let original=$("song-original-title");
+        if(!original) {
+            original=document.createElement("p");
+            original.id="song-original-title";
+            heading.after(original);
+        }
+        original.hidden=!song.originalTitle || song.originalTitle===song.title;
+        original.textContent=original.hidden?"":`原題：${song.originalTitle}`;
+    }
     const fields=[
         ["song-composer",song.composer],["song-arranger",song.arranger],
         ["song-lyricist",song.lyricist],["song-vocal",song.vocal]
@@ -95,15 +106,18 @@ function renderRelease(song,release) {
 }
 
 /** @brief 同じ収録作品の公開済み歌詞リンクを描画する。 */
-export function renderRelatedSongs(songs,id) {
+export function renderRelatedSongs(songs,id,release=songs[id]?.release) {
     const section=$("lyrics-related"),list=$("lyrics-related-list");
     if(!section||!list)return;
-    const related=relatedLyrics(songs,id);
+    const related=relatedLyrics(songs,id,Date.now(),release);
     list.replaceChildren();
     for(const song of related) {
         const item=document.createElement("li"),link=document.createElement("a");
         const url=new URL("l.html",window.location.href);
         url.searchParams.set("s",song.id);
+        if(song.lang)url.searchParams.set("lang",song.lang);
+        if(song.recordingId)url.searchParams.set("v",song.recordingId);
+        if(song.releaseIndex>0)url.searchParams.set("r",String(song.releaseIndex));
         link.href=url.href;link.textContent=song.title;
         item.append(link);list.append(item);
     }

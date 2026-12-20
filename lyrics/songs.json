@@ -5,7 +5,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["Mai2", "狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","Mai2","狐子"],
+    "tags": ["東方", "Mai2", "狐子"],
     "release": {
       "catalog": "CAD-0018",
       "title": "二人だけの観測理論",
@@ -28,7 +28,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["Mai2"],
     "genre": "ボカロ",
-    "tags": ["東方","Mai2"],
+    "tags": ["東方", "Mai2"],
     "release": {
       "catalog": "",
       "title": "",
@@ -55,7 +55,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "",
       "title": "",
@@ -82,7 +82,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "",
       "title": "",
@@ -105,11 +105,11 @@
   },
   "echoes_stained_crimson": {
     "title": "紅に染まる残響",
-    "arranger": ["mixtuti桜餅","クロカビ"],
+    "arranger": ["mixtuti桜餅", "クロカビ"],
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "",
       "title": "",
@@ -132,11 +132,11 @@
   },
   "your_nostalgic_shadow": {
     "title": "懐かしき君の影",
-    "arranger": ["mixtuti桜餅","クロカビ"],
+    "arranger": ["mixtuti桜餅", "クロカビ"],
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "",
       "title": "",
@@ -159,11 +159,11 @@
   },
   "wishes_lingering_snow": {
     "title": "雪に残る願い",
-    "arranger": ["mixtuti桜餅","クロカビ"],
+    "arranger": ["mixtuti桜餅", "クロカビ"],
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "",
       "title": "",
@@ -186,11 +186,11 @@
   },
   "cowardly_thoughts": {
     "title": "臆病な想い",
-    "arranger": ["mixtuti桜餅","クロカビ"],
+    "arranger": ["mixtuti桜餅", "クロカビ"],
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "",
       "title": "",
@@ -213,11 +213,11 @@
   },
   "end_sealed_signpost": {
     "title": "封じられた道標の果てに",
-    "arranger": ["mixtuti桜餅","クロカビ"],
+    "arranger": ["mixtuti桜餅", "クロカビ"],
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "",
       "title": "",
@@ -244,7 +244,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "",
       "title": "",
@@ -271,7 +271,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "",
       "title": "",
@@ -298,7 +298,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "",
       "title": "",
@@ -325,7 +325,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "",
       "title": "",
@@ -348,11 +348,11 @@
   },
   "who_was_she_playing": {
     "title": "彼女は誰を演じていたのか？",
-    "arranger": ["mixtuti桜餅","クロカビ"],
+    "arranger": ["mixtuti桜餅", "クロカビ"],
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "",
       "title": "",
@@ -379,7 +379,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "",
       "title": "",
@@ -406,7 +406,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "",
       "title": "",
@@ -433,7 +433,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["Mai2"],
     "genre": "ボカロ",
-    "tags": ["東方","Mai2"],
+    "tags": ["東方", "Mai2"],
     "release": {
       "catalog": "CAD-0017",
       "title": "夢と現のアティチュード",
@@ -460,7 +460,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "CAD-0017",
       "title": "夢と現のアティチュード",
@@ -483,11 +483,11 @@
   },
   "across_countless_stars": {
     "title": "数多の星を越えて",
-    "arranger": ["mixtuti桜餅","クロカビ"],
+    "arranger": ["mixtuti桜餅", "クロカビ"],
     "lyricist": ["A.o.I_Neko"],
-    "vocal": ["狐子","Mai2"],
+    "vocal": ["狐子", "Mai2"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子","Mai2"],
+    "tags": ["東方", "狐子", "Mai2"],
     "release": {
       "catalog": "CAD-0017",
       "title": "夢と現のアティチュード",
@@ -506,7 +506,42 @@
         "name": "日本語",
         "file": "across_countless_stars-ja.txt"
       }
-    }
+    },
+    "defaultLyrics": "ja",
+    "defaultRecording": "cd-version",
+    "recordings": [
+      {
+        "id": "original",
+        "name": "オリジナル版",
+        "lyricsId": "ja",
+        "vocal": ["狐子"],
+        "releases": [],
+        "videos": [
+          {
+            "type": "youtube",
+            "url": "https://www.youtube.com/embed/9aQfXsLxd6M"
+          }
+        ]
+      },
+      {
+        "id": "cd-version",
+        "name": "CD収録版",
+        "lyricsId": "ja",
+        "vocal": ["狐子", "Mai2"],
+        "releases": [
+          {
+            "catalog": "CAD-0017",
+            "title": "夢と現のアティチュード",
+            "image": "../img/attitude_logo.png",
+            "event": "東方紅楼夢22",
+            "date": "2026-10-11",
+            "url": "../event/CAD-0017.html",
+            "format": "CD / DL"
+          }
+        ],
+        "videos": []
+      }
+    ]
   },
   "clearest_light": {
     "title": "最も澄みわたる光へ",
@@ -514,7 +549,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["Mai2"],
     "genre": "ボカロ",
-    "tags": ["東方","Mai2"],
+    "tags": ["東方", "Mai2"],
     "release": {
       "catalog": "CAD-0016",
       "title": "二人の未来地図",
@@ -541,7 +576,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "CAD-0016",
       "title": "二人の未来地図",
@@ -568,7 +603,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "CAD-0016",
       "title": "二人の未来地図",
@@ -591,11 +626,11 @@
   },
   "future_map": {
     "title": "二人の未来地図",
-    "arranger": ["mixtuti桜餅","クロカビ"],
+    "arranger": ["mixtuti桜餅", "クロカビ"],
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子", "Mai2"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子","Mai2"],
+    "tags": ["東方", "狐子", "Mai2"],
     "release": {
       "catalog": "CAD-0016",
       "title": "二人の未来地図",
@@ -618,15 +653,70 @@
         "name": "English",
         "file": "future_map-en.txt"
       }
-    }
+    },
+    "defaultLyrics": "ja",
+    "defaultRecording": "ja-original",
+    "recordings": [
+      {
+        "id": "ja-original",
+        "name": "日本語版（狐子）",
+        "lyricsId": "ja",
+        "vocal": ["狐子"],
+        "releases": [
+          {
+            "catalog": "CAD-0016",
+            "title": "二人の未来地図",
+            "image": "../img/FutureMap_logo.png",
+            "event": "東方紅楼夢22",
+            "date": "2026-10-11",
+            "url": "../event/CAD-0016.html",
+            "format": "CD / DL"
+          }
+        ]
+      },
+      {
+        "id": "ja-mai2",
+        "name": "日本語版（Mai2）",
+        "lyricsId": "ja",
+        "vocal": ["Mai2"],
+        "releases": [
+          {
+            "catalog": "CAD-0018",
+            "title": "二人だけの観測理論",
+            "image": "../img/theory_Logo.png",
+            "event": "科学世紀のカフェテラス15",
+            "date": "2026-11-08",
+            "url": "../event/CAD-0018.html",
+            "format": "CD"
+          }
+        ]
+      },
+      {
+        "id": "en-original",
+        "name": "英語版",
+        "lyricsId": "en",
+        "vocal": ["Mai2"],
+        "releases": [
+          {
+            "catalog": "CAD-0018",
+            "title": "二人だけの観測理論",
+            "image": "../img/theory_Logo.png",
+            "event": "科学世紀のカフェテラス15",
+            "date": "2026-11-08",
+            "url": "../event/CAD-0018.html",
+            "format": "CD"
+          }
+        ]
+      }
+    ]
   },
   "syndrome": {
     "title": "故意と破壊の症候群(2025 ver)",
-    "arranger": ["mixtuti桜餅","クロカビ"],
+    "arranger": ["mixtuti桜餅", "クロカビ"],
     "lyricist": ["さくらもち"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "CAD-0014",
       "title": "気の向くままに、夕焼けに揺られて",
@@ -655,9 +745,9 @@
     "title": "星と月の観測者",
     "arranger": ["mixtuti桜餅"],
     "lyricist": ["A.o.I_Neko"],
-    "vocal": ["狐子","夏語遙"],
+    "vocal": ["狐子", "夏語遙"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子","夏語遙"],
+    "tags": ["東方", "狐子", "夏語遙"],
     "release": {
       "catalog": "CAD-0014",
       "title": "気の向くままに、夕焼けに揺られて",
@@ -684,15 +774,54 @@
         "name": "中文(简体)",
         "file": "star_and_moon_observer-ch.txt"
       }
-    }
+    },
+    "defaultLyrics": "ja",
+    "defaultRecording": "ja-original",
+    "recordings": [
+      {
+        "id": "ja-original",
+        "name": "日本語版",
+        "lyricsId": "ja",
+        "vocal": ["狐子"],
+        "releases": [
+          {
+            "catalog": "CAD-0014",
+            "title": "気の向くままに、夕焼けに揺られて",
+            "image": "../img/Touhou_Yuyake.png",
+            "event": "博麗神社例大祭23",
+            "date": "2026-05-04",
+            "url": "../event/CAD-0014.html",
+            "format": "CD / DL"
+          }
+        ]
+      },
+      {
+        "id": "zh-cn-original",
+        "name": "中国語版",
+        "lyricsId": "zh-cn",
+        "vocal": ["夏語遙"],
+        "releases": [
+          {
+            "catalog": "CAD-0014",
+            "title": "気の向くままに、夕焼けに揺られて",
+            "image": "../img/Touhou_Yuyake.png",
+            "event": "博麗神社例大祭23",
+            "date": "2026-05-04",
+            "url": "../event/CAD-0014.html",
+            "format": "CD / DL"
+          }
+        ],
+        "title": "星月观测者"
+      }
+    ]
   },
   "yuyake": {
     "title": "気の向くままに、夕焼けに揺られて",
     "arranger": ["クロカビ"],
     "lyricist": ["A.o.I_Neko"],
-    "vocal": ["狐子","Mai2"],
+    "vocal": ["狐子", "Mai2"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子","Mai2"],
+    "tags": ["東方", "狐子", "Mai2"],
     "release": {
       "catalog": "CAD-0014",
       "title": "気の向くままに、夕焼けに揺られて",
@@ -723,7 +852,42 @@
         "name": "中文(简体)",
         "file": "yuyake-ch.txt"
       }
-    }
+    },
+    "defaultLyrics": "ja",
+    "defaultRecording": "ja-original",
+    "recordings": [
+      {
+        "id": "ja-original",
+        "name": "日本語版",
+        "lyricsId": "ja",
+        "vocal": ["狐子"],
+        "releases": [
+          {
+            "catalog": "CAD-0014",
+            "title": "気の向くままに、夕焼けに揺られて",
+            "image": "../img/Touhou_Yuyake.png",
+            "event": "博麗神社例大祭23",
+            "date": "2026-05-04",
+            "url": "../event/CAD-0014.html",
+            "format": "CD / DL"
+          }
+        ]
+      },
+      {
+        "id": "en-original",
+        "name": "英語版",
+        "lyricsId": "en",
+        "vocal": ["Mai2"],
+        "releases": []
+      },
+      {
+        "id": "zh-cn-original",
+        "name": "中国語版",
+        "lyricsId": "zh-cn",
+        "vocal": ["Mai2"],
+        "releases": []
+      }
+    ]
   },
   "Eastern_Story": {
     "title": "拝啓、東の国のお伽へ~ Theme of Eastern Story",
@@ -731,7 +895,7 @@
     "lyricist": ["DisPo"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "NPFM-0006",
       "title": "悠久楽土の祈繰曲　～ Repeated Eastern Prayers",
@@ -755,10 +919,10 @@
   "wings_carve_destiny": {
     "title": "運命刻ム翼",
     "arranger": ["mixtuti桜餅"],
-    "lyricist": ["A.o.I_Neko","DisPo"],
+    "lyricist": ["A.o.I_Neko", "DisPo"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "NPFM-0006",
       "title": "悠久楽土の祈繰曲　～ Repeated Eastern Prayers",
@@ -789,7 +953,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "NPFM-0006",
       "title": "悠久楽土の祈繰曲　～ Repeated Eastern Prayers",
@@ -820,7 +984,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "NPFM-0006",
       "title": "悠久楽土の祈繰曲　～ Repeated Eastern Prayers",
@@ -851,7 +1015,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "NPFM-0006",
       "title": "悠久楽土の祈繰曲　～ Repeated Eastern Prayers",
@@ -883,7 +1047,7 @@
     "lyricist": ["Hiro_DG"],
     "vocal": ["可不"],
     "genre": "ボカロ",
-    "tags": ["オリジナル","可不"],
+    "tags": ["オリジナル", "可不"],
     "release": {
       "catalog": "",
       "title": "机上世界",
@@ -910,7 +1074,7 @@
     "lyricist": ["さくらもち"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "CAD-0007",
       "title": "東方アレンジコンピアルバム",
@@ -933,11 +1097,11 @@
   },
   "rainbow": {
     "title": "Rainbow",
-    "arranger": ["mixtuti桜餅","クロカビ"],
+    "arranger": ["mixtuti桜餅", "クロカビ"],
     "lyricist": ["A.o.I_Neko"],
-    "vocal": ["狐子","Mai2"],
+    "vocal": ["狐子", "Mai2"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子","Mai2"],
+    "tags": ["東方", "狐子", "Mai2"],
     "release": {
       "catalog": "CAD-0007",
       "title": "東方アレンジコンピアルバム",
@@ -964,7 +1128,43 @@
         "name": "中文(简体)",
         "file": "rainbow-ch.txt"
       }
-    }
+    },
+    "defaultLyrics": "ja",
+    "defaultRecording": "ja-original",
+    "recordings": [
+      {
+        "id": "ja-original",
+        "name": "日本語版",
+        "lyricsId": "ja",
+        "vocal": ["狐子"],
+        "releases": [
+          {
+            "catalog": "CAD-0007",
+            "title": "東方アレンジコンピアルバム",
+            "image": "../img/touhou_logo.png",
+            "event": "東方紅楼夢20",
+            "date": "2024-10-6",
+            "url": "../event/CAD-0007.html",
+            "format": "CD / DL"
+          }
+        ]
+      },
+      {
+        "id": "en-original",
+        "name": "英語版",
+        "lyricsId": "en",
+        "vocal": ["Mai2"],
+        "releases": []
+      },
+      {
+        "id": "zh-cn-original",
+        "name": "中国語版",
+        "lyricsId": "zh-cn",
+        "vocal": ["Mai2"],
+        "releases": [],
+        "title": "彩虹"
+      }
+    ]
   },
   "past_reflected_in_your_eyes": {
     "title": "瞳に映る過去",
@@ -972,7 +1172,7 @@
     "lyricist": ["A.o.I_Neko"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "CAD-0006",
       "title": "進捗どうですか?",
@@ -995,11 +1195,11 @@
   },
   "egosearch_syndrome": {
     "title": "エゴサ症候群",
-    "arranger": ["mixtuti桜餅","クロカビ"],
-    "lyricist": ["A.o.I_Neko","さくらもち"],
+    "arranger": ["mixtuti桜餅", "クロカビ"],
+    "lyricist": ["A.o.I_Neko", "さくらもち"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "CAD-0006",
       "title": "進捗どうですか?",
@@ -1026,7 +1226,7 @@
     "lyricist": ["さくらもち"],
     "vocal": ["狐子"],
     "genre": "ボカロ",
-    "tags": ["東方","狐子"],
+    "tags": ["東方", "狐子"],
     "release": {
       "catalog": "CAD-0006",
       "title": "進捗どうですか?",
@@ -1053,7 +1253,7 @@
     "lyricist": ["よっさーん"],
     "vocal": ["星界"],
     "genre": "ボカロ",
-    "tags": ["ブルーアーカイブ","星界"],
+    "tags": ["ブルーアーカイブ", "星界"],
     "release": {
       "catalog": "CAD-0005",
       "title": "Youthful Blue",
@@ -1072,11 +1272,11 @@
   },
   "spring": {
     "title": "陽春",
-    "arranger": ["mixtuti桜餅","Hiro_DG"],
+    "arranger": ["mixtuti桜餅", "Hiro_DG"],
     "lyricist": ["alcatraz"],
     "vocal": ["可不"],
     "genre": "ボカロ",
-    "tags": ["東方","可不"],
+    "tags": ["東方", "可不"],
     "release": {
       "catalog": "",
       "title": "「東方ニコ楽祭・現世」 Disc.1",
@@ -1104,7 +1304,7 @@
     "lyricist": ["Infill"],
     "vocal": ["初音ミク"],
     "genre": "ボカロ",
-    "tags": ["オリジナル","初音ミク"],
+    "tags": ["オリジナル", "初音ミク"],
     "release": {
       "catalog": "CAD-0002",
       "title": "ToyBox",
@@ -1128,7 +1328,7 @@
     "lyricist": ["Hiro_DG"],
     "vocal": ["可不"],
     "genre": "ボカロ",
-    "tags": ["オリジナル","可不"],
+    "tags": ["オリジナル", "可不"],
     "release": {
       "catalog": "CAD-0002",
       "title": "ToyBox",
@@ -1152,11 +1352,11 @@
   "dice_time_jelly": {
     "title": "サイコロタイムジェリー",
     "composer": ["YY"],
-    "arranger": ["YY","さくらもち"],
+    "arranger": ["YY", "さくらもち"],
     "lyricist": ["YY"],
     "vocal": ["可不"],
     "genre": "ボカロ",
-    "tags": ["オリジナル","可不"],
+    "tags": ["オリジナル", "可不"],
     "release": {
       "catalog": "",
       "title": "サイコロタイムジェリー",

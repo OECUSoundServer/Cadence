@@ -31,7 +31,7 @@ export function createLyricsCard(record,onTag) {
         if(song.composer) meta.append(metaRow("作曲",joinNames(song.composer)));
         if(song.lyricist) meta.append(metaRow("作詞",joinNames(song.lyricist)));
     }
-    if(song.vocal) meta.append(metaRow("ボーカル",joinNames(song.vocal)));
+    if(record.vocal) meta.append(metaRow("ボーカル",record.vocal));
     meta.append(metaRow("収録",record.release||"-"),
         metaRow("発表",record.event&&year?`${record.event}（${year}年）`:record.event||(year?`${year}年`:"-")));
 

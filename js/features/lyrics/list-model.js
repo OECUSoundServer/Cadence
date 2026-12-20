@@ -2,6 +2,8 @@
 import { normalizeText, tokenize } from "../../core/search-text.js";
 import { getLanguageLabel, getLanguages, joinNames, parseDate } from "./model.js";
 
+import { lyricEntries, recordingsFor, recordingView } from "./recording-model.js";
+import { isPublished } from "./model.js";
 import { getVideos } from "./video-model.js";
 
 export const LYRICS_PAGE_SIZE="12";
@@ -18,21 +20,26 @@ function names(value) {
 export function prepareLyricsList(songs,now=Date.now()) {
     return Object.entries(songs).filter(([,song])=>song && typeof song==="object" && !Array.isArray(song))
         .map(([id,song])=>{
-            const langEntries=getLanguages(song,{now});
-            const languages=langEntries.map(([code])=>code);
-            const hasMv=getVideos(song,now).length>0;
+            const modern=Array.isArray(song.recordings);
+            const langEntries=modern?lyricEntries(song).filter(([,l])=>isPublished(l.publish,now)):getLanguages(song,{now});
+            const recordings=modern?[...new Set(langEntries.flatMap(([id])=>recordingsFor(song,id,now)))]:[];
+            const views=recordings.map(r=>recordingView(song,r));
+            const releases=views.flatMap(v=>v.releases);
+            const vocals=modern?[...new Set(recordings.flatMap(r=>names(r.vocal)))]:names(song.vocal);
+            const languages=[...new Set(langEntries.map(([code,l])=>l.language||code))];
+            const hasMv=modern?views.some(v=>getVideos(v,now).length>0):getVideos(song,now).length>0;
             const tags=names(song.tags);
             const date=parseDate(song.release?.date);
             const year=date===null?0:Number(new Intl.DateTimeFormat("ja-JP",{timeZone:"Asia/Tokyo",year:"numeric"}).formatToParts(date).find(part=>part.type==="year")?.value);
             const record={id,song,title:song.title||"",lyricist:joinNames(song.lyricist,""),
-                lyricists:names(song.lyricist),arranger:joinNames(song.arranger,""),vocal:joinNames(song.vocal,""),
-                release:song.release?.catalog||song.release?.title||"",year,date,event:song.release?.event||"",
+                lyricists:names(song.lyricist),arranger:joinNames(song.arranger,""),vocal:joinNames(vocals,""),
+                release:modern?[...new Set(releases.map(r=>r.catalog||r.title).filter(Boolean))].join(" / "):song.release?.catalog||song.release?.title||"",year,date,event:song.release?.event||"",
                 languages,langEntries,hasMv,tags};
             record.visualTags=[...new Set([...languages.map(code=>getLanguageLabel(code)),...(hasMv?["MVあり"]:[]),...tags])];
             const fields={
-                title:record.title,
-                credits:[record.lyricist,record.arranger,record.vocal,joinNames(song.composer,"")].join(" "),
-                release:[record.release,song.release?.title,song.release?.date,record.event,year||""].join(" "),
+                title:[record.title,...recordings.map(r=>r.title)].filter(Boolean).join(" "),
+                credits:[record.lyricist,record.arranger,record.vocal,joinNames(song.composer,""),...recordings.flatMap(r=>names(r.arranger))].join(" "),
+                release:[record.release,song.release?.title,song.release?.date,record.event,year||"",...releases.flatMap(r=>[r.catalog,r.title,r.date])].join(" "),
                 tag:[...languages,...record.visualTags,...(hasMv?["mv","動画","mvあり"]:["mvなし","動画なし"])].join(" ")
             };
             record.searchFields=Object.fromEntries(Object.entries(fields).map(([key,value])=>[key,normalizeText(value)]));
