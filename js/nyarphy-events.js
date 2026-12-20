@@ -127,11 +127,15 @@ export async function initEvents() {
 
     async function refreshEvents() {
         try {
-            events = newestFirst((await loadEvents(source)).filter(event=>event.circle===targetCircle));
+            events = newestFirst((await loadEvents(source,{cache:"no-cache"})).filter(event=>event.circle===targetCircle));
             render();
         } catch(error) {
             console.error("Failed to load events:",error);
-            render();
+            container.replaceChildren();
+            const message = document.createElement("p");
+            message.className = "event-empty";
+            message.textContent = translate("イベント情報を読み込めませんでした。","Unable to load event information.");
+            container.append(message);
         }
     }
 

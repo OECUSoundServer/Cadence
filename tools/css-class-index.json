@@ -1,0 +1,2156 @@
+{
+  "DotGothic16": [
+    "Font | フォント"
+  ],
+  "Four-column": [
+    "Main | 共通レイアウト"
+  ],
+  "Logo": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "MainTagContainer": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "Title": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "Two-column": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "Main | 共通レイアウト",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "about-card": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "actions": [
+    "Links | リンク一覧・共通カード／ボタン"
+  ],
+  "active": [
+    "にゃーふぃの法則 (nyarphy.css)",
+    "共通ポータル (portal.css)"
+  ],
+  "album-info-column": [
+    "Album Listen | アルバム試聴・BandLab"
+  ],
+  "album-info-sticky": [
+    "Album Listen | アルバム試聴・BandLab"
+  ],
+  "album-listen-cover": [
+    "Album Listen | アルバム試聴・BandLab"
+  ],
+  "album-listen-layout": [
+    "Album Listen | アルバム試聴・BandLab"
+  ],
+  "album-listen-meta": [
+    "Album Listen | アルバム試聴・BandLab"
+  ],
+  "album-listen-name": [
+    "Album Listen | アルバム試聴・BandLab"
+  ],
+  "album-track": [
+    "Album Listen | アルバム試聴・BandLab"
+  ],
+  "album-track-column": [
+    "Album Listen | アルバム試聴・BandLab"
+  ],
+  "album-track-title": [
+    "Album Listen | アルバム試聴・BandLab"
+  ],
+  "anser": [
+    "Details | 詳細・開閉UI",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "archive-grid": [
+    "Recruitment Archive | 募集企画のアーカイブ"
+  ],
+  "archive-item": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "archive-list": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "archive-meta": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "archive-title": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "article": [
+    "Articles | 記事",
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "articles": [
+    "Articles | 記事",
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "author": [
+    "Blog | ブログ"
+  ],
+  "author-photo": [
+    "Blog | ブログ",
+    "Cadence・旧サイト レスポンシブ (responsive.css)"
+  ],
+  "authorcontainer": [
+    "Blog | ブログ"
+  ],
+  "authorinfo": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)"
+  ],
+  "authorname": [
+    "Blog | ブログ"
+  ],
+  "badge": [
+    "Ongoing Event | 募集中・開催予定のカード"
+  ],
+  "badge-closed": [
+    "Ongoing Event | 募集中・開催予定のカード"
+  ],
+  "badge-open": [
+    "Ongoing Event | 募集中・開催予定のカード"
+  ],
+  "badge-planned": [
+    "Ongoing Event | 募集中・開催予定のカード"
+  ],
+  "bandlab-player": [
+    "Album Listen | アルバム試聴・BandLab"
+  ],
+  "blog": [
+    "Blog | ブログ"
+  ],
+  "blogMain": [
+    "Blog | ブログ",
+    "Cadence・旧サイト レスポンシブ (responsive.css)"
+  ],
+  "blogSub": [
+    "Blog | ブログ",
+    "Cadence・旧サイト レスポンシブ (responsive.css)"
+  ],
+  "blogTag": [
+    "Blog | ブログ"
+  ],
+  "blogTitle": [
+    "Blog | ブログ"
+  ],
+  "blogvideo": [
+    "Blog | ブログ"
+  ],
+  "blue": [
+    "Notes - New | 注意事項（新形式）",
+    "Pattern | 背景パターン"
+  ],
+  "bonus": [
+    "Track List | トラックリスト"
+  ],
+  "bosyu-box": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "bosyu-h": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "bosyu-hero": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "bosyu-hero-body": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "brand-mark": [
+    "共通ポータル (portal.css)"
+  ],
+  "brown": [
+    "Notes - New | 注意事項（新形式）",
+    "Pattern | 背景パターン"
+  ],
+  "btn": [
+    "Button | ボタン・色バリエーション",
+    "Links | リンク一覧・共通カード／ボタン",
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "Release | リリース情報",
+    "旧サイト専用（legacy） (style.css)",
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "button": [
+    "Button | ボタン・色バリエーション",
+    "Label | ラベル",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "button-3d": [
+    "Label | ラベル",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "button-blue": [
+    "Button | ボタン・色バリエーション",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "button-desc": [
+    "Button | ボタン・色バリエーション",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "button-green": [
+    "Button | ボタン・色バリエーション",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "button-green2": [
+    "Button | ボタン・色バリエーション"
+  ],
+  "button-mini": [
+    "Label | ラベル",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "button-pink": [
+    "Button | ボタン・色バリエーション",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "button-red": [
+    "Button | ボタン・色バリエーション",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "button-rounded": [
+    "Button | ボタン・色バリエーション",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "button-yellow": [
+    "Button | ボタン・色バリエーション",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "c-form": [
+    "Form | フォーム",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "c-form__input": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "Form | フォーム",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "c-form__item": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "Form | フォーム",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "c-form__label": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "Form | フォーム",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "c-form__required": [
+    "Form | フォーム",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "c-form__submit": [
+    "Form | フォーム",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "cadence": [
+    "共通ポータル (portal.css)"
+  ],
+  "cadence-news-list": [
+    "Cadence News | 新着情報リスト"
+  ],
+  "card": [
+    "Links | リンク一覧・共通カード／ボタン"
+  ],
+  "cdinfo": [
+    "Track List | トラックリスト"
+  ],
+  "center": [
+    "Track List | トラックリスト",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "centered": [
+    "共通ポータル (portal.css)"
+  ],
+  "check": [
+    "Notes - New | 注意事項（新形式）"
+  ],
+  "checkbox-container": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "chip": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "chips": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "circle": [
+    "Portfolio | 作品一覧・画像／共通要素",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "circle-card": [
+    "共通ポータル (portal.css)"
+  ],
+  "circle-enter": [
+    "共通ポータル (portal.css)"
+  ],
+  "circle-grid": [
+    "共通ポータル (portal.css)"
+  ],
+  "circle-info": [
+    "共通ポータル (portal.css)"
+  ],
+  "circle-logo": [
+    "Image | ロゴ・画像演出",
+    "共通ポータル (portal.css)"
+  ],
+  "circle-logo-area": [
+    "共通ポータル (portal.css)"
+  ],
+  "circle-photo": [
+    "Member | メンバー（既存表示）"
+  ],
+  "circles-section": [
+    "共通ポータル (portal.css)"
+  ],
+  "clear": [
+    "Basic | 基本設定・リセット",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "close": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)"
+  ],
+  "close-des": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "co": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "col_five_sixth": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "col_four_fifth": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "col_full": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "col_half": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "col_one_fifth": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "col_one_fourth": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "col_one_sixth": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "col_one_third": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "col_three_fifth": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "col_three_fourth": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "col_two_fifth": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "col_two_third": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "columns": [
+    "About | サークル紹介"
+  ],
+  "com": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "common": [
+    "共通ポータル (portal.css)"
+  ],
+  "contact-card": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "contact-description": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "contact-field": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "contact-note": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "contact-required": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "contact-submit": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "container": [
+    "Portfolio | 作品一覧・画像／共通要素",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "contents_box": [
+    "Basic | 基本設定・リセット",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "cool-gray": [
+    "Notes - New | 注意事項（新形式）"
+  ],
+  "copyright-links": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "copyrights-menu": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "countdown-container": [
+    "Timer | カウントダウン",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "countdown-day": [
+    "Timer | カウントダウン",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "countdown-hour": [
+    "Timer | カウントダウン",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "countdown-min": [
+    "Timer | カウントダウン",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "countdown-sec": [
+    "Timer | カウントダウン",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "cover-img": [
+    "Portfolio | 作品一覧・画像／共通要素"
+  ],
+  "cover-square": [
+    "Portfolio | 作品一覧・画像／共通要素"
+  ],
+  "credits": [
+    "Event | イベント（既存表示）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "custom-button-button": [
+    "Portfolio | 作品一覧・画像／共通要素"
+  ],
+  "deadline": [
+    "Event | イベント（既存表示）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "detail-actions": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-back": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-bottom": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-button": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-card": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-cover": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-credits": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-heading": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-layout": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-mv-button": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-mv-switch": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-nav": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-player": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-reading-controls": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-reading-head": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-related": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-release": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-release-layout": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-release-meta": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-release-sub": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-size-controls": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-tag": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-tags": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "detail-video": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "device-lg": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "device-md": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "download-area": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-area-title": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-btn": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "Download | ダウンロード（既存表示）"
+  ],
+  "download-button-area": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-container": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "Download | ダウンロード（既存表示）"
+  ],
+  "download-content-row": [
+    "ZIP Password | ダウンロードとパスワード表示"
+  ],
+  "download-cover": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-cover-wrap": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-description": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-detail-link": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-file-size": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-format-name": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-format-select": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-icon": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-main-button": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-notes": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-product-info": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-product-wrap": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-selector": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-selector-label": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-single": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-single-info": [
+    "Download Page | 商品ダウンロード（新形式）"
+  ],
+  "download-text": [
+    "Download | ダウンロード（既存表示）"
+  ],
+  "embed": [
+    "Links | リンク一覧・共通カード／ボタン"
+  ],
+  "emoji": [
+    "Emoji | 絵文字",
+    "Member | メンバー（既存表示）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "empty-message": [
+    "共通ポータル (portal.css)"
+  ],
+  "end-no-animation": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "event": [
+    "Event | イベント（既存表示）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "event-box": [
+    "Event | イベント（既存表示）"
+  ],
+  "event-box__body": [
+    "Event | イベント（既存表示）"
+  ],
+  "event-box__title": [
+    "Event | イベント（既存表示）"
+  ],
+  "event-card": [
+    "共通ポータル (portal.css)"
+  ],
+  "event-card-arrow": [
+    "共通ポータル (portal.css)"
+  ],
+  "event-card-cadence": [
+    "共通ポータル (portal.css)"
+  ],
+  "event-card-common": [
+    "共通ポータル (portal.css)"
+  ],
+  "event-card-nyarphy": [
+    "共通ポータル (portal.css)"
+  ],
+  "event-circle": [
+    "共通ポータル (portal.css)"
+  ],
+  "event-code-desc": [
+    "Event Code | イベントコード"
+  ],
+  "event-code-row": [
+    "Event Code | イベントコード"
+  ],
+  "event-code-sticky": [
+    "Event Code | イベントコード"
+  ],
+  "event-code-title": [
+    "Event Code | イベントコード"
+  ],
+  "event-content": [
+    "共通ポータル (portal.css)"
+  ],
+  "event-date-box": [
+    "共通ポータル (portal.css)"
+  ],
+  "event-day": [
+    "共通ポータル (portal.css)"
+  ],
+  "event-detail-breadcrumb": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "event-detail-hero": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "event-detail-info": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "event-detail-page": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "event-detail-section": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "event-empty": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "event-label": [
+    "Event | イベント（既存表示）"
+  ],
+  "event-list": [
+    "共通ポータル (portal.css)"
+  ],
+  "event-month": [
+    "共通ポータル (portal.css)"
+  ],
+  "event-notice": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "event-product-card": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "event-product-grid": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "event-product-type": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "event-row": [
+    "Event | イベント（既存表示）"
+  ],
+  "event-value": [
+    "Event | イベント（既存表示）"
+  ],
+  "event-year": [
+    "共通ポータル (portal.css)"
+  ],
+  "events-action-btn": [
+    "Event Archive | イベント履歴・年別開閉"
+  ],
+  "events-actions": [
+    "Event Archive | イベント履歴・年別開閉"
+  ],
+  "events-group": [
+    "Event Archive | イベント履歴・年別開閉"
+  ],
+  "events-year": [
+    "Event Archive | イベント履歴・年別開閉"
+  ],
+  "fa-paw": [
+    "Event Archive | イベント履歴・年別開閉"
+  ],
+  "fa-user": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "field": [
+    "DLC Generator | 管理用キー生成"
+  ],
+  "filter-button": [
+    "共通ポータル (portal.css)"
+  ],
+  "filters": [
+    "Portfolio | 作品一覧・画像／共通要素",
+    "お品書き検索 (lineup-search.css)",
+    "作品検索 (portfolio-search.css)",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "flex": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "fm": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "follow-me": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "footer-icon": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "footer-inner": [
+    "にゃーふぃの法則 (nyarphy.css)",
+    "共通ポータル (portal.css)"
+  ],
+  "footer-links": [
+    "にゃーふぃの法則 (nyarphy.css)",
+    "共通ポータル (portal.css)"
+  ],
+  "footer-logo": [
+    "Footer | フッター",
+    "にゃーふぃの法則 (nyarphy.css)",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "footer-share": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "footer-widgets-wrap": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "gg": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "ghost": [
+    "Links | リンク一覧・共通カード／ボタン",
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "Release | リリース情報"
+  ],
+  "google": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "gray": [
+    "Notes - New | 注意事項（新形式）",
+    "Pattern | 背景パターン"
+  ],
+  "handle": [
+    "Blog | ブログ"
+  ],
+  "hatena": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "head-table": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "header-actions": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "header-inner": [
+    "にゃーふぃの法則 (nyarphy.css)",
+    "共通ポータル (portal.css)"
+  ],
+  "header-label": [
+    "共通ポータル (portal.css)"
+  ],
+  "header-logo": [
+    "共通ポータル (portal.css)"
+  ],
+  "header-logo-link": [
+    "共通ポータル (portal.css)"
+  ],
+  "hero": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "hero-button": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "hero-compact": [
+    "Links | リンク一覧・共通カード／ボタン"
+  ],
+  "hero-description": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "hero-eyebrow": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "hero-inner": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "highlight": [
+    "Sort | 並べ替え",
+    "楽曲検索 (music-search.css)"
+  ],
+  "hover-mask": [
+    "Portfolio | 作品一覧・画像／共通要素",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "icon": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "icon-ma": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "icon_d": [
+    "Details | 詳細・開閉UI"
+  ],
+  "imgloading-container": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "index-lead": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替"
+  ],
+  "info-card": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "info-grid": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "info-text": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "info-title": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "information-events": [
+    "共通ポータル (portal.css)"
+  ],
+  "information-grid": [
+    "にゃーふぃの法則 (nyarphy.css)",
+    "共通ポータル (portal.css)"
+  ],
+  "information-news": [
+    "共通ポータル (portal.css)"
+  ],
+  "information-section": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "inner": [
+    "Member | メンバー（既存表示）"
+  ],
+  "io": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "is-active": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "SetItem | セット商品のスライダー"
+  ],
+  "jp": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "k-card": [
+    "About | サークル紹介"
+  ],
+  "k-list": [
+    "About | サークル紹介"
+  ],
+  "kadomarubox": [
+    "Event | イベント（既存表示）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "kana": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "kiyaku": [
+    "Kiyaku | 利用規約"
+  ],
+  "label": [
+    "Label | ラベル",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "label-danger": [
+    "Label | ラベル",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "label-default": [
+    "Label | ラベル",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "label-new": [
+    "Label | ラベル"
+  ],
+  "label-primary": [
+    "Label | ラベル",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "label-success": [
+    "Label | ラベル",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "label-warning": [
+    "Label | ラベル",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "label_nav": [
+    "Label | ラベル"
+  ],
+  "lang-btn": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "lang-button": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "lang-switch": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "language-switch": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "lead": [
+    "About | サークル紹介"
+  ],
+  "left": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "Main | 共通レイアウト",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "left-header": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "left-min": [
+    "Blog | ブログ",
+    "Cadence・旧サイト レスポンシブ (responsive.css)"
+  ],
+  "lineup-empty": [
+    "お品書き検索 (lineup-search.css)"
+  ],
+  "lineup-fields": [
+    "お品書き検索 (lineup-search.css)"
+  ],
+  "lineup-query": [
+    "お品書き検索 (lineup-search.css)"
+  ],
+  "lineup-reset": [
+    "お品書き検索 (lineup-search.css)"
+  ],
+  "lineup-search": [
+    "お品書き検索 (lineup-search.css)"
+  ],
+  "lineup-status": [
+    "お品書き検索 (lineup-search.css)"
+  ],
+  "lineup-tag-options": [
+    "お品書き検索 (lineup-search.css)"
+  ],
+  "lineup-targets": [
+    "お品書き検索 (lineup-search.css)"
+  ],
+  "link-grid": [
+    "Links | リンク一覧・共通カード／ボタン"
+  ],
+  "list-group": [
+    "Track List | トラックリスト",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "list-group-center": [
+    "Track List | トラックリスト",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "list-group-item": [
+    "Track List | トラックリスト",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "list-group-item-heading": [
+    "Track List | トラックリスト",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "loaded": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "loader-close-button": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "loader-inner": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "loader-section": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "loader-tip": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "loading-message": [
+    "共通ポータル (portal.css)"
+  ],
+  "logo": [
+    "Header | ヘッダー"
+  ],
+  "logo-fallback": [
+    "共通ポータル (portal.css)"
+  ],
+  "ly-actions": [
+    "Lyrics | 歌詞モーダル・本文"
+  ],
+  "ly-anchor": [
+    "Media Follow | 動画・追従カラム"
+  ],
+  "ly-body": [
+    "Lyrics | 歌詞モーダル・本文"
+  ],
+  "ly-close": [
+    "Lyrics | 歌詞モーダル・本文"
+  ],
+  "ly-dialog": [
+    "Lyrics | 歌詞モーダル・本文"
+  ],
+  "ly-error": [
+    "Lyrics | 歌詞モーダル・本文"
+  ],
+  "ly-head": [
+    "Lyrics | 歌詞モーダル・本文"
+  ],
+  "ly-loading": [
+    "Lyrics | 歌詞モーダル・本文"
+  ],
+  "ly-open": [
+    "Lyrics | 歌詞モーダル・本文"
+  ],
+  "ly-overlay": [
+    "Lyrics | 歌詞モーダル・本文"
+  ],
+  "ly-preview-note": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替"
+  ],
+  "ly-title": [
+    "Lyrics | 歌詞モーダル・本文"
+  ],
+  "lyrics": [
+    "Lyrics | 歌詞モーダル・本文"
+  ],
+  "lyrics-actions": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "lyrics-btn": [
+    "Lyrics | 歌詞モーダル・本文"
+  ],
+  "lyrics-card": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "lyrics-count": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "lyrics-cut-hidden": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替"
+  ],
+  "lyrics-description": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替"
+  ],
+  "lyrics-empty": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "lyrics-keyword": [
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "lyrics-lang": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替"
+  ],
+  "lyrics-lang-tab": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替"
+  ],
+  "lyrics-lang-tabs": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替"
+  ],
+  "lyrics-list": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "lyrics-meta": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "lyrics-page-button": [
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "lyrics-pager": [
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "lyrics-preview": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "lyrics-preview-fade": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替"
+  ],
+  "lyrics-preview-notice": [
+    "歌詞詳細・MV切替 (lyrics-detail.css)"
+  ],
+  "lyrics-preview-wrap": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替"
+  ],
+  "lyrics-reset-group": [
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "lyrics-results-head": [
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "lyrics-tag-head": [
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "lyrics-tags": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "lyrics-text": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "Lyrics | 歌詞モーダル・本文"
+  ],
+  "lyrics-toolbar": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "lyrics-view": [
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "ma": [
+    "Basic | 基本設定・リセット",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "marker": [
+    "Notes - New | 注意事項（新形式）"
+  ],
+  "media-follow": [
+    "Media Follow | 動画・追従カラム"
+  ],
+  "media-follow__box": [
+    "Media Follow | 動画・追従カラム"
+  ],
+  "media-follow__side": [
+    "Media Follow | 動画・追従カラム"
+  ],
+  "member": [
+    "Member | メンバー（既存表示）"
+  ],
+  "member-avatar": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "member-body": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "member-card": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "member-desc": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "member-grid": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "member-headline": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "member-kana": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "member-links": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "member-name": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "member-photo": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "member-role": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "member-tag": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "member-tags": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "members-grid": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "menu": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "meta": [
+    "Links | リンク一覧・共通カード／ボタン"
+  ],
+  "modal-locked": [
+    "Lyrics | 歌詞モーダル・本文"
+  ],
+  "more-button": [
+    "共通ポータル (portal.css)"
+  ],
+  "msgtitle": [
+    "Notes - Old | 注意事項（旧形式）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "music-actions": [
+    "楽曲検索 (music-search.css)"
+  ],
+  "music-empty": [
+    "楽曲検索 (music-search.css)"
+  ],
+  "music-filters": [
+    "楽曲検索 (music-search.css)"
+  ],
+  "music-pagination": [
+    "楽曲検索 (music-search.css)"
+  ],
+  "music-query": [
+    "楽曲検索 (music-search.css)"
+  ],
+  "music-result-bar": [
+    "楽曲検索 (music-search.css)"
+  ],
+  "music-search": [
+    "楽曲検索 (music-search.css)"
+  ],
+  "music-sort": [
+    "楽曲検索 (music-search.css)"
+  ],
+  "music-table-scroll": [
+    "楽曲検索 (music-search.css)"
+  ],
+  "nav": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "Header | ヘッダー"
+  ],
+  "ne": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "net": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "news-back-link": [
+    "共通ポータル (portal.css)"
+  ],
+  "news-body": [
+    "共通ポータル (portal.css)"
+  ],
+  "news-category": [
+    "共通ポータル (portal.css)"
+  ],
+  "news-circle": [
+    "Cadence News | 新着情報リスト",
+    "にゃーふぃの法則 (nyarphy.css)",
+    "共通ポータル (portal.css)"
+  ],
+  "news-date": [
+    "共通ポータル (portal.css)"
+  ],
+  "news-filters": [
+    "共通ポータル (portal.css)"
+  ],
+  "news-header-inner": [
+    "共通ポータル (portal.css)"
+  ],
+  "news-item": [
+    "Cadence News | 新着情報リスト",
+    "にゃーふぃの法則 (nyarphy.css)",
+    "共通ポータル (portal.css)"
+  ],
+  "news-list": [
+    "共通ポータル (portal.css)"
+  ],
+  "news-meta": [
+    "共通ポータル (portal.css)"
+  ],
+  "news-more": [
+    "共通ポータル (portal.css)"
+  ],
+  "news-page-container": [
+    "共通ポータル (portal.css)"
+  ],
+  "news-section": [
+    "共通ポータル (portal.css)"
+  ],
+  "news-title": [
+    "共通ポータル (portal.css)"
+  ],
+  "next": [
+    "SetItem | セット商品のスライダー"
+  ],
+  "no-image": [
+    "共通ポータル (portal.css)"
+  ],
+  "note": [
+    "About | サークル紹介",
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "notes": [
+    "Notes - New | 注意事項（新形式）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "notes-masking": [
+    "Notes - New | 注意事項（新形式）"
+  ],
+  "notes-shadow": [
+    "Notes - New | 注意事項（新形式）"
+  ],
+  "notes-sticky": [
+    "Notes - New | 注意事項（新形式）"
+  ],
+  "notes-tape": [
+    "Notes - New | 注意事項（新形式）"
+  ],
+  "notes-title": [
+    "Notes - New | 注意事項（新形式）"
+  ],
+  "num": [
+    "Pager | ページネーション"
+  ],
+  "nyarphy": [
+    "共通ポータル (portal.css)"
+  ],
+  "nyarphy-contact-form": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-arrow": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-booth": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-card": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-circle": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-content": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-date": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-day": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-heading": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-info": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-link": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-month": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-note": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-place": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-status": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-title": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-event-year": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-events-list": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "nyarphy-news-list": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "ongoing-card": [
+    "Ongoing Event | 募集中・開催予定のカード"
+  ],
+  "ongoing-count": [
+    "Ongoing Event | 募集中・開催予定のカード"
+  ],
+  "ongoing-title": [
+    "Ongoing Event | 募集中・開催予定のカード"
+  ],
+  "open": [
+    "Lyrics | 歌詞モーダル・本文"
+  ],
+  "orange": [
+    "Notes - New | 注意事項（新形式）",
+    "Pattern | 背景パターン"
+  ],
+  "org": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "output": [
+    "DLC Generator | 管理用キー生成"
+  ],
+  "page-btn": [
+    "Pager | ページネーション"
+  ],
+  "page-hero": [
+    "About | サークル紹介"
+  ],
+  "pager": [
+    "Pager | ページネーション"
+  ],
+  "panel": [
+    "Track List | トラックリスト",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "panel-body": [
+    "Track List | トラックリスト",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "panel-collapse": [
+    "Track List | トラックリスト",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "panel-default": [
+    "Track List | トラックリスト",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "panel-heading": [
+    "Track List | トラックリスト",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "panel-title": [
+    "Track List | トラックリスト",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "past": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "paw": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "paw-bullet": [
+    "Event Archive | イベント履歴・年別開閉"
+  ],
+  "paw-date": [
+    "Event Archive | イベント履歴・年別開閉"
+  ],
+  "paw-item": [
+    "Event Archive | イベント履歴・年別開閉"
+  ],
+  "paw-list": [
+    "Event Archive | イベント履歴・年別開閉"
+  ],
+  "pc": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)"
+  ],
+  "pickup-section": [
+    "共通ポータル (portal.css)"
+  ],
+  "pink": [
+    "Notes - New | 注意事項（新形式）",
+    "Pattern | 背景パターン"
+  ],
+  "pl-beating": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "pl-circles": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "pl-frame": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "pl-imgloading": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "pl-square": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "pl-sun": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "pl-wave": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "portal-header": [
+    "共通ポータル (portal.css)"
+  ],
+  "portal-header-inner": [
+    "共通ポータル (portal.css)"
+  ],
+  "portfolio-desc": [
+    "Button | ボタン・色バリエーション",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "portfolio-empty": [
+    "作品検索 (portfolio-search.css)"
+  ],
+  "portfolio-fields": [
+    "作品検索 (portfolio-search.css)"
+  ],
+  "portfolio-item": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "Track List | トラックリスト",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "portfolio-keyword": [
+    "作品検索 (portfolio-search.css)"
+  ],
+  "portfolio-overlay": [
+    "Portfolio | 作品一覧・画像／共通要素",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "portfolio-reset": [
+    "作品検索 (portfolio-search.css)"
+  ],
+  "portfolio-search": [
+    "作品検索 (portfolio-search.css)"
+  ],
+  "portfolio-tag-options": [
+    "作品検索 (portfolio-search.css)"
+  ],
+  "prettifydiv": [
+    "Portfolio | 作品一覧・画像／共通要素",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "prev": [
+    "SetItem | セット商品のスライダー"
+  ],
+  "primary": [
+    "Links | リンク一覧・共通カード／ボタン",
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "Release | リリース情報",
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "recruit-card-tags": [
+    "募集タグ (recruit-tags.css)"
+  ],
+  "recruit-filter": [
+    "募集タグ (recruit-tags.css)"
+  ],
+  "recruit-filter-count": [
+    "募集タグ (recruit-tags.css)"
+  ],
+  "recruit-filter-tags": [
+    "募集タグ (recruit-tags.css)"
+  ],
+  "recruit-tag": [
+    "募集タグ (recruit-tags.css)"
+  ],
+  "red": [
+    "Notes - New | 注意事項（新形式）"
+  ],
+  "release": [
+    "Release | リリース情報"
+  ],
+  "release-actions": [
+    "Release | リリース情報"
+  ],
+  "release-card": [
+    "Release | リリース情報"
+  ],
+  "release-media": [
+    "Release | リリース情報"
+  ],
+  "release-meta": [
+    "Release | リリース情報"
+  ],
+  "release-sub": [
+    "Release | リリース情報"
+  ],
+  "release-title": [
+    "Release | リリース情報"
+  ],
+  "right": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "Main | 共通レイアウト",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "right-header": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "right-max": [
+    "Blog | ブログ",
+    "Cadence・旧サイト レスポンシブ (responsive.css)"
+  ],
+  "role-fin": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "role-guest": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "role-lead": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "role-sub": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "role-subguest": [
+    "Member Cards | メンバー一覧・役職・SNS"
+  ],
+  "row": [
+    "DLC Generator | 管理用キー生成"
+  ],
+  "sb-msg": [
+    "Notes - Old | 注意事項（旧形式）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "sb-msg-margin": [
+    "Notes - New | 注意事項（新形式）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "screen-reader-text": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "search-button-container": [
+    "Sort | 並べ替え"
+  ],
+  "section": [
+    "About | サークル紹介",
+    "にゃーふぃの法則 (nyarphy.css)",
+    "共通ポータル (portal.css)"
+  ],
+  "section-down": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "section-fade": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "section-heading": [
+    "にゃーふぃの法則 (nyarphy.css)",
+    "共通ポータル (portal.css)"
+  ],
+  "section-label": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "section-left": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "section-right": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "section-slide-up": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "section-title": [
+    "Links | リンク一覧・共通カード／ボタン"
+  ],
+  "section-up": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "selblue": [
+    "Basic | 基本設定・リセット"
+  ],
+  "selbrown": [
+    "Basic | 基本設定・リセット"
+  ],
+  "selgray": [
+    "Basic | 基本設定・リセット"
+  ],
+  "selorange": [
+    "Basic | 基本設定・リセット"
+  ],
+  "selpink": [
+    "Basic | 基本設定・リセット"
+  ],
+  "selyellow": [
+    "Basic | 基本設定・リセット"
+  ],
+  "set-slide": [
+    "SetItem | セット商品のスライダー"
+  ],
+  "set-slide-square": [
+    "SetItem | セット商品のスライダー"
+  ],
+  "set-slider": [
+    "SetItem | セット商品のスライダー"
+  ],
+  "set-slider-btn": [
+    "SetItem | セット商品のスライダー"
+  ],
+  "set-slider-viewport": [
+    "SetItem | セット商品のスライダー"
+  ],
+  "share-bar": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "share-copy": [
+    "SNS | SNS",
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "share-status": [
+    "SNS | SNS",
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "share-x": [
+    "SNS | SNS",
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "shine": [
+    "MouseStalker | マウス追従演出",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "simekiri": [
+    "Event | イベント（既存表示）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "site-brand": [
+    "共通ポータル (portal.css)"
+  ],
+  "site-footer": [
+    "にゃーふぃの法則 (nyarphy.css)",
+    "共通ポータル (portal.css)"
+  ],
+  "site-header": [
+    "にゃーふぃの法則 (nyarphy.css)",
+    "共通ポータル (portal.css)"
+  ],
+  "site-logo": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "site-nav": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "slick-active": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "slick-center": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "slick-dots": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "slick-next": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "slick-prev": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "slick-slide": [
+    "Slider | スライダー",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "slide": [
+    "共通ポータル (portal.css)"
+  ],
+  "slide-fallback": [
+    "共通ポータル (portal.css)"
+  ],
+  "slide-image": [
+    "共通ポータル (portal.css)"
+  ],
+  "slide-link": [
+    "共通ポータル (portal.css)"
+  ],
+  "slide-vertical": [
+    "Loader | ローディング（既存アニメーション）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "slider": [
+    "Slider | スライダー",
+    "共通ポータル (portal.css)",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "slider-arrow": [
+    "共通ポータル (portal.css)"
+  ],
+  "slider-controls": [
+    "共通ポータル (portal.css)"
+  ],
+  "slider-dot": [
+    "共通ポータル (portal.css)"
+  ],
+  "slider-dots": [
+    "共通ポータル (portal.css)"
+  ],
+  "slider-viewport": [
+    "共通ポータル (portal.css)"
+  ],
+  "sm": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "Header | ヘッダー"
+  ],
+  "span-4": [
+    "Links | リンク一覧・共通カード／ボタン"
+  ],
+  "span-6": [
+    "Links | リンク一覧・共通カード／ボタン"
+  ],
+  "square-image": [
+    "Oshinagaki | お品書き"
+  ],
+  "sticky-footer": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "stretched": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "stripe": [
+    "Pattern | 背景パターン",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "style-msg": [
+    "Notes - Old | 注意事項（旧形式）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "style-msg2": [
+    "Notes - Old | 注意事項（旧形式）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "subcopy": [
+    "Links | リンク一覧・共通カード／ボタン"
+  ],
+  "summary_inner": [
+    "Details | 詳細・開閉UI",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "syousai": [
+    "Button | ボタン・色バリエーション",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "tab-content": [
+    "Event | イベント（既存表示）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "tab-label": [
+    "Event | イベント（既存表示）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "tab-switch": [
+    "Event | イベント（既存表示）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "tab-wrap": [
+    "Event | イベント（既存表示）",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "tag-chip": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "tag-filter": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "target": [
+    "Portfolio | 作品一覧・画像／共通要素",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "target-categories": [
+    "Portfolio | 作品一覧・画像／共通要素",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "target-title": [
+    "Articles | 記事",
+    "Portfolio | 作品一覧・画像／共通要素",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "targets": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "Portfolio | 作品一覧・画像／共通要素",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "theme-blue": [
+    "Ongoing Event | 募集中・開催予定のカード"
+  ],
+  "theme-gray": [
+    "Ongoing Event | 募集中・開催予定のカード"
+  ],
+  "theme-green": [
+    "Ongoing Event | 募集中・開催予定のカード"
+  ],
+  "theme-orange": [
+    "Ongoing Event | 募集中・開催予定のカード"
+  ],
+  "theme-pink": [
+    "Ongoing Event | 募集中・開催予定のカード"
+  ],
+  "time": [
+    "Timer | カウントダウン",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "time-container": [
+    "Timer | カウントダウン",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "timeline": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "timeline-item": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "title": [
+    "Text | 文字装飾"
+  ],
+  "title-U-line": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "title-U-line-Max": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "title-U-line-blank": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "title-half": [
+    "Cadence・旧サイト レスポンシブ (responsive.css)",
+    "Text | 文字装飾"
+  ],
+  "title-left": [
+    "Ongoing Event | 募集中・開催予定のカード"
+  ],
+  "title-logo": [
+    "Image | ロゴ・画像演出"
+  ],
+  "title_nav": [
+    "Text | 文字装飾"
+  ],
+  "tl-body": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "tl-date": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "tl-desc": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "tl-title": [
+    "Recruitment Detail | 募集要項・タイムライン"
+  ],
+  "toolbar-group": [
+    "Lyrics Index | 歌詞検索・一覧・言語切替",
+    "歌詞一覧・検索 (lyrics-search.css)"
+  ],
+  "top": [
+    "Main | 共通レイアウト"
+  ],
+  "topView": [
+    "Portfolio | 作品一覧・画像／共通要素"
+  ],
+  "tright": [
+    "Footer | フッター",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "tv": [
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "upcoming": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "user": [
+    "Member | メンバー（既存表示）"
+  ],
+  "video": [
+    "Video | 動画",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "video-min": [
+    "Video | 動画",
+    "旧サイト専用（legacy） (style.css)"
+  ],
+  "welcome": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "welcome-content": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "welcome-heading": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "welcome-inner": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "welcome-label": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "welcome-notice": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "wf-sawarabimincho": [
+    "Font | フォント"
+  ],
+  "work-body": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-breadcrumb": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-card": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-category": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-cover": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-detail-content": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-detail-cover": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-detail-id": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-detail-main": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-detail-note": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-detail-page": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-detail-section": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-detail-specs": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-link": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-meta": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-placeholder": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-purchase-links": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-sample-grid": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "work-sample-placeholder": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "works-back": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "works-grid": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "works-list": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "works-list-category": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "works-list-content": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "works-list-cover": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "works-list-description": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "works-list-detail": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "works-list-item": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "works-list-meta": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "works-list-title": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "works-more": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "works-page": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "works-page-intro": [
+    "にゃーふぃの法則 (nyarphy.css)"
+  ],
+  "yellow": [
+    "Notes - New | 注意事項（新形式）",
+    "Pattern | 背景パターン"
+  ],
+  "zip-password-area": [
+    "ZIP Password | ダウンロードとパスワード表示"
+  ],
+  "zip-password-canvas-wrap": [
+    "ZIP Password | ダウンロードとパスワード表示"
+  ],
+  "zip-password-label": [
+    "ZIP Password | ダウンロードとパスワード表示"
+  ],
+  "zip-password-note": [
+    "ZIP Password | ダウンロードとパスワード表示"
+  ]
+}

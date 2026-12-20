@@ -1,6 +1,8 @@
 @charset "UTF-8";
 /* 統合CSS / HTMLの data-site でサイトを分離。未指定は Cadence。
    SECTION: を検索して編集。既存セレクタの詳細度と順序を維持。
+   @section-id は拡張機能用の固定識別子。見出し変更時も維持する。
+   共通化は同一条件・同一宣言の隣接ルールから行う。
    目次
    01. Cadence 共通・既存機能
    02. 旧サイト専用（legacy）
@@ -15,7 +17,9 @@
    11. 共通ポータル
 */
 
-/* SECTION: 共通カラーパレット */
+/* SECTION: 共通カラーパレット
+   @section-id design-tokens
+   ブランド色と検索UI色を分けて管理する。 */
 :root {
   --brand-cadence: #1abc9c;
   --brand-cadence-dark: #117e69;
@@ -26,28 +30,32 @@
   --brand-nyarphy-dark: #925d40;
   --brand-nyarphy-soft: #fff5ec;
   --brand-portal: #6c9185;
-  --ui-surface: #f4faf8;
-  --ui-border: #cde5df;
-  --ui-control-border: #a9c8bf;
-  --ui-hover: #e1f4ef;
-  --ui-selected: #d8f3ec;
-  --ui-selected-ink: #126451;
-  --ui-selected-border: #65bba7;
-  --ui-focus: #117e69;
-  --ui-ink: #263b36;
-  --ui-muted: #586b65;
-  --ui-dark-surface: #202c29;
-  --ui-dark-border: #586c65;
-  --ui-dark-ink: #e1eae7;
-  --ui-dark-control: #303d39;
-  --ui-dark-control-border: #647970;
-  --ui-dark-stripe: #293b35;
-  --ui-dark-focus: #8ed4c2;
+  /* 募集条件のグリーンを検索・選択UIの基準にする。 */
+  --recruit-green: #22c55e;
+  --recruit-green-soft: #ecfdf5;
+  --ui-surface: var(--recruit-green-soft);
+  --ui-border: #a7e8c0;
+  --ui-control-border: #86cfa1;
+  --ui-hover: #e0f8e9;
+  --ui-selected: #dcfce7;
+  --ui-selected-ink: #166534;
+  --ui-selected-border: var(--recruit-green);
+  --ui-focus: #15803d;
+  --ui-ink: #263b30;
+  --ui-muted: #52665a;
+  --ui-dark-surface: #202c24;
+  --ui-dark-border: #586c5e;
+  --ui-dark-ink: #e1eae4;
+  --ui-dark-control: #303d34;
+  --ui-dark-control-border: #64796a;
+  --ui-dark-stripe: #293b30;
+  --ui-dark-focus: #86efac;
 }
 
 
 /* ==========================================================================
    SECTION: Cadence 共通・既存機能 (style2.css)
+   @section-id cadence
    ========================================================================== */
 
 
@@ -118,6 +126,7 @@
 
 /* ==========================================================================
    SECTION: Basic | 基本設定・リセット
+   @section-id basic
    ========================================================================== */
 
 /* 共通の a / img / ol は Portfolio セクションにも定義あり。 */
@@ -222,6 +231,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]) {
 
 /* ==========================================================================
    SECTION: Main | 共通レイアウト
+   @section-id main
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .top {
@@ -233,10 +243,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]) {
   width: 100%;
 }
 
-:where(html:not([data-site]), html[data-site="cadence"]) .right {
-  width: 50%;
-}
-
+:where(html:not([data-site]), html[data-site="cadence"]) .right,
 :where(html:not([data-site]), html[data-site="cadence"]) .left {
   width: 50%;
 }
@@ -268,6 +275,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]) {
 
 /* ==========================================================================
    SECTION: Image | ロゴ・画像演出
+   @section-id image
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .circle-logo {
@@ -317,6 +325,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]) {
 
 /* ==========================================================================
    SECTION: Font | フォント
+   @section-id font
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .DotGothic16 {
@@ -329,6 +338,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]) {
 
 /* ==========================================================================
    SECTION: Header | ヘッダー
+   @section-id header
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) header {
@@ -383,6 +393,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]) {
 
 /* ==========================================================================
    SECTION: Footer | フッター
+   @section-id footer
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) #footer {
@@ -520,6 +531,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]) {
 
 /* ==========================================================================
    SECTION: Slider | スライダー
+   @section-id slider
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .slider {
@@ -541,6 +553,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]) {
 
 /* ==========================================================================
    SECTION: Text | 文字装飾
+   @section-id text
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .title {
@@ -596,6 +609,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]) {
 
 /* ==========================================================================
    SECTION: Form | フォーム
+   @section-id form
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .c-form {
@@ -671,6 +685,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]) {
 
 /* ==========================================================================
    SECTION: PageTop | ページトップ
+   @section-id pagetop
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) #pagetop {
@@ -683,6 +698,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]) {
 
 /* ==========================================================================
    SECTION: MouseStalker | マウス追従演出
+   @section-id mousestalker
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .shine {
@@ -718,6 +734,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]) {
 
 /* ==========================================================================
    SECTION: Emoji | 絵文字
+   @section-id emoji
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .emoji {
@@ -729,6 +746,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]) {
 
 /* ==========================================================================
    SECTION: Loader | ローディング（既存アニメーション）
+   @section-id loader
    ========================================================================== */
 
 @-webkit-keyframes spinReturn {
@@ -1676,6 +1694,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Portfolio | 作品一覧・画像／共通要素
+   @section-id portfolio
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .prettifydiv {
@@ -1931,6 +1950,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Label | ラベル
+   @section-id label
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .label-danger {
@@ -2017,6 +2037,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Timer | カウントダウン
+   @section-id timer
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .countdown-container {
@@ -2041,6 +2062,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Event | イベント（既存表示）
+   @section-id event
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .deadline {
@@ -2190,6 +2212,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Track List | トラックリスト
+   @section-id track-list
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .portfolio-item {
@@ -2321,10 +2344,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
   width: 90%;
 }
 
-:where(html:not([data-site]), html[data-site="cadence"]) #creditsTable {
-  width: 100%;
-}
-
+:where(html:not([data-site]), html[data-site="cadence"]) #creditsTable,
 :where(html:not([data-site]), html[data-site="cadence"]) tbody {
   width: 100%;
 }
@@ -2347,6 +2367,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Notes - Old | 注意事項（旧形式）
+   @section-id notes-old
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .style-msg2 {
@@ -2378,6 +2399,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Notes - New | 注意事項（新形式）
+   @section-id notes-new
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .notes-tape {
@@ -2519,6 +2541,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Button | ボタン・色バリエーション
+   @section-id button
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .button.button-desc {
@@ -2625,6 +2648,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Details | 詳細・開閉UI
+   @section-id details
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) summary {
@@ -2697,6 +2721,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Pattern | 背景パターン
+   @section-id pattern
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .stripe {
@@ -2763,6 +2788,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Video | 動画
+   @section-id video
    ========================================================================== */
 
 /* 動画を囲うdiv */
@@ -2809,6 +2835,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Download | ダウンロード（既存表示）
+   @section-id download
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .download-container {
@@ -2848,6 +2875,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Oshinagaki | お品書き
+   @section-id oshinagaki
    ========================================================================== */
 
 /* 正方形の画像スタイル */
@@ -2876,6 +2904,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Sort | 並べ替え
+   @section-id sort
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) #albumTable {
@@ -2895,7 +2924,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 }
 
 :where(html:not([data-site]), html[data-site="cadence"]) #albumTable th {
-  background-color: var(--brand-cadence-dark);
+  background-color: var(--ui-focus);
   color: white;
 }
 
@@ -2937,6 +2966,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Kiyaku | 利用規約
+   @section-id kiyaku
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .kiyaku li {
@@ -2951,6 +2981,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Member | メンバー（既存表示）
+   @section-id member
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .circle-photo {
@@ -3058,6 +3089,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Blog | ブログ
+   @section-id blog
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .blog {
@@ -3144,6 +3176,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Articles | 記事
+   @section-id articles
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .articles {
@@ -3181,6 +3214,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: SNS | SNS
+   @section-id sns
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) #share-buttons {
@@ -3250,6 +3284,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Lyrics | 歌詞モーダル・本文
+   @section-id lyrics
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) #lyrics-modal {
@@ -3443,6 +3478,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Release | リリース情報
+   @section-id release
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .release {
@@ -3558,6 +3594,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Media Follow | 動画・追従カラム
+   @section-id media-follow
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .media-follow {
@@ -3613,6 +3650,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Lyrics Index | 歌詞検索・一覧・言語切替
+   @section-id lyrics-index
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .index-lead {
@@ -3905,6 +3943,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Links | リンク一覧・共通カード／ボタン
+   @section-id links
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .hero-compact {
@@ -4019,6 +4058,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: About | サークル紹介
+   @section-id about
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .page-hero {
@@ -4096,6 +4136,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Pager | ページネーション
+   @section-id pager
    ========================================================================== */
 
 /* pager 土台 */
@@ -4189,6 +4230,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Event Archive | イベント履歴・年別開閉
+   @section-id event-archive
    ========================================================================== */
 
 /* 一括操作ボタン */
@@ -4316,6 +4358,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Ongoing Event | 募集中・開催予定のカード
+   @section-id ongoing-event
    ========================================================================== */
 
 /* ========== Base ========== */
@@ -4460,6 +4503,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Recruitment Archive | 募集企画のアーカイブ
+   @section-id recruitment-archive
    ========================================================================== */
 
 /* アーカイブのアコーディオン */
@@ -4506,6 +4550,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Recruitment Detail | 募集要項・タイムライン
+   @section-id recruitment-detail
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .bosyu-box h3 {
@@ -4597,8 +4642,8 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 /* ===== ボックス（統一枠） ===== */
 :where(html:not([data-site]), html[data-site="cadence"]) .bosyu-box {
   width: 98%;
-  border: 2px solid var(--brand-cadence);
-  background: var(--brand-cadence-soft);
+  border: 2px solid var(--recruit-green);
+  background: var(--recruit-green-soft);
   border-radius: 12px;
   padding: 1rem;
   margin: 0.9rem 0;
@@ -4752,6 +4797,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Member Cards | メンバー一覧・役職・SNS
+   @section-id member-cards
    ========================================================================== */
 
 /* メンバー */
@@ -5033,6 +5079,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Event Code | イベントコード
+   @section-id event-code
    ========================================================================== */
 
 /* イベントコード */
@@ -5097,6 +5144,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: SetItem | セット商品のスライダー
+   @section-id setitem
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .set-slider {
@@ -5169,6 +5217,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Download Page | 商品ダウンロード（新形式）
+   @section-id download-page
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) #download-page {
@@ -5477,6 +5526,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: ZIP Password | ダウンロードとパスワード表示
+   @section-id zip-password
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .download-content-row {
@@ -5547,6 +5597,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Album Listen | アルバム試聴・BandLab
+   @section-id album-listen
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .album-listen-layout {
@@ -5710,6 +5761,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: Cadence News | 新着情報リスト
+   @section-id cadence-news
    ========================================================================== */
 
 :where(html:not([data-site]), html[data-site="cadence"]) .cadence-news-list {
@@ -5742,6 +5794,7 @@ html:where(html:not([data-site]), html[data-site="cadence"]),
 
 /* ==========================================================================
    SECTION: 旧サイト専用（legacy） (style.css)
+   @section-id legacy
    ========================================================================== */
 
 /* CSS Document */
@@ -5927,10 +5980,7 @@ html:where(html[data-site="legacy"]) {
     position: relative;
   }
 
-  :where(html[data-site="legacy"]) ul.menu li:hover ul {
-    display: none;
-  }
-
+  :where(html[data-site="legacy"]) ul.menu li:hover ul,
   :where(html[data-site="legacy"]) ul.menu ul {
     display: none;
   }
@@ -5981,10 +6031,7 @@ html:where(html[data-site="legacy"]) {
   display: flex;
 }
 
-:where(html[data-site="legacy"]) .right {
-  width: 50%;
-}
-
+:where(html[data-site="legacy"]) .right,
 :where(html[data-site="legacy"]) .left {
   width: 50%;
 }
@@ -5996,10 +6043,7 @@ html:where(html[data-site="legacy"]) {
     display: block;
   }
 
-  :where(html[data-site="legacy"]) .right {
-    width: 90%;
-  }
-
+  :where(html[data-site="legacy"]) .right,
   :where(html[data-site="legacy"]) .left {
     width: 90%;
   }
@@ -6629,12 +6673,6 @@ html:where(html[data-site="legacy"]) {
   border-radius: 0;
 }
 
-:where(html[data-site="legacy"]) .panel>.list-group .list-group-item,
-:where(html[data-site="legacy"]) .panel>.panel-collapse>.list-group .list-group-item {
-  border-width: 1px 0;
-  border-radius: 0;
-}
-
 :where(html[data-site="legacy"]) .list-group-item-heading {
   margin-top: 0;
   margin-bottom: 5px;
@@ -6869,10 +6907,7 @@ html:where(html[data-site="legacy"]) {
   color: white;
 }
 
-:where(html[data-site="legacy"]) .btn:hover {
-  background-color: #88dd99;
-}
-
+:where(html[data-site="legacy"]) .btn:hover,
 :where(html[data-site="legacy"]) .syousai:hover {
   background-color: #88dd99;
 }
@@ -7183,10 +7218,7 @@ html:where(html[data-site="legacy"]) {
   background-color: #05cc47;
 }
 
-:where(html[data-site="legacy"]) .follow-me li a[href*="digg.com"]:hover::before {
-  background-color: #000000;
-}
-
+:where(html[data-site="legacy"]) .follow-me li a[href*="digg.com"]:hover::before,
 :where(html[data-site="legacy"]) .follow-me li a[href*="discord.gg"]:hover::before {
   background-color: #000000;
 }
@@ -8670,6 +8702,7 @@ html:where(html[data-site="legacy"]),
 
 /* ==========================================================================
    SECTION: Cadence・旧サイト レスポンシブ (responsive.css)
+   @section-id responsive
    ========================================================================== */
 
 
@@ -8692,27 +8725,12 @@ html:where(html[data-site="legacy"]),
     display: block;
   }
 
-  :where(html:not([data-site]), html[data-site="cadence"], html[data-site="legacy"]) .right {
-    width: 100%;
-  }
-
-  :where(html:not([data-site]), html[data-site="cadence"], html[data-site="legacy"]) .left {
-    width: 100%;
-  }
-
+  :where(html:not([data-site]), html[data-site="cadence"], html[data-site="legacy"]) .right,
+  :where(html:not([data-site]), html[data-site="cadence"], html[data-site="legacy"]) .left,
   :where(html:not([data-site]), html[data-site="cadence"], html[data-site="legacy"]) .blogMain,
-  :where(html:not([data-site]), html[data-site="cadence"], html[data-site="legacy"]) .authorinfo {
-    width: 100%;
-  }
-
-  :where(html:not([data-site]), html[data-site="cadence"], html[data-site="legacy"]) .blogSub {
-    width: 100%;
-  }
-
-  :where(html:not([data-site]), html[data-site="cadence"], html[data-site="legacy"]) .right-max {
-    width: 100%;
-  }
-
+  :where(html:not([data-site]), html[data-site="cadence"], html[data-site="legacy"]) .authorinfo,
+  :where(html:not([data-site]), html[data-site="cadence"], html[data-site="legacy"]) .blogSub,
+  :where(html:not([data-site]), html[data-site="cadence"], html[data-site="legacy"]) .right-max,
   :where(html:not([data-site]), html[data-site="cadence"], html[data-site="legacy"]) .left-min {
     width: 100%;
   }
@@ -8934,6 +8952,7 @@ html:where(html[data-site="legacy"]),
 
 /* ==========================================================================
    SECTION: 歌詞一覧・検索 (lyrics-search.css)
+   @section-id lyrics-search
    ========================================================================== */
 /* 歌詞一覧専用。共通ヘッダー・歌詞詳細・作品ページのモーダルは変更しない。 */
 :where(html:not([data-site]), html[data-site="cadence"]) #lyrics-index .lyrics-toolbar {
@@ -9242,6 +9261,7 @@ html:where(html[data-site="legacy"]),
 
 /* ==========================================================================
    SECTION: 歌詞詳細・MV切替 (lyrics-detail.css)
+   @section-id lyrics-detail
    ========================================================================== */
 /* 歌詞詳細専用。歌詞一覧、モーダル、共通ヘッダーの表示には影響しない。 */
 :where(html:not([data-site]), html[data-site="cadence"]) #lyrics-detail {
@@ -9639,6 +9659,7 @@ html:where(html[data-site="legacy"]),
 
 /* ==========================================================================
    SECTION: 募集タグ (recruit-tags.css)
+   @section-id recruit-tags
    ========================================================================== */
 /* 募集タグとフィルター。既存の募集カード本体には影響させない。 */
 :where(html:not([data-site]), html[data-site="cadence"]) .recruit-filter {
@@ -9705,6 +9726,7 @@ html:where(html[data-site="legacy"]),
 
 /* ==========================================================================
    SECTION: お品書き検索 (lineup-search.css)
+   @section-id lineup-search
    ========================================================================== */
 /* お品書き検索専用。落ち着いた白・グレー系、選択状態は低彩度の緑。 */
 :where(html:not([data-site]), html[data-site="cadence"]) .lineup-search fieldset {
@@ -9825,6 +9847,7 @@ html:where(html[data-site="legacy"]),
 
 /* ==========================================================================
    SECTION: 作品検索 (portfolio-search.css)
+   @section-id portfolio-search
    ========================================================================== */
 /* 作品検索専用。既存の作品カードや他ページに影響させない。 */
 :where(html:not([data-site]), html[data-site="cadence"]) .portfolio-search .portfolio-fields {
@@ -9947,6 +9970,7 @@ html:where(html[data-site="legacy"]),
 
 /* ==========================================================================
    SECTION: 楽曲検索 (music-search.css)
+   @section-id music-search
    ========================================================================== */
 /* 楽曲検索専用スタイル。既存の共通CSSと他のテーブルに影響させない。 */
 :where(html:not([data-site]), html[data-site="cadence"]) .music-search {
@@ -10026,7 +10050,7 @@ html:where(html[data-site="legacy"]),
 }
 
 :where(html:not([data-site]), html[data-site="cadence"]) .music-search #albumTable th {
-  background: var(--brand-cadence-dark);
+  background: var(--ui-focus);
   color: #fff;
 }
 
@@ -10119,7 +10143,8 @@ html:where(html[data-site="legacy"]),
 }
 
 /* ==========================================================================
-   SECTION: にゃーふぃの法則 (nyarphy.css)
+   SECTION: にゃーふぃーの法則 (nyarphy.css)
+   @section-id nyarphy
    ========================================================================== */
 /* =========================================
    VARIABLES
@@ -11832,6 +11857,7 @@ html:where(html[data-site="nyarphy"]) {
 
 /* ==========================================================================
    SECTION: 共通ポータル (portal.css)
+   @section-id portal
    ========================================================================== */
 
 /* =========================================
@@ -11848,8 +11874,8 @@ html:where(html[data-site="nyarphy"]) {
   --accent: var(--brand-portal);
 
   /* Cadence：グリーン */
-  --cadence: var(--brand-portal);
-  --cadence-bg: #f0f6f2;
+  --cadence: var(--brand-cadence-dark);
+  --cadence-bg: var(--brand-cadence-soft);
 
   /* にゃーふぃの法則：暖色 */
   --nyarphy: var(--brand-nyarphy);
@@ -12841,4 +12867,59 @@ html:where(html[data-site="portal"]) {
   :where(html[data-site="portal"]) .header-logo {
     max-height: 52px;
   }
+}
+
+/* SECTION: DLC Generator | 管理用キー生成
+   @section-id dlc-generator */
+:where(html[data-site="dlc-generator"]) body {
+  font-family: sans-serif;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+  line-height: 1.7;
+}
+
+:where(html[data-site="dlc-generator"]) .field {
+  margin-bottom: 24px;
+}
+
+:where(html[data-site="dlc-generator"]) .field label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+:where(html[data-site="dlc-generator"]) input,
+:where(html[data-site="dlc-generator"]) textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  font: inherit;
+}
+
+:where(html[data-site="dlc-generator"]) textarea {
+  min-height: 180px;
+  font-family: monospace;
+}
+
+:where(html[data-site="dlc-generator"]) button {
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+:where(html[data-site="dlc-generator"]) .output {
+  margin-top: 35px;
+}
+
+:where(html[data-site="dlc-generator"]) .row {
+  display: flex;
+  gap: 10px;
+}
+
+:where(html[data-site="dlc-generator"]) .row input {
+  flex: 1;
+}
+
+:where(html[data-site="dlc-generator"]) small {
+  color: #666;
 }

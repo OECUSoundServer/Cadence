@@ -1,0 +1,212 @@
+[
+  {
+    "id": "work",
+    "title": "Cadence：作品を追加",
+    "steps": [
+      {
+        "title": "画像を配置",
+        "file": "img/",
+        "kind": "必須",
+        "description": "ジャケット等を配置。既存ファイルを上書きしない。"
+      },
+      {
+        "title": "詳細ページを作成",
+        "file": "event/CAD-0018.html",
+        "kind": "条件付き",
+        "description": "CDの場合の参考。新しい型番のHTMLを作成し、title・OGP URL・画像・本文・収録曲を変更。イラスト集は portfolio/CADB-0002.html を参考にする。"
+      },
+      {
+        "title": "作品一覧へ登録",
+        "file": "portfolio/data.json",
+        "kind": "必須",
+        "description": "配列に title, href, image, fullImage, categories, date, captions を追加。パスは既存レコードと同じ基準。"
+      },
+      {
+        "title": "楽曲一覧へ登録",
+        "file": "data.json",
+        "kind": "条件付き",
+        "description": "音楽作品の場合、型番・アルバム名・曲名・原曲名・番号・アーティスト名・発行日を曲ごとに登録。"
+      },
+      {
+        "title": "共通部品へ登録",
+        "file": "build/components.json",
+        "kind": "条件付き",
+        "description": "新規HTMLの生成マーカーに対応する header/footer の pages に追加。footer の values も確認。"
+      },
+      {
+        "title": "頒布商品へ登録",
+        "file": "data/items.json",
+        "kind": "条件付き",
+        "description": "イベント頒布する場合、型番をキーに name, thumb, detail, categories, price 等を登録。"
+      },
+      {
+        "title": "告知を追加",
+        "file": "new.html",
+        "kind": "任意",
+        "description": "新着情報に作品公開を追加。"
+      },
+      {
+        "title": "ビルドと確認",
+        "file": "build/build-components.mjs",
+        "kind": "必須",
+        "description": "node build/build-components.mjs を実行し、続いて --check。作品一覧・詳細・画像・楽曲検索を確認。"
+      }
+    ]
+  },
+  {
+    "id": "event",
+    "title": "Cadence：イベントを追加",
+    "steps": [
+      {
+        "title": "イベント基本情報",
+        "file": "data/events.json",
+        "kind": "必須",
+        "description": "一意のイベントIDをキーに eventName, pageTitle, date, place, booth, note を登録。circle は cadence または省略。date は YYYY/MM/DD。共通詳細を使う場合 url は省略。"
+      },
+      {
+        "title": "商品マスター",
+        "file": "data/items.json",
+        "kind": "条件付き",
+        "description": "新規頒布商品だけ追加。既存商品IDを再利用できる。"
+      },
+      {
+        "title": "お品書き",
+        "file": "data/lineups.json",
+        "kind": "必須",
+        "description": "同じイベントIDをキーに items 配列を作り、各 id を商品マスターと一致させる。isNew や price 等はイベント単位で指定可能。"
+      },
+      {
+        "title": "表示確認",
+        "file": "event/e.html",
+        "kind": "必須",
+        "description": "?e=イベントID を付けて確認。イベント一覧・ポータル・頒布順・価格・リンクを確認。"
+      }
+    ]
+  },
+  {
+    "id": "ny-work",
+    "title": "にゃーふぃー：作品を追加",
+    "steps": [
+      {
+        "title": "画像配置",
+        "file": "img/",
+        "kind": "必須",
+        "description": "作品画像を追加。"
+      },
+      {
+        "title": "作品詳細を作成",
+        "file": "nyarphy/works/CADB-0002.html",
+        "kind": "条件付き",
+        "description": "新規詳細が必要なら参考ページを複製。タイトル・画像・本文・メタ情報を更新。"
+      },
+      {
+        "title": "作品データ",
+        "file": "data/nyarphy-works.json",
+        "kind": "必須",
+        "description": "works 配列に id,title,date,category,circle,image,url,description.ja/en を登録。"
+      },
+      {
+        "title": "共通部品",
+        "file": "build/components.json",
+        "kind": "条件付き",
+        "description": "新規ページに生成マーカーがある場合、対応する部品の pages に登録。"
+      },
+      {
+        "title": "確認",
+        "file": "nyarphy/works/index.html",
+        "kind": "必須",
+        "description": "作品一覧と詳細、日英切替を確認。新規ページを追加した場合は共通部品ビルドも実行。"
+      }
+    ]
+  },
+  {
+    "id": "ny-event",
+    "title": "にゃーふぃー：イベントを追加",
+    "steps": [
+      {
+        "title": "イベント基本情報",
+        "file": "data/events.json",
+        "kind": "必須",
+        "description": "一意のID、eventName,pageTitle,date,place,booth,note,circle: nyarphy を登録。url は events/?id=イベントID（nyarphy/ 基準）。"
+      },
+      {
+        "title": "イベント詳細",
+        "file": "data/nyarphy-event-details.json",
+        "kind": "必須",
+        "description": "同じIDで time,officialUrl,menuImage,description.ja/en,products,notices.ja/en を登録。products の workId は作品ID。"
+      },
+      {
+        "title": "作品ID確認",
+        "file": "data/nyarphy-works.json",
+        "kind": "必須",
+        "description": "products の workId が works[].id に存在することを確認。未登録作品は表示されない。"
+      },
+      {
+        "title": "表示確認",
+        "file": "nyarphy/events/index.html",
+        "kind": "必須",
+        "description": "?id=イベントID を付けて確認。トップ・ポータル・日英表示・価格も確認。"
+      }
+    ]
+  },
+  {
+    "id": "lyrics",
+    "title": "歌詞・MVを追加",
+    "steps": [
+      {
+        "title": "歌詞ファイル",
+        "file": "lyrics/",
+        "kind": "条件付き",
+        "description": "既存の歌詞TXTと同じ配置で言語別ファイルを作成。"
+      },
+      {
+        "title": "歌詞情報",
+        "file": "lyrics/songs.json",
+        "kind": "必須",
+        "description": "一意の曲ID、title、arranger、lyricist、vocal、genre、tags、release、languages を登録。languages の file は実ファイル名と一致させる。MVは既存 video または videos の形式を参考にする。"
+      },
+      {
+        "title": "表示確認",
+        "file": "lyrics/l.html",
+        "kind": "必須",
+        "description": "歌詞一覧から詳細へ移動し、言語・MV・公開状態を確認。"
+      }
+    ]
+  },
+  {
+    "id": "dl",
+    "title": "DL商品を追加",
+    "steps": [
+      {
+        "title": "認証情報生成",
+        "file": "special/key.html",
+        "kind": "必須",
+        "description": "ローカルで生成ツールを開き、商品情報・購入コード・ZIPパスワード等を設定して生成。生成結果を控える。"
+      },
+      {
+        "title": "商品データ",
+        "file": "special/data/downloads.json",
+        "kind": "必須",
+        "description": "生成された商品識別子に対応するキーで title,description,cover,page,icon,files,tracks 等を登録。既存商品を参考にする。"
+      },
+      {
+        "title": "暗号化データ",
+        "file": "js/pw.js",
+        "kind": "必須",
+        "description": "生成結果の暗号化商品データを ENCRYPTED_PRODUCTS に追加。既存レコードを保持。"
+      },
+      {
+        "title": "復号キー",
+        "file": "js/auth-decrypt.js",
+        "kind": "必須",
+        "description": "生成結果の対応するキーを AUTH_SECRETS に追加。既存キーを保持。"
+      },
+      {
+        "title": "動作確認",
+        "file": "special/dl.html",
+        "kind": "必須",
+        "description": "正しいコードと誤ったコード、配布リンク、試聴、ZIPパスワードを確認。認証情報は公開サイト側のクライアントデータであり秘密保管にはならない。"
+      }
+    ]
+  }
+]
