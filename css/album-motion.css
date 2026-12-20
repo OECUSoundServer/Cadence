@@ -1,0 +1,15 @@
+/* 作品ページだけに適用。背景は本文の背後に固定し、操作を妨げない。 */
+html[data-site="cadence"] body[data-album-effects] main.top {
+  position: relative;
+  isolation: isolate;
+  background: linear-gradient(155deg,var(--album-bg-a),var(--album-bg-b));
+}
+.album-motion-layer {
+  position: absolute; inset: 0; z-index: -1; overflow: hidden;
+  pointer-events: none; opacity: var(--album-motion-opacity,.35);
+}
+.album-motion-layer canvas { position: sticky; top: 0; display: block; width: 100%; height: 100vh; }
+html[data-site="cadence"] body[data-album-effects] main.top > article {
+  position: relative;
+}
+@media print { .album-motion-layer { display:none; } }

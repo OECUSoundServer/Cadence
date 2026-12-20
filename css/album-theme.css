@@ -1,0 +1,45 @@
+/* 作品ページ専用。既存 site.css の他ページには影響しない。 */
+html[data-site="cadence"] body[data-album-theme] .stripe {
+  background: repeating-linear-gradient(135deg,var(--album-stripe-a) 0 5px,var(--album-stripe-b) 5px 10px);
+}
+html[data-site="cadence"] body[data-album-theme] ::selection {
+  color: var(--album-selection-ink);
+  background-color: var(--album-selection);
+}
+
+/* 作品内の備考・歌詞ボタン・タブだけをテーマに連動させる。
+   募集フォーム、警告、外部サービスの色は従来のまま。 */
+html[data-site="cadence"] body[data-album-theme] main .notes-sticky {
+  background-color: var(--album-note);
+}
+html[data-site="cadence"] body[data-album-theme] main .notes-title .marker {
+  background: linear-gradient(transparent 40%, var(--album-marker) 90%);
+}
+html[data-site="cadence"] body[data-album-theme] main .lyrics-btn,
+html[data-site="cadence"] body[data-album-theme] main .tab-switch:checked + .tab-label {
+  background-color: var(--album-accent);
+  color: var(--album-accent-ink);
+  text-shadow: none;
+}
+html[data-site="cadence"] body[data-album-theme] main .lyrics-btn:hover,
+html[data-site="cadence"] body[data-album-theme] main .lyrics-btn:active {
+  background-color: var(--album-accent-hover);
+  color: var(--album-accent-hover-ink);
+}
+html[data-site="cadence"] body[data-album-theme] main .lyrics-btn:focus-visible,
+html[data-site="cadence"] body[data-album-theme] main .tab-switch:focus-visible + .tab-label {
+  outline: 2px solid var(--album-accent);
+  outline-offset: 3px;
+}
+
+/* おすすめ作品：既存テーマと連動し、背景演出は使用しない。 */
+body[data-album-theme] .album-recommendations { width:90%; margin:3rem auto; }
+body[data-album-theme] .album-recommendation-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.25rem; padding:1.25rem 0; }
+body[data-album-theme] a.album-recommendation-card { display:flex; flex-direction:column; gap:.4rem; min-width:0; padding:.75rem; border:1px solid #ddd; border-radius:6px; background:#fff; color:#222; text-decoration:none; }
+body[data-album-theme] .album-recommendation-card img { width:100%; aspect-ratio:1; object-fit:contain; }
+body[data-album-theme] .album-recommendation-title { font-weight:bold; overflow-wrap:anywhere; }
+body[data-album-theme] .album-recommendation-id { font-size:.8em; color:#666; }
+body[data-album-theme] a.album-recommendation-card:hover { border-color:var(--album-accent); background:var(--album-note); text-decoration:none; }
+body[data-album-theme] .album-recommendation-all { display:block; width:fit-content; margin:0 auto; padding:.5rem 1.5rem; border:1px solid var(--album-accent); border-radius:4px; color:inherit; text-decoration:none; }
+body[data-album-theme] .album-recommendations a:focus-visible { outline:2px solid var(--album-accent); outline-offset:3px; }
+@media(max-width:700px){body[data-album-theme] .album-recommendation-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;}}

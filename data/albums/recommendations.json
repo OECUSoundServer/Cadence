@@ -1,0 +1,31 @@
+{
+  "defaults": {
+    "mode": "hybrid",
+    "limit": 4,
+    "featured": []
+  },
+  "pages": {
+    "CAD-0016": {
+      "featured": [
+        "CAD-0018",
+        "CAD-0017"
+      ]
+    },
+    "CAD-0018": {
+      "featured": [
+        "CAD-0016",
+        "CAD-0017"
+      ]
+    },
+    "CAD-0008": {
+      "featured": [
+        "CAD-0013"
+      ]
+    },
+    "CAD-0013": {
+      "featured": [
+        "CAD-0008"
+      ]
+    }
+  }
+}

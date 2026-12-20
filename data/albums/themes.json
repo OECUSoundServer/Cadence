@@ -1,0 +1,58 @@
+{
+  "green": {
+    "stripeA": "#06b000",
+    "stripeB": "#3dd020",
+    "selection": "#16803c",
+    "note": "#dbffdb",
+    "marker": "#21ff00",
+    "accent": "#16803c"
+  },
+  "blue": {
+    "stripeA": "#9ad6e8",
+    "stripeB": "#c5e6f9",
+    "selection": "#1a66bc",
+    "note": "#e6f2ff",
+    "marker": "#33ccff",
+    "accent": "#1a66bc"
+  },
+  "brown": {
+    "stripeA": "#937b69",
+    "stripeB": "#b18b55",
+    "selection": "#923a21",
+    "note": "#e4cba7",
+    "marker": "#ffff00",
+    "accent": "#923a21"
+  },
+  "yellow": {
+    "stripeA": "#ffd5a0",
+    "stripeB": "#ffe0b0",
+    "selection": "#b4b422",
+    "note": "#ffffcc",
+    "marker": "#ffff00",
+    "accent": "#b4b422"
+  },
+  "pink": {
+    "stripeA": "#ffb6c1",
+    "stripeB": "#ffb8e6",
+    "selection": "#ff69b4",
+    "note": "#ffcce6",
+    "marker": "#ff33cc",
+    "accent": "#ff69b4"
+  },
+  "gray": {
+    "stripeA": "#b0b0b0",
+    "stripeB": "#c8c8c8",
+    "selection": "#888888",
+    "note": "#ebebeb",
+    "marker": "#cbd5e0",
+    "accent": "#888888"
+  },
+  "orange": {
+    "stripeA": "#ff9d5c",
+    "stripeB": "#ffb385",
+    "selection": "#e67e22",
+    "note": "#fff0e0",
+    "marker": "#ffaa00",
+    "accent": "#e67e22"
+  }
+}

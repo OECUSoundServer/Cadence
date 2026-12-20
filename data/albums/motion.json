@@ -1,0 +1,48 @@
+{
+  "default": {
+    "colors": [
+      "#ffffff",
+      "#f4f6f8"
+    ],
+    "effects": [
+      "none"
+    ],
+    "opacity": 0.35,
+    "density": 0.35,
+    "speed": 0.35
+  },
+  "pages": {
+    "CAD-0018": {
+      "colors": [
+        "#e8effc",
+        "#b9cce9"
+      ],
+      "effects": [
+        "stars",
+        "orbit"
+      ],
+      "opacity": 0.55
+    },
+    "CAD-0014": {
+      "colors": [
+        "#fff7e8",
+        "#f3c49c"
+      ],
+      "effects": [
+        "leaves",
+        "glow"
+      ],
+      "opacity": 0.45
+    },
+    "CAD-0017": {
+      "colors": [
+        "#fffaf1",
+        "#dfc9b0"
+      ],
+      "effects": [
+        "glow"
+      ],
+      "opacity": 0.35
+    }
+  }
+}
